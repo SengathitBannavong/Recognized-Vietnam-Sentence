@@ -1,0 +1,6606 @@
+CORRECT PREDICTIONS
+================================================================================
+     1. Sample      1
+        File: image-000000001
+        Text: " Bọn tôi dồn sức chuyển xác ra, giờ trong bãi chẳng còn ai. Phải hơn 10 người mới
+
+     2. Sample     25
+        File: image-000000026
+        Text: Được biết, hiện UBND TP đang chỉ đạo các cơ quan liên quan tập trung nhiều biện
+
+     3. Sample     36
+        File: image-000000037
+        Text: Tôi giở bản danh sách mà ông Quyền trao ra xem, thì ra trong số 19 người, chỉ
+
+     4. Sample     46
+        File: image-000000047
+        Text: công trình đường liên cảng A5 mấy năm trước đây, nhưng nay mới biết
+
+     5. Sample     48
+        File: image-000000049
+        Text: thông báo trả lại tiền sử dụng 350 ha đất đã cấp sổ đỏ ở các khu dân cư mới
+
+     6. Sample     54
+        File: image-000000055
+        Text: thành lập hội đồng giám định xây dựng công trình này. Mới đây, cơ quan
+
+     7. Sample     55
+        File: image-000000056
+        Text: Ông còn vận động để người bạn thân là Trần Văn Trọng đang sống ở quận Bình Thạnh
+
+     8. Sample     61
+        File: image-000000062
+        Text: việc vận dụng hợp lý, không nhất thiết việc gì cũng phải báo cáo lên
+
+     9. Sample     66
+        File: image-000000067
+        Text: Vậy thì bạn hãy dành chút thời gian để lặng mình suy ngẫm.
+
+    10. Sample     72
+        File: image-000000073
+        Text: cho tổng công ty để đẩy nhanh hơn tốc độ cổ phần hóa.
+
+    11. Sample     78
+        File: image-000000079
+        Text: năm năm trong nghề săn chim cũng cho rằng mỗi dịp chim về
+
+    12. Sample     85
+        File: image-000000086
+        Text: hoàn cảnh để theo đuổi ước mơ từ ngày thơ bé.
+
+    13. Sample     92
+        File: image-000000093
+        Text: nghĩa vụ của mình trong việc bảo hộ công dân. Mỗi nơi sẽ phải xây dựng chương
+
+    14. Sample     95
+        File: image-000000096
+        Text: Tách ra điều tra là đúng, để không làm ảnh hưởng đến việc điều
+
+    15. Sample    104
+        File: image-000000105
+        Text: bốn khách mua dâm, nhưng trong cáo trạng không một dòng đề cập đến
+
+    16. Sample    107
+        File: image-000000108
+        Text: Tính nhẩm ra nếu ngày nào đông khách mỗi phường gà thu nhập
+
+    17. Sample    111
+        File: image-000000112
+        Text: làm sáng tỏ thêm nguyên nhân gây ra sự trì trệ trong phát triển kinh tế...
+
+    18. Sample    115
+        File: image-000000116
+        Text: Trước đó, Thanh tra TP.HCM cũng có chuyển cho cơ quan điều tra kết quả
+
+    19. Sample    118
+        File: image-000000119
+        Text: có hành vi sai trái và những người bao che. Thực hiện tốt các quy
+
+    20. Sample    121
+        File: image-000000122
+        Text: chân dung những kẻ bạc gà không thể quên những tay chủ sới.
+
+    21. Sample    123
+        File: image-000000124
+        Text: một số anh em liền chạy thẳng ra phía trước, bị lũ đẩy chúi xuống,
+
+    22. Sample    126
+        File: image-000000127
+        Text: đối với người Việt ở nước ngoài (NVƠNN) thời điểm này? - Trong nhiều năm
+
+    23. Sample    133
+        File: image-000000134
+        Text: Thạnh, TP.HCM góp tiền mua thêm 2.600 m2 hiến cho địa phương để khu nghĩa
+
+    24. Sample    136
+        File: image-000000137
+        Text: Đầu tiên là Cường - một thợ trẻ. Cường chết trong tư thế đang đeo đá vào người để
+
+    25. Sample    137
+        File: image-000000138
+        Text: Nước ta giáp với biển Đông ở hai phía Đông và Nam. Vùng biển Việt Nam
+
+    26. Sample    143
+        File: image-000000144
+        Text: Có khí hậu biển là vùng nhiệt đới tạo điều kiện cho sinh vật biển phát
+
+    27. Sample    149
+        File: image-000000150
+        Text: sạn Ngọc Vân 2 để bán dâm thì bị công an bắt quả tang. Luật
+
+    28. Sample    170
+        File: image-000000171
+        Text: toàn diện hơn trong chính sách đối với NVƠNN. Tinh thần của nghị quyết lần
+
+    29. Sample    173
+        File: image-000000174
+        Text: mùa nước nổi mới xót xa. Lúc đó người ta phải ra công ghép ván,
+
+    30. Sample    184
+        File: image-000000185
+        Text: ăn mẹ thích nhân ngày 8 - 3. Món canh có thể hơi mặn, món cá sốt đáng
+
+    31. Sample    185
+        File: image-000000186
+        Text: những điểm nào thưa ông? - Nghị quyết lần này đã nêu ra bốn nhóm giải
+
+    32. Sample    194
+        File: image-000000195
+        Text: Lúc đó khoảng 23 g 30, đa số anh em còn thức vì một số vừa xem
+
+    33. Sample    198
+        File: image-000000199
+        Text: khu nghĩa địa này : - Chú thấy đó, xung quanh nghĩa địa các lối đi đã được
+
+    34. Sample    213
+        File: image-000000214
+        Text: lính đã hi sinh nay vẫn chưa tìm thấy thân xác... Nhưng những dòng nhật ký của anh là
+
+    35. Sample    220
+        File: image-000000221
+        Text: mình ở " nhà vĩnh biệt ", người lê la trước cửa văn phòng, tất cả đều
+
+    36. Sample    235
+        File: image-000000236
+        Text: Ai sẽ chịu trách nhiệm về trạm thu phí tạm bợ và không bảo đảm
+
+    37. Sample    236
+        File: image-000000237
+        Text: thông tin sớm nhất về việc giao đất ở tại khu qui hoạch dân cư mới tại
+
+    38. Sample    246
+        File: image-000000248
+        Text: món quà ý nghĩa hơn cả những món quà quý giá, hạnh phúc ấy long lanh
+
+    39. Sample    259
+        File: image-000000262
+        Text: Phương ra còn có một đối tượng là cán bộ ngành thuế và hai doanh
+
+    40. Sample    263
+        File: image-000000266
+        Text: cư mới tại xã Xuân Hải, huyện Sông Cầu, tỉnh Phú Yên.
+
+    41. Sample    264
+        File: image-000000267
+        Text: mỗi ngày có hàng trăm con thú bị thọc huyết... Đêm 31 - 10, một nhân viên
+
+    42. Sample    286
+        File: image-000000289
+        Text: tách đôi ra ở một góc, tần ngần : " Sao tìm được hay quá vậy?.
+
+    43. Sample    302
+        File: image-000000305
+        Text: Tổ 1, Thị Trấn Chợ Chùa, Huyện Nghĩa Hành, Quảng Ngãi
+
+    44. Sample    305
+        File: image-000000308
+        Text: 710/9 Hậu Giang, Phường 12, Quận 6, TP Hồ Chí Minh
+
+    45. Sample    308
+        File: image-000000311
+        Text: Số 64 Hạ Long, Phường 2, Thành Phố Vũng Tàu, Bà Rịa - Vũng Tàu
+
+    46. Sample    309
+        File: image-000000312
+        Text: Cẩm Huy, Huyện Cẩm Xuyên, Hà Tĩnh
+
+    47. Sample    310
+        File: image-000000313
+        Text: D16/41 ấp 04, Xã Hưng Long, Huyện Bình Chánh, TP Hồ Chí Minh
+
+    48. Sample    323
+        File: image-000000326
+        Text: Số 38 đường 49, Phường 10, Quận 6, TP Hồ Chí Minh
+
+    49. Sample    324
+        File: image-000000327
+        Text: 134 Bạch Đằng, Phường 2, Quận Tân Bình, TP Hồ Chí Minh
+
+    50. Sample    325
+        File: image-000000328
+        Text: Số 286 Hoàng Công Chất, Phường Phú Diễn, Quận Bắc Từ Liêm, Hà Nội
+
+    51. Sample    326
+        File: image-000000329
+        Text: Số 44K1 ấp Thạnh Hưng, Xã Hòa Phú, Huyện Long Hồ, Vĩnh Long
+
+    52. Sample    328
+        File: image-000000331
+        Text: ấp Phú Lợi A, Xã Phú Thuận B, Huyện Hồng Ngự, Đồng Tháp
+
+    53. Sample    336
+        File: image-000000339
+        Text: ấp 3, Xã Khánh Hội, Huyện U Minh, Cà Mau
+
+    54. Sample    340
+        File: image-000000343
+        Text: 345/28 Trần Hưng Đạo, Phường Cầu Kho, Quận 1, TP Hồ Chí Minh
+
+    55. Sample    344
+        File: image-000000347
+        Text: Phường Nam Thanh, Huyện Điện Biên, Điện Biên
+
+    56. Sample    348
+        File: image-000000351
+        Text: Số 18 tổ 11, Phường Vĩnh Tuy, Quận Hai Bà Trưng, Hà Nội
+
+    57. Sample    351
+        File: image-000000354
+        Text: 636/29 đường 30/4, Phường Hưng Lợi, Quận Ninh Kiều, Cần Thơ
+
+    58. Sample    358
+        File: image-000000361
+        Text: 49, đường 3/2, KV2, Phường V, Tp Vị Thanh, Hậu Giang
+
+    59. Sample    359
+        File: image-000000362
+        Text: Nhà A4, Đền Lừ 2, Phường Hoàng Văn Thụ, Quận Hoàng Mai, Hà Nội
+
+    60. Sample    363
+        File: image-000000366
+        Text: Số 398 Đường Cách Mạng Tháng Tám, Phường 11, Quận 3, TP Hồ Chí Minh
+
+    61. Sample    366
+        File: image-000000369
+        Text: K484/4 Trần Cao Vân, Phường Xuân Hà, Quận Thanh Khê, Đà Nẵng
+
+    62. Sample    367
+        File: image-000000370
+        Text: Số 44/6 đường Trung Yên 13, Phường Trung Hoà, Quận Cầu Giấy, Hà Nội
+
+    63. Sample    372
+        File: image-000000375
+        Text: 130 Nguyễn Trường Tộ, Phường Cẩm Phô, Thành phố Hội An, Quảng Nam
+
+    64. Sample    374
+        File: image-000000377
+        Text: 178 Lý Tự Trọng, Phường Bến Thành, Quận 1, TP Hồ Chí Minh
+
+    65. Sample    376
+        File: image-000000379
+        Text: Tổ 1, Khu 5, Phường Hồng Hà, Thành phố Hạ Long, Quảng Ninh
+
+    66. Sample    378
+        File: image-000000381
+        Text: Xóm Đình, thôn Hành Cung, Xã Ninh Thắng, Huyện Hoa Lư, Ninh Bình
+
+    67. Sample    380
+        File: image-000000383
+        Text: 2380 Đường Số 1, Phường 10, Quận Tân Bình, TP Hồ Chí Minh
+
+    68. Sample    381
+        File: image-000000384
+        Text: Tổ 11, Thị trấn Vị Xuyên, Huyện Vị Xuyên, Hà Giang
+
+    69. Sample    383
+        File: image-000000386
+        Text: Thôn Thái Hà, Xã Ngọc Đường, TP Hà Giang, Hà Giang
+
+    70. Sample    387
+        File: image-000000390
+        Text: Số 82 Nguyễn Phong Sắc, phường Dịch Vọng, Quận Cầu Giấy, Hà Nội
+
+    71. Sample    389
+        File: image-000000392
+        Text: số 158/1 Trần Huy Liệu, Phường 15, Quận Phú Nhuận, TP Hồ Chí Minh
+
+    72. Sample    391
+        File: image-000000394
+        Text: Số 166 phố Ngọc Khánh, Phường Giảng Võ, Quận Ba Đình, Hà Nội
+
+    73. Sample    394
+        File: image-000000397
+        Text: Bình Chánh, Huyện Thăng Bình, Quảng Nam
+
+    74. Sample    396
+        File: image-000000399
+        Text: 466/4 Lê Quang Định, Phường 11, Quận Bình Thạnh, TP Hồ Chí Minh
+
+    75. Sample    398
+        File: image-000000401
+        Text: 18A Bàu Cát 8, Phường 10, Quận Tân Bình, TP Hồ Chí Minh
+
+    76. Sample    401
+        File: image-000000404
+        Text: Xóm Minh Khai, Xã La Phù, Huyện Hoài Đức, Hà Nội
+
+    77. Sample    404
+        File: image-000000407
+        Text: Số 161, phố Phùng Hưng, Phường Cửa Đông, Quận Hoàn Kiếm, Hà Nội
+
+    78. Sample    406
+        File: image-000000409
+        Text: Thôn Đầm môn, xã Vạn Thạnh, Huyện Vạn Ninh, Khánh Hòa
+
+    79. Sample    407
+        File: image-000000410
+        Text: Số 55 Bình Giã, Phường 8, Thành Phố Vũng Tàu, Bà Rịa - Vũng Tàu
+
+    80. Sample    411
+        File: image-000000414
+        Text: 108/50 Trần Quang Diệu, Phường 14, Quận 3, TP Hồ Chí Minh
+
+    81. Sample    412
+        File: image-000000415
+        Text: Tổ dân phố 10, Thị trấn Bảo Lạc, Huyện Bảo Lạc, Cao Bằng
+
+    82. Sample    414
+        File: image-000000417
+        Text: Số 9/50 Chùa hàng, Quận Lê Chân, Hải Phòng
+
+    83. Sample    415
+        File: image-000000418
+        Text: Khu 15, Xã Văn Khê, Huyện Mê Linh, Hà Nội
+
+    84. Sample    419
+        File: image-000000422
+        Text: Số 199, phố Trung Kính, Phường Trung Hoà, Quận Cầu Giấy, Hà Nội
+
+    85. Sample    420
+        File: image-000000423
+        Text: Nhà 3, Ngõ 9, Đội 4, Thôn Bầu, Xã Kim Chung, Huyện Đông Anh, Hà Nội
+
+    86. Sample    421
+        File: image-000000424
+        Text: Số 1821, ấp Quảng Hòa, Xã Quảng Tiến, Huyện Trảng Bom, Đồng Nai
+
+    87. Sample    423
+        File: image-000000426
+        Text: 160A Hai Bà Trưng, Thành Phố Nam Định, Nam Định
+
+    88. Sample    425
+        File: image-000000428
+        Text: Thôn Phù Lưu, Huyện Kim Bảng, Hà Nam
+
+    89. Sample    426
+        File: image-000000429
+        Text: 141/17 Đường số 7, Phường 3, Quận Gò Vấp, TP Hồ Chí Minh
+
+    90. Sample    427
+        File: image-000000430
+        Text: ấp 2, Xã Minh Lập, Xã Minh Lập, Huyện Chơn Thành, Bình Phước
+
+    91. Sample    432
+        File: image-000000435
+        Text: Đội 1 thôn Đông Thượng, Xã Đông Yên, Huyện Quốc Oai, Hà Nội
+
+    92. Sample    436
+        File: image-000000439
+        Text: A67 Bạch Đằng, Phường 2, Quận Tân Bình, TP Hồ Chí Minh
+
+    93. Sample    437
+        File: image-000000440
+        Text: Thôn Phú Thành, Huyện Phú Riềng, Bình Phước
+
+    94. Sample    438
+        File: image-000000441
+        Text: 616/39/23H Lê Đức Thọ, Phường 15, Quận Gò Vấp, TP Hồ Chí Minh
+
+    95. Sample    439
+        File: image-000000442
+        Text: Số 02, ngõ 371 Kim Mã, Phường Ngọc Khánh, Quận Ba Đình, Hà Nội
+
+    96. Sample    444
+        File: image-000000447
+        Text: 25/15 Đường Văn Cao, Phường Phú Thạnh, Quận Tân phú, TP Hồ Chí Minh
+
+    97. Sample    450
+        File: image-000000453
+        Text: ấp Vĩnh Tiến, Huyện Vĩnh Thạnh, Cần Thơ
+
+    98. Sample    452
+        File: image-000000455
+        Text: Số 30 Nguyễn Tuân, Phường 3, Quận Gò Vấp, TP Hồ Chí Minh
+
+    99. Sample    458
+        File: image-000000461
+        Text: 107 đường 4, Phường Phước Bình, Quận 9, TP Hồ Chí Minh
+
+   100. Sample    459
+        File: image-000000462
+        Text: 32/29 Lý Thường Kiệt, Phường 8, Quận Tân Bình, TP Hồ Chí Minh
+
+   101. Sample    460
+        File: image-000000463
+        Text: Đường Hai Bà Trung, Thị trấn Tô Hạp, Huyện Khánh Sơn, Khánh Hòa
+
+   102. Sample    463
+        File: image-000000466
+        Text: Số 88, ấp 9, Xã Vĩnh Hòa Hưng Bắc, Huyện Gò Quao, Kiên Giang
+
+   103. Sample    467
+        File: image-000000470
+        Text: Thôn Lâm Hộ, Xã Thanh Lâm, Huyện Mê Linh, Hà Nội
+
+   104. Sample    474
+        File: image-000000477
+        Text: Số 251A, Thị trấn Bần Yên Nhân, Huyện Mỹ Hào, Hưng Yên
+
+   105. Sample    477
+        File: image-000000480
+        Text: Thị trấn xuân Trường, Huyện Xuân Trường, Nam Định
+
+   106. Sample    483
+        File: image-000000486
+        Text: Số 1091, ấp 1, Xã Đạo Thạnh, Thành phố Mỹ Tho, Tiền Giang
+
+   107. Sample    486
+        File: image-000000489
+        Text: Số 92 đường Hùng Vương, Phường 11, Thành phố Đà Lạt, Lâm Đồng
+
+   108. Sample    490
+        File: image-000000493
+        Text: 106/35 Cống Lở, Phường 15, Quận Tân Bình, TP Hồ Chí Minh
+
+   109. Sample    491
+        File: image-000000494
+        Text: 553 Nguyễn Oanh, Phường 17, Quận Gò Vấp, TP Hồ Chí Minh
+
+   110. Sample    498
+        File: image-000000501
+        Text: Coli
+
+   111. Sample    500
+        File: image-000000503
+        Text: các cựu phó tổng thống hiện còn sống
+
+   112. Sample    501
+        File: image-000000504
+        Text: Có Lịch Sử Lâu Đời
+
+   113. Sample    503
+        File: image-000000506
+        Text: Có lịch sử tóm tắt
+
+   114. Sample    504
+        File: image-000000507
+        Text: CÓ LIÊN CAN
+
+   115. Sample    505
+        File: image-000000508
+        Text: Có Liên Can Đến Vụ Nổi Dậy
+
+   116. Sample    506
+        File: image-000000509
+        Text: CÓ LIÊN HỆ MẬT THIẾT VỚI ĐỊNH LÝ NHỊ THỨC
+
+   117. Sample    507
+        File: image-000000510
+        Text: Có Liên Kết Tiêu Biểu Với Ireland
+
+   118. Sample    508
+        File: image-000000511
+        Text: có liên quan bởi tính chu kỳ
+
+   119. Sample    509
+        File: image-000000512
+        Text: co lien quan cung tien
+
+   120. Sample    510
+        File: image-000000513
+        Text: co lien quan den cac hang dong
+
+   121. Sample    511
+        File: image-000000514
+        Text: có liên quan đến hiệu quả phòng bệnh
+
+   122. Sample    513
+        File: image-000000516
+        Text: Có Liên Quan Đến Một Loạt Các Vấn Đề
+
+   123. Sample    514
+        File: image-000000517
+        Text: có liên quan đến tiếng Tupi Cổ
+
+   124. Sample    515
+        File: image-000000518
+        Text: CÓ LIÊN QUAN TỚI ĐỘ PHỔ BIẾN CỦA CHONDRIT
+
+   125. Sample    516
+        File: image-000000519
+        Text: CÓ LIÊN QUAN TỚI THỜI HIỆN ĐẠI
+
+   126. Sample    518
+        File: image-000000521
+        Text: Có Liên Quan Trong Việc Gây Hại Tầng Ôzôn
+
+   127. Sample    519
+        File: image-000000522
+        Text: Cac cuu samurai o Satsuma
+
+   128. Sample    520
+        File: image-000000523
+        Text: co liet ke ten
+
+   129. Sample    521
+        File: image-000000524
+        Text: colin
+
+   130. Sample    522
+        File: image-000000525
+        Text: colin (16 tháng 11 năm 2005)
+
+   131. Sample    523
+        File: image-000000526
+        Text: COLIN (1987)
+
+   132. Sample    524
+        File: image-000000527
+        Text: COLIN (1991)
+
+   133. Sample    525
+        File: image-000000528
+        Text: COLIN (2000)
+
+   134. Sample    526
+        File: image-000000529
+        Text: Colin (2002)
+
+   135. Sample    527
+        File: image-000000530
+        Text: Colina
+
+   136. Sample    528
+        File: image-000000531
+        Text: COLIN A
+
+   137. Sample    529
+        File: image-000000532
+        Text: Colin Burgess
+
+   138. Sample    530
+        File: image-000000533
+        Text: Colin Clouts Come home againe (1595)
+
+   139. Sample    531
+        File: image-000000534
+        Text: Colin Day
+
+   140. Sample    532
+        File: image-000000535
+        Text: Colin Escott
+
+   141. Sample    533
+        File: image-000000536
+        Text: Colin Haslam and John Williams
+
+   142. Sample    534
+        File: image-000000537
+        Text: colin henfrey
+
+   143. Sample    535
+        File: image-000000538
+        Text: cỏ linh lăng
+
+   144. Sample    537
+        File: image-000000540
+        Text: các cựu sinh viên nổi tiếng
+
+   145. Sample    539
+        File: image-000000542
+        Text: CỎ LINH LĂNG HAY ĐẬU TƯƠNG
+
+   146. Sample    541
+        File: image-000000544
+        Text: COLIN J.
+
+   147. Sample    542
+        File: image-000000545
+        Text: Colin Macfarquhar
+
+   148. Sample    543
+        File: image-000000546
+        Text: Colin Powell 3
+
+   149. Sample    544
+        File: image-000000547
+        Text: Colin R
+
+   150. Sample    545
+        File: image-000000548
+        Text: Colin Tenwick
+
+   151. Sample    546
+        File: image-000000549
+        Text: Colin (Text) And Boursnell
+
+   152. Sample    547
+        File: image-000000550
+        Text: Colin Tudge (2000)
+
+   153. Sample    548
+        File: image-000000551
+        Text: Colin Tudge Đã Viết (Bản Dịch):
+
+   154. Sample    549
+        File: image-000000552
+        Text: Co Lin va Len Dao
+
+   155. Sample    550
+        File: image-000000553
+        Text: COLINVAUX
+
+   156. Sample    551
+        File: image-000000554
+        Text: Colisée
+
+   157. Sample    552
+        File: image-000000555
+        Text: các cựu thẩm phán
+
+   158. Sample    553
+        File: image-000000556
+        Text: COLISÉE (Ý)
+
+   159. Sample    554
+        File: image-000000557
+        Text: Coli trên 100ml nước
+
+   160. Sample    555
+        File: image-000000558
+        Text: "Coli trong song tang len tu 60.000 den 1,5 trieu"
+
+   161. Sample    557
+        File: image-000000560
+        Text: Collabora
+
+   162. Sample    558
+        File: image-000000561
+        Text: collaboration summit
+
+   163. Sample    559
+        File: image-000000562
+        Text: Collache
+
+   164. Sample    560
+        File: image-000000563
+        Text: Collapse: How societies choose to fail or succeed
+
+   165. Sample    562
+        File: image-000000565
+        Text: collard greens)
+
+   166. Sample    563
+        File: image-000000566
+        Text: Collateral (2004) trong vai Vincent
+
+   167. Sample    564
+        File: image-000000568
+        Text: 'Collected Essays of George Orwell'
+
+   168. Sample    565
+        File: image-000000569
+        Text: Collected Poems
+
+   169. Sample    567
+        File: image-000000571
+        Text: Collected Works Vols I
+
+   170. Sample    568
+        File: image-000000572
+        Text: Collectif 2002] Collectif
+
+   171. Sample    569
+        File: image-000000573
+        Text: COLLECTIF VIETNAM - DIOXIN
+
+   172. Sample    570
+        File: image-000000574
+        Text: BỨC XẠ ĐIỆN TỪ
+
+   173. Sample    571
+        File: image-000000575
+        Text: Các cựu thần nhà Lê cũ
+
+   174. Sample    572
+        File: image-000000576
+        Text: Collecting Tips
+
+   175. Sample    573
+        File: image-000000577
+        Text: Collection Banknotes of Vietnam and the World
+
+   176. Sample    574
+        File: image-000000578
+        Text: Collection of Electronic Symbols
+
+   177. Sample    575
+        File: image-000000579
+        Text: collection of english bilingual dictionaries
+
+   178. Sample    576
+        File: image-000000581
+        Text: Collection of links to PDA sites
+
+   179. Sample    577
+        File: image-000000582
+        Text: collection of original scotch-tunes
+
+   180. Sample    578
+        File: image-000000583
+        Text: Collection of slides of Sri Lanka
+
+   181. Sample    579
+        File: image-000000584
+        Text: collectionque sais-je ?
+
+   182. Sample    580
+        File: image-000000585
+        Text: Collection Rolf Heyne
+
+   183. Sample    581
+        File: image-000000586
+        Text: COLLECTION ROLF HEYNE 2003
+
+   184. Sample    582
+        File: image-000000587
+        Text: collective intelligence
+
+   185. Sample    583
+        File: image-000000588
+        Text: Collective Soul
+
+   186. Sample    584
+        File: image-000000589
+        Text: Collective Soul tu Georgia
+
+   187. Sample    585
+        File: image-000000590
+        Text: Collectspace
+
+   188. Sample    586
+        File: image-000000591
+        Text: COLLEDGE
+
+   189. Sample    587
+        File: image-000000592
+        Text: colleen dewhurst - the crucible
+
+   190. Sample    588
+        File: image-000000593
+        Text: College Cầu Thủ Bóng Đá Người Mĩ
+
+   191. Sample    589
+        File: image-000000594
+        Text: college có nguồn gốc từ chữ la-tinh collegium
+
+   192. Sample    590
+        File: image-000000595
+        Text: COLLEGE ĐÀ NẴNG
+
+   193. Sample    591
+        File: image-000000596
+        Text: COLLEGE HALL
+
+   194. Sample    592
+        File: image-000000597
+        Text: College of Hawaiian Language
+
+   195. Sample    593
+        File: image-000000598
+        Text: College Of St Mark & St John
+
+   196. Sample    594
+        File: image-000000599
+        Text: college park
+
+   197. Sample    595
+        File: image-000000600
+        Text: COLLEGE PARK: 20.382 DÂN
+
+   198. Sample    596
+        File: image-000000601
+        Text: College Point
+
+   199. Sample    597
+        File: image-000000602
+        Text: COLLEGE ROCK VÀ NOISE ROCK
+
+   200. Sample    598
+        File: image-000000603
+        Text: COLLEGES
+
+   201. Sample    599
+        File: image-000000604
+        Text: COLLÈGE SAINT MARC
+
+   202. Sample    600
+        File: image-000000605
+        Text: College Station
+
+   203. Sample    601
+        File: image-000000606
+        Text: COLLEGEVILLE
+
+   204. Sample    602
+        File: image-000000607
+        Text: collegium có nghĩa là một cư xá dành cho sinh viên
+
+   205. Sample    603
+        File: image-000000608
+        Text: COLLEGIUM LÀ MỘT CÂU LẠC BỘ HAY MỘT HỘI
+
+   206. Sample    604
+        File: image-000000609
+        Text: Collelo
+
+   207. Sample    605
+        File: image-000000610
+        Text: Colles
+
+   208. Sample    606
+        File: image-000000611
+        Text: Collet's
+
+   209. Sample    607
+        File: image-000000612
+        Text: Cac cuu tong thong con song
+
+   210. Sample    608
+        File: image-000000613
+        Text: Collette B.;
+
+   211. Sample    609
+        File: image-000000614
+        Text: collette b.b.
+
+   212. Sample    610
+        File: image-000000615
+        Text: Colley
+
+   213. Sample    611
+        File: image-000000616
+        Text: COLLEY CIBBER
+
+   214. Sample    612
+        File: image-000000617
+        Text: Collier
+
+   215. Sample    613
+        File: image-000000618
+        Text: colliers (ed.)
+
+   216. Sample    614
+        File: image-000000619
+        Text: COLLIER'S ENCYCLOPEDIA (1951-1952)
+
+   217. Sample    615
+        File: image-000000620
+        Text: collier & son
+
+   218. Sample    616
+        File: image-000000621
+        Text: collier và new merit scholar
+
+   219. Sample    617
+        File: image-000000622
+        Text: Cac cuu tong thong ve sau nay nhu George W
+
+   220. Sample    619
+        File: image-000000624
+        Text: COLLINGWOOD
+
+   221. Sample    620
+        File: image-000000625
+        Text: Collins
+
+   222. Sample    622
+        File: image-000000627
+        Text: Collins COBUILD
+
+   223. Sample    623
+        File: image-000000628
+        Text: Collins Dictionary Of Social Work
+
+   224. Sample    624
+        File: image-000000629
+        Text: Collins English Dictionary
+
+   225. Sample    625
+        File: image-000000630
+        Text: Collinson
+
+   226. Sample    626
+        File: image-000000631
+        Text: Collins quay về Mỹ vài lần
+
+   227. Sample    627
+        File: image-000000632
+        Text: Collis
+
+   228. Sample    628
+        File: image-000000634
+        Text: Colman of Cloyne - Cloyne
+
+   229. Sample    629
+        File: image-000000635
+        Text: Colman thanh Stockerau - Ao
+
+   230. Sample    630
+        File: image-000000636
+        Text: colmar
+
+   231. Sample    631
+        File: image-000000637
+        Text: colne valley
+
+   232. Sample    632
+        File: image-000000638
+        Text: có lỗ
+
+   233. Sample    634
+        File: image-000000640
+        Text: CỔ LOA
+
+   234. Sample    635
+        File: image-000000641
+        Text: CÓ LOẠI BẰNG THÉP HOẶC COMPOSITE
+
+   235. Sample    636
+        File: image-000000642
+        Text: Cac cuu vung quoc hai
+
+   236. Sample    637
+        File: image-000000643
+        Text: co loai chi 100 m (M3);
+
+   237. Sample    638
+        File: image-000000644
+        Text: có loài cho hoa và hương thơm quanh năm
+
+   238. Sample    639
+        File: image-000000645
+        Text: Có Loại Chữ Viết To (Hiji Genho)
+
+   239. Sample    640
+        File: image-000000646
+        Text: Có Loài Có Kích Thước Nhỏ
+
+   240. Sample    641
+        File: image-000000647
+        Text: co loai co nguy co tuyet chung
+
+   241. Sample    642
+        File: image-000000648
+        Text: CÓ LOẠI DAO GĂM LƯỠI HÌNH TAM GIÁC
+
+   242. Sample    643
+        File: image-000000649
+        Text: Bức Xạ Điện Từ
+
+   243. Sample    644
+        File: image-000000650
+        Text: CÓ LOÀI GỖ LÕI HÌNH THÀNH TỪ RẤT SỚM
+
+   244. Sample    645
+        File: image-000000651
+        Text: có loại hạt rời phân tán như cát sỏi
+
+   245. Sample    646
+        File: image-000000652
+        Text: Có Loài Không Hình Thành Gỗ Lõi
+
+   246. Sample    647
+        File: image-000000653
+        Text: có loại nương chọc lỗ tra hạt giống
+
+   247. Sample    648
+        File: image-000000654
+        Text: Co loai tron them ca thit
+
+   248. Sample    649
+        File: image-000000655
+        Text: các đá bị kéo giãn cũng có thể tạo thành dạng thấu kính
+
+   249. Sample    650
+        File: image-000000656
+        Text: Co loai viet chu thao (goi la Gyo Sho Genho)
+
+   250. Sample    651
+        File: image-000000657
+        Text: cổ loa một lần nữa trở thành kinh đô của nước việt
+
+   251. Sample    652
+        File: image-000000658
+        Text: Cổ Loa (Nhà Ngô) Nay Đều Thuộc Về Hà Nội
+
+   252. Sample    653
+        File: image-000000659
+        Text: Cổ Loa sau một ngàn năm lại trở thành kinh đô của nước Việt
+
+   253. Sample    654
+        File: image-000000660
+        Text: "Có Loạt Có Chữ ""Hà Nội"""
+
+   254. Sample    655
+        File: image-000000661
+        Text: Có Loạt Để Trống
+
+   255. Sample    656
+        File: image-000000662
+        Text: Cac dac diem
+
+   256. Sample    657
+        File: image-000000663
+        Text: Cổ Loa Thời Nhà Thục Và Nhà Ngô
+
+   257. Sample    658
+        File: image-000000664
+        Text: cổ loa trở thành một di sản văn hóa
+
+   258. Sample    659
+        File: image-000000665
+        Text: Có loạt thì các chữ này được viết chân phương
+
+   259. Sample    660
+        File: image-000000666
+        Text: "Có Loạt Thì Có Chữ ""Lục Văn"""
+
+   260. Sample    661
+        File: image-000000667
+        Text: COLOBIA
+
+   261. Sample    662
+        File: image-000000668
+        Text: colobus polykomos
+
+   262. Sample    663
+        File: image-000000669
+        Text: CÁC ĐẶC ĐIỂM AN TOÀN CỦA LOẠT THỨ HAI
+
+   263. Sample    664
+        File: image-000000670
+        Text: COLOGNE CHARGERS
+
+   264. Sample    665
+        File: image-000000671
+        Text: Cologne Dodgers
+
+   265. Sample    666
+        File: image-000000672
+        Text: Cologne Falcons
+
+   266. Sample    668
+        File: image-000000675
+        Text: CỔ LÔI
+
+   267. Sample    669
+        File: image-000000676
+        Text: có lợi cho cách mạng
+
+   268. Sample    670
+        File: image-000000677
+        Text: Có Lợi Cho Địch
+
+   269. Sample    671
+        File: image-000000678
+        Text: Các đặc điểm bí mật
+
+   270. Sample    672
+        File: image-000000679
+        Text: co loi choi phong thu phan cong va dua tren suc ben
+
+   271. Sample    674
+        File: image-000000681
+        Text: có lợi cho phổi
+
+   272. Sample    675
+        File: image-000000682
+        Text: CÓ LỢI CHO TIẾN TRIỂN CỦA Y HỌC
+
+   273. Sample    676
+        File: image-000000683
+        Text: co loi cho viec khoi phuc va phat trien kinh te- xa hoi
+
+   274. Sample    677
+        File: image-000000684
+        Text: Có Lợi Cho Việc Phòng Ngừa Và Giảm Bớt Tội Phạm
+
+   275. Sample    678
+        File: image-000000685
+        Text: có lời giải
+
+   276. Sample    679
+        File: image-000000686
+        Text: có lợi gì đâu?
+
+   277. Sample    680
+        File: image-000000687
+        Text: có lợi ích bên ngoài do Pháp đại diện;
+
+   278. Sample    681
+        File: image-000000688
+        Text: Có Lời Tạ Tội Trái Lệnh Lúc Trước
+
+   279. Sample    682
+        File: image-000000689
+        Text: có lợi thế về công nghiệp nhờ nguồn điện rẻ
+
+   280. Sample    683
+        File: image-000000690
+        Text: có lợi thế về nền nhiệt độ
+
+   281. Sample    684
+        File: image-000000691
+        Text: Các đặc điểm cá nhân (ví dụ: Short
+
+   282. Sample    685
+        File: image-000000692
+        Text: co loi tuc
+
+   283. Sample    686
+        File: image-000000693
+        Text: coloma
+
+   284. Sample    688
+        File: image-000000695
+        Text: Colombia
+
+   285. Sample    689
+        File: image-000000696
+        Text: Colombia)
+
+   286. Sample    690
+        File: image-000000697
+        Text: Colombia: 146 - 150
+
+   287. Sample    691
+        File: image-000000698
+        Text: colombia (1810)
+
+   288. Sample    692
+        File: image-000000699
+        Text: colombia - 1 tháng 7 năm 1881
+
+   289. Sample    693
+        File: image-000000700
+        Text: Colombia: 20 tháng 7
+
+   290. Sample    694
+        File: image-000000701
+        Text: Colombia (CDMA2000 1x)
+
+   291. Sample    695
+        File: image-000000702
+        Text: Colombia Chú Trọng Thúc Đẩy Quan Hệ Với Các Nước Mỹ Latinh
+
+   292. Sample    696
+        File: image-000000703
+        Text: Colombia Cũng Là Một Thành Viên Của Cộng Đồng Quốc Gia Nam Mỹ
+
+   293. Sample    697
+        File: image-000000704
+        Text: Cac dac diem chinh
+
+   294. Sample    698
+        File: image-000000705
+        Text: Colombia Hoạt Động
+
+   295. Sample    700
+        File: image-000000707
+        Text: COLOMBIA L
+
+   296. Sample    703
+        File: image-000000710
+        Text: colombia là thành viên của liên hợp quốc
+
+   297. Sample    704
+        File: image-000000711
+        Text: Colombian: 35.971
+
+   298. Sample    705
+        File: image-000000712
+        Text: colombian league: 1991
+
+   299. Sample    706
+        File: image-000000713
+        Text: Các đặc điểm chung
+
+   300. Sample    708
+        File: image-000000715
+        Text: COLOMBIAN REAL - COLOMBIA
+
+   301. Sample    709
+        File: image-000000716
+        Text: Colombia ở Đông Nam
+
+   302. Sample    710
+        File: image-000000717
+        Text: COLOMBIA THUỘC KHU VỰC NAM MỸ;
+
+   303. Sample    711
+        File: image-000000718
+        Text: colombia (trước là bellsouth)
+
+   304. Sample    712
+        File: image-000000719
+        Text: colombia và caribe)
+
+   305. Sample    713
+        File: image-000000720
+        Text: Colombia Và Ireland (Năm 2011)
+
+   306. Sample    714
+        File: image-000000721
+        Text: Colombia Và Nam Tư
+
+   307. Sample    715
+        File: image-000000722
+        Text: Colombia va nhieu noi khac tren khap Chau My
+
+   308. Sample    716
+        File: image-000000723
+        Text: các đặc điểm cơ bản
+
+   309. Sample    717
+        File: image-000000724
+        Text: Colombia Và Peru
+
+   310. Sample    718
+        File: image-000000725
+        Text: Colombia va Tay Ban Nha dong dan hon
+
+   311. Sample    719
+        File: image-000000726
+        Text: COLOMBIA VỀ PHÍA TÂY BẮC
+
+   312. Sample    721
+        File: image-000000728
+        Text: colombino trophy
+
+   313. Sample    722
+        File: image-000000729
+        Text: colombo
+
+   314. Sample    723
+        File: image-000000730
+        Text: "Colombo
+
+   315. Sample    724
+        File: image-000000731
+        Text: Colombo 1883
+
+   316. Sample    725
+        File: image-000000732
+        Text: Colombo 1957 (3rd edition 1995)
+
+   317. Sample    726
+        File: image-000000733
+        Text: COLOMBO CÓ MỘT Ý TƯỞNG KHÁC
+
+   318. Sample    727
+        File: image-000000734
+        Text: Colombo da hua hen dieu do voi ho
+
+   319. Sample    728
+        File: image-000000735
+        Text: Colombo da viet ve chuyen di cua minh
+
+   320. Sample    729
+        File: image-000000736
+        Text: Colombo duoc mieu ta la nguoi co bo toc do
+
+   321. Sample    730
+        File: image-000000737
+        Text: Colombo là trường lâu đời nhất Sri Lanka
+
+   322. Sample    731
+        File: image-000000738
+        Text: colombo luôn nói rằng ông là người italia
+
+   323. Sample    732
+        File: image-000000739
+        Text: Colombo qua doi tai Valladolid
+
+   324. Sample    733
+        File: image-000000740
+        Text: COLOMBO STOCK EXCHANGE
+
+   325. Sample    734
+        File: image-000000741
+        Text: Colom Cũng Có Thể Là Một Cái Tên Bồ Đào Nha
+
+   326. Sample    735
+        File: image-000000742
+        Text: Colomer
+
+   327. Sample    736
+        File: image-000000743
+        Text: Colomesus
+
+   328. Sample    737
+        File: image-000000744
+        Text: Colón
+
+   329. Sample    738
+        File: image-000000745
+        Text: cỡ lớn
+
+   330. Sample    739
+        File: image-000000746
+        Text: Colón Costa Rica - Costa Rica
+
+   331. Sample    740
+        File: image-000000747
+        Text: Colonel
+
+   332. Sample    742
+        File: image-000000749
+        Text: Colonel G.D
+
+   333. Sample    743
+        File: image-000000750
+        Text: CƠ LONG
+
+   334. Sample    744
+        File: image-000000751
+        Text: Cổ Lộng
+
+   335. Sample    745
+        File: image-000000752
+        Text: Có Lông Cứng
+
+   336. Sample    746
+        File: image-000000753
+        Text: co long ham thich hoc hoi
+
+   337. Sample    747
+        File: image-000000754
+        Text: có lòng khoan dung
+
+   338. Sample    748
+        File: image-000000755
+        Text: Các Đặc Điểm Của Kinh Tế Tư Bản Chủ Nghĩa
+
+   339. Sample    749
+        File: image-000000756
+        Text: co long qua cam
+
+   340. Sample    750
+        File: image-000000757
+        Text: Cô Lồng Tiếng Cho Phim Xì Trum 2 Với Nsưt Thành Lộc
+
+   341. Sample    751
+        File: image-000000758
+        Text: cổ lộng và chí linh;
+
+   342. Sample    752
+        File: image-000000759
+        Text: có lòng vị tha
+
+   343. Sample    753
+        File: image-000000760
+        Text: có lông vũ và biết bay (phần lớn)
+
+   344. Sample    754
+        File: image-000000761
+        Text: co long yeu nguoi
+
+   345. Sample    755
+        File: image-000000762
+        Text: co long yeu nuoc trung vua von san
+
+   346. Sample    756
+        File: image-000000763
+        Text: colonia
+
+   347. Sample    757
+        File: image-000000764
+        Text: Colonia del Sacramento
+
+   348. Sample    758
+        File: image-000000765
+        Text: Colonial Armies in Southeast Asia
+
+   349. Sample    759
+        File: image-000000767
+        Text: colonial civil servant
+
+   350. Sample    760
+        File: image-000000768
+        Text: Colonial Encounters
+
+   351. Sample    761
+        File: image-000000769
+        Text: Colonialism: An International Social
+
+   352. Sample    762
+        File: image-000000770
+        Text: Colonialism Is Doomed
+
+   353. Sample    763
+        File: image-000000771
+        Text: COLONIAL OFFICE
+
+   354. Sample    764
+        File: image-000000772
+        Text: Các Đặc Điểm Của Từng Mệnh Giá
+
+   355. Sample    765
+        File: image-000000773
+        Text: colón salvador - el salvador
+
+   356. Sample    766
+        File: image-000000774
+        Text: có lỗ oculus lớn ở trong vòm trong
+
+   357. Sample    767
+        File: image-000000775
+        Text: "CÓ LỚP PHỦ DÀY 0,2 - 3 MÉT"
+
+   358. Sample    768
+        File: image-000000776
+        Text: Colorado
+
+   359. Sample    769
+        File: image-000000777
+        Text: COLORADO;
+
+   360. Sample    770
+        File: image-000000779
+        Text: Colorado: Knowledge Products;
+
+   361. Sample    771
+        File: image-000000780
+        Text: COLORADO (Ở CÁC QUẬN CONEJOS
+
+   362. Sample    773
+        File: image-000000782
+        Text: Colorado Springs
+
+   363. Sample    774
+        File: image-000000783
+        Text: colorado (ssn 788) - bắt đầu đóng tháng 3/2012
+
+   364. Sample    775
+        File: image-000000784
+        Text: colorado và cape canaveral
+
+   365. Sample    776
+        File: image-000000785
+        Text: Các Đặc Điểm Dễ Nhận Ra Ngay Đó Là Các Vết Đen Mặt Trời
+
+   366. Sample    777
+        File: image-000000786
+        Text: colorado vào ngày 25 đến 28 tháng 8
+
+   367. Sample    778
+        File: image-000000787
+        Text: Colorado va San Francisco
+
+   368. Sample    779
+        File: image-000000788
+        Text: Colorado về phía tây nam
+
+   369. Sample    780
+        File: image-000000789
+        Text: Colorado: Westview Press
+
+   370. Sample    781
+        File: image-000000790
+        Text: Color Atlas of Human Anatomy
+
+   371. Sample    782
+        File: image-000000791
+        Text: "color"" (Cac chu de ngan"
+
+   372. Sample    783
+        File: image-000000792
+        Text: Color Coins Of Palau
+
+   373. Sample    785
+        File: image-000000794
+        Text: Colorful
+
+   374. Sample    786
+        File: image-000000795
+        Text: Cac dac diem dia hinh
+
+   375. Sample    787
+        File: image-000000796
+        Text: Colorful)
+
+   376. Sample    788
+        File: image-000000797
+        Text: colorful ninja iromaki
+
+   377. Sample    789
+        File: image-000000798
+        Text: Colorful (phim)
+
+   378. Sample    790
+        File: image-000000799
+        Text: Color (Màu Sắc)
+
+   379. Sample    791
+        File: image-000000800
+        Text: (Color) Pete Smith - Penny Wisdom
+
+   380. Sample    792
+        File: image-000000801
+        Text: color picker
+
+   381. Sample    793
+        File: image-000000802
+        Text: có Lorrin Thurston
+
+   382. Sample    794
+        File: image-000000803
+        Text: Colors Straight Up
+
+   383. Sample    795
+        File: image-000000804
+        Text: (COLOR) WARNER BROS
+
+   384. Sample    796
+        File: image-000000805
+        Text: Colôsê Và Ephêxô Hay Không
+
+   385. Sample    797
+        File: image-000000807
+        Text: co lot vao ban ket giai Uc mo rong 2005
+
+   386. Sample    798
+        File: image-000000808
+        Text: COLOURFUL CONTEMPLATION
+
+   387. Sample    799
+        File: image-000000809
+        Text: Các đặc điểm địa lý
+
+   388. Sample    800
+        File: image-000000810
+        Text: colpmbo cũng đã nhìn thấy tobago
+
+   389. Sample    801
+        File: image-000000811
+        Text: Coltan (Khoáng Vật Thuộc Nhóm Columbit)
+
+   390. Sample    802
+        File: image-000000812
+        Text: col tiếng shilluk
+
+   391. Sample    804
+        File: image-000000814
+        Text: có lúa mì
+
+   392. Sample    805
+        File: image-000000815
+        Text: Cờ luân lưu của Chính phủ
+
+   393. Sample    806
+        File: image-000000816
+        Text: Cờ luân lưu của Chính phủ 2000
+
+   394. Sample    807
+        File: image-000000817
+        Text: Các Đặc Điểm Đó Cộng Với Những Khả Năng Thị Giác
+
+   395. Sample    808
+        File: image-000000818
+        Text: có luân thường về cha con
+
+   396. Sample    809
+        File: image-000000819
+        Text: Có Luật Chơi
+
+   397. Sample    810
+        File: image-000000820
+        Text: co luat mot giot mau
+
+   398. Sample    812
+        File: image-000000822
+        Text: (Có lúc
+
+   399. Sample    813
+        File: image-000000823
+        Text: Có lúc
+
+   400. Sample    814
+        File: image-000000824
+        Text: co luc
+
+   401. Sample    815
+        File: image-000000825
+        Text: Có Lúc Bị Giáng Xuống Làm Viên Cai Trạm
+
+   402. Sample    816
+        File: image-000000826
+        Text: co Luc bo va Tam tinh
+
+   403. Sample    817
+        File: image-000000827
+        Text: có lúc chiến đấu với những thế lực mạnh hơn hẳn
+
+   404. Sample    818
+        File: image-000000828
+        Text: coluccio salutati (1331-1406)
+
+   405. Sample    819
+        File: image-000000829
+        Text: các đặc điểm khác
+
+   406. Sample    820
+        File: image-000000830
+        Text: có lúc dùng con theo thánh ý
+
+   407. Sample    821
+        File: image-000000831
+        Text: co luc gan nhu bi bien mat
+
+   408. Sample    822
+        File: image-000000832
+        Text: có lúc giảm đáng kể
+
+   409. Sample    823
+        File: image-000000833
+        Text: CÓ LÚC HÁT Ở ÂM VỰC CAO
+
+   410. Sample    824
+        File: image-000000834
+        Text: Co luc khi gio tay bac thoi manh
+
+   411. Sample    825
+        File: image-000000835
+        Text: co luc khong dan dien
+
+   412. Sample    826
+        File: image-000000836
+        Text: Có Lúc Không Đầy 200 Người
+
+   413. Sample    827
+        File: image-000000837
+        Text: có lúc làm trắng xóa cả màn hình
+
+   414. Sample    828
+        File: image-000000838
+        Text: co luc luong co dong
+
+   415. Sample    829
+        File: image-000000839
+        Text: có lực lượng mạnh hơn
+
+   416. Sample    830
+        File: image-000000840
+        Text: có lực lượng thiện chiến
+
+   417. Sample    831
+        File: image-000000841
+        Text: co luc luong thuong truc hop ly
+
+   418. Sample    832
+        File: image-000000842
+        Text: có lúc một mình trông nom cả ba tờ báo ở sài gòn là đồng nai
+
+   419. Sample    833
+        File: image-000000843
+        Text: Có Lúc Nhà In Giục Gấp Quá
+
+   420. Sample    835
+        File: image-000000846
+        Text: BỨC XẠ ĐIỆN TỪ NÀY THƯỜNG GỌI LÀ SÓNG VI BA
+
+   421. Sample    836
+        File: image-000000847
+        Text: cac dac diem khac phai duoc su dung
+
+   422. Sample    837
+        File: image-000000848
+        Text: Co luc ong song nhu mot dien chu nho
+
+   423. Sample    838
+        File: image-000000849
+        Text: CÓ LÚC SADAT MUỐN BỎ VỀ
+
+   424. Sample    839
+        File: image-000000850
+        Text: CÓ LỰC SÚT MẠNH VÀ ĐỘ CHÍNH XÁC CAO
+
+   425. Sample    840
+        File: image-000000851
+        Text: có lúc suýt bị tử hình
+
+   426. Sample    841
+        File: image-000000852
+        Text: có lúc thêm titan cacbua
+
+   427. Sample    842
+        File: image-000000853
+        Text: có lúc thì chỉ lệch có một giờ
+
+   428. Sample    843
+        File: image-000000854
+        Text: có lúc thì lệch đến một tháng
+
+   429. Sample    844
+        File: image-000000855
+        Text: có lúc tựa như chẳng biết nói năng gì
+
+   430. Sample    845
+        File: image-000000857
+        Text: COLUI
+
+   431. Sample    846
+        File: image-000000858
+        Text: columba - ireland;
+
+   432. Sample    847
+        File: image-000000859
+        Text: COLUMBIA
+
+   433. Sample    848
+        File: image-000000860
+        Text: columbia chronologies of asian history and culture
+
+   434. Sample    849
+        File: image-000000861
+        Text: COLUMBIA ĐÃ PHÁT TRIỂN TỪ MỘT ĐẠI HỌC NHỎ
+
+   435. Sample    850
+        File: image-000000862
+        Text: columbia guide to the vietnam war (2004)
+
+   436. Sample    851
+        File: image-000000863
+        Text: Columbia Heights
+
+   437. Sample    852
+        File: image-000000864
+        Text: COLUMBIA LÀ MỘT THÀNH VIÊN CỦA IVY LEAGUE
+
+   438. Sample    854
+        File: image-000000866
+        Text: COLUMBIA PICTURES
+
+   439. Sample    855
+        File: image-000000867
+        Text: Columbia (roi nam 2003 trong qua trinh dap)
+
+   440. Sample    856
+        File: image-000000868
+        Text: Columbia's homepage
+
+   441. Sample    857
+        File: image-000000869
+        Text: Columbia Univ
+
+   442. Sample    858
+        File: image-000000870
+        Text: Columbia University
+
+   443. Sample    859
+        File: image-000000871
+        Text: Columbia University Press
+
+   444. Sample    860
+        File: image-000000873
+        Text: Columbus
+
+   445. Sample    861
+        File: image-000000874
+        Text: COLUMBUS: 51% CHO ESA
+
+   446. Sample    862
+        File: image-000000875
+        Text: Columbus moi dat chan len luc dia Bac My
+
+   447. Sample    863
+        File: image-000000876
+        Text: (COLUMBUS: OHIO STATE UNIVERSITY PRESS
+
+   448. Sample    864
+        File: image-000000877
+        Text: COLUMBUS: OHIO STATE UNIVERSITY PRESS
+
+   449. Sample    866
+        File: image-000000879
+        Text: Columnist
+
+   450. Sample    867
+        File: image-000000880
+        Text: columnist người mỹ
+
+   451. Sample    868
+        File: image-000000881
+        Text: col.univ.press
+
+   452. Sample    869
+        File: image-000000882
+        Text: có lượng giáng thủy lớn
+
+   453. Sample    870
+        File: image-000000883
+        Text: Có Lượng Lớn Công Nhân Di Cư Đến Từ Romania
+
+   454. Sample    871
+        File: image-000000884
+        Text: co luong mua khoang 1200mm hang nam
+
+   455. Sample    872
+        File: image-000000885
+        Text: có lượng mưa lớn
+
+   456. Sample    873
+        File: image-000000886
+        Text: Có Lượng Mưa Nhiều
+
+   457. Sample    874
+        File: image-000000887
+        Text: co luong mua trung binh kha lon
+
+   458. Sample    875
+        File: image-000000888
+        Text: có lương thảo đầy đủ
+
+   459. Sample    876
+        File: image-000000889
+        Text: có lượng truy cập khá lớn
+
+   460. Sample    877
+        File: image-000000890
+        Text: CÁC ĐẶC ĐIỂM NỔI BẬT
+
+   461. Sample    878
+        File: image-000000891
+        Text: cô luôn luôn nhớ những lời của jinbei
+
+   462. Sample    879
+        File: image-000000892
+        Text: "co luu luong khoang 2,990 m3/s (106,000 cu ft/s)"
+
+   463. Sample    880
+        File: image-000000893
+        Text: Có Lưu Vực Hẹp
+
+   464. Sample    881
+        File: image-000000894
+        Text: có lưu vực lớn
+
+   465. Sample    882
+        File: image-000000895
+        Text: cổ lũy
+
+   466. Sample    883
+        File: image-000000896
+        Text: Cổ Luỹ Cô Thôn
+
+   467. Sample    884
+        File: image-000000897
+        Text: Colwell Rr (Tháng 12 Năm 1996)
+
+   468. Sample    885
+        File: image-000000898
+        Text: Col.: Westview Press
+
+   469. Sample    886
+        File: image-000000899
+        Text: "Có Lý Có Tình Và Đúng Bản Chất Sự Việc."";"
+
+   470. Sample    887
+        File: image-000000900
+        Text: Có lý do để tin rằng
+
+   471. Sample    888
+        File: image-000000902
+        Text: CÁC ĐẶC ĐIỂM NỔI BẬT CỦA LÂU ĐÀI
+
+   472. Sample    889
+        File: image-000000903
+        Text: CO: LYNNE RIENNER
+
+   473. Sample    890
+        File: image-000000904
+        Text: co.: lynne rienner press
+
+   474. Sample    891
+        File: image-000000905
+        Text: CO: Lynne Rienner Publishers
+
+   475. Sample    892
+        File: image-000000906
+        Text: có lỵ sở đóng ở kỳ sơn
+
+   476. Sample    893
+        File: image-000000907
+        Text: Com
+
+   477. Sample    894
+        File: image-000000908
+        Text: cốm
+
+   478. Sample    895
+        File: image-000000909
+        Text: Com
+
+   479. Sample    896
+        File: image-000000910
+        Text: Có Mã Giao Dịch Là Vn-Index
+
+   480. Sample    897
+        File: image-000000911
+        Text: CÓ MÁI CHE
+
+   481. Sample    898
+        File: image-000000912
+        Text: CÓ MÁI LỢP NGÓI MŨI HÀI
+
+   482. Sample    899
+        File: image-000000913
+        Text: có mái lợp và cánh cửa đóng mở
+
+   483. Sample    901
+        File: image-000000915
+        Text: COMANCHE
+
+   484. Sample    902
+        File: image-000000916
+        Text: Comanche va Lipan Apache
+
+   485. Sample    903
+        File: image-000000917
+        Text: có màn có cảnh phân minh
+
+   486. Sample    904
+        File: image-000000918
+        Text: Có Mang Các Điều Kiện Cần Và Đủ
+
+   487. Sample    905
+        File: image-000000919
+        Text: có mạng đường dọc
+
+   488. Sample    906
+        File: image-000000920
+        Text: có màng hoàn toàn (totipalmate)
+
+   489. Sample    908
+        File: image-000000922
+        Text: CÓ MANG (MỘT SỐ CÓ PHỔI) VÀ SỐNG DƯỚI NƯỚC
+
+   490. Sample    909
+        File: image-000000923
+        Text: cỗ mặn gồm có bánh chưng
+
+   491. Sample    910
+        File: image-000000924
+        Text: Có Mảnh Được Nung Gần Thành Sành
+
+   492. Sample    911
+        File: image-000000925
+        Text: có màn hình cảm ứng để tương tác với người dùng
+
+   493. Sample    912
+        File: image-000000926
+        Text: Com an may cung khong no
+
+   494. Sample    914
+        File: image-000000928
+        Text: co man tau rong hon nhom I
+
+   495. Sample    915
+        File: image-000000929
+        Text: có mạo sam
+
+   496. Sample    916
+        File: image-000000930
+        Text: Cờ Mao Tiết
+
+   497. Sample    917
+        File: image-000000931
+        Text: comarcas cấp tỉnh
+
+   498. Sample    918
+        File: image-000000932
+        Text: Cơ Mật Bị Lộ
+
+   499. Sample    919
+        File: image-000000933
+        Text: có mặt cho Mac OS 9 và Mac OS X
+
+   500. Sample    920
+        File: image-000000934
+        Text: có mật danh là k-25
+
+   501. Sample    921
+        File: image-000000935
+        Text: các đặc điểm tổng quát
+
+   502. Sample    923
+        File: image-000000937
+        Text: Có Mặt Diễn Viên Marlene Dietrich
+
+   503. Sample    924
+        File: image-000000938
+        Text: "CÓ MẬT ĐỘ 5,918 G/CM3"
+
+   504. Sample    925
+        File: image-000000942
+        Text: có mặt khắp Đông Nam Á
+
+   505. Sample    926
+        File: image-000000943
+        Text: co mat khap noi tren De quoc Mong Co
+
+   506. Sample    928
+        File: image-000000945
+        Text: có mặt ở 27 trên tổng số 63 tỉnh
+
+   507. Sample    929
+        File: image-000000946
+        Text: Có Mặt Ở Cả Phía Bắc Và Phía Nam Cổng Thành Phố
+
+   508. Sample    930
+        File: image-000000947
+        Text: có mặt ở đàng ngoài vào những thời điểm này
+
+   509. Sample    931
+        File: image-000000949
+        Text: Có mặt sớm nhất ở Đà Lạt là Công giáo
+
+   510. Sample    932
+        File: image-000000950
+        Text: các đặc điểm trang trí
+
+   511. Sample    934
+        File: image-000000952
+        Text: có mặt tại 17 trên tổng số 63 tỉnh
+
+   512. Sample    935
+        File: image-000000953
+        Text: CÓ MẶT TẠI 18 TRÊN TỔNG SỐ 63 TỈNH
+
+   513. Sample    936
+        File: image-000000954
+        Text: CÓ MẶT TẠI 20 TRÊN TỔNG SỐ 63 TỈNH
+
+   514. Sample    938
+        File: image-000000956
+        Text: co mat tai 23 tren tong so 63 tinh
+
+   515. Sample    939
+        File: image-000000957
+        Text: có mặt tại 32 trên tổng số 63 tỉnh
+
+   516. Sample    940
+        File: image-000000958
+        Text: có mặt tại 34 trên tổng số 63 tỉnh
+
+   517. Sample    941
+        File: image-000000959
+        Text: co mat tai 39 tren tong so 63 tinh
+
+   518. Sample    943
+        File: image-000000961
+        Text: co mat tai 56 tren tong so 63 tinh
+
+   519. Sample    944
+        File: image-000000962
+        Text: có mặt tại 58 trên tổng số 63 tỉnh
+
+   520. Sample    945
+        File: image-000000963
+        Text: Có Mặt Tại 60 Trên Tổng Số 63 Tỉnh
+
+   521. Sample    946
+        File: image-000000964
+        Text: có mặt tại 7 trên tổng số 63 tỉnh
+
+   522. Sample    947
+        File: image-000000965
+        Text: có mặt tại nhiều tỉnh ở Nam Bộ
+
+   523. Sample    948
+        File: image-000000966
+        Text: CÓ MẶT TẠI TẤT CẢ 63 TỈNH
+
+   524. Sample    949
+        File: image-000000967
+        Text: có mặt trên cả hai nền tảng android và ios
+
+   525. Sample    950
+        File: image-000000968
+        Text: các đặc điểm tự nhiên của cameroon gồm có các bãi biển
+
+   526. Sample    951
+        File: image-000000969
+        Text: CÓ MẶT TRÊN NHIỀU HÒN ĐẢO
+
+   527. Sample    952
+        File: image-000000970
+        Text: co mat tren tat ca 63 tinh
+
+   528. Sample    953
+        File: image-000000971
+        Text: co mat tren tat ca cac trong dong
+
+   529. Sample    954
+        File: image-000000972
+        Text: Co mat tren thi truong
+
+   530. Sample    956
+        File: image-000000974
+        Text: Có Màu Đen Bởi Tanin Trong Rễ Cây.)
+
+   531. Sample    957
+        File: image-000000975
+        Text: có màu đen nhánh
+
+   532. Sample    958
+        File: image-000000976
+        Text: Có Màu Đen Nhánh Như Than Đá
+
+   533. Sample    959
+        File: image-000000977
+        Text: Có Màu Đen Và Lục
+
+   534. Sample    960
+        File: image-000000978
+        Text: có màu đỏ;
+
+   535. Sample    961
+        File: image-000000979
+        Text: Có màu đỏ
+
+   536. Sample    962
+        File: image-000000980
+        Text: co mau do hong
+
+   537. Sample    963
+        File: image-000000981
+        Text: CÓ MÀU ĐỎ VÀ HƯƠNG VỊ RIÊNG BIỆT
+
+   538. Sample    964
+        File: image-000000982
+        Text: co mau nhu vay la do chua nhieu hidro nen la mot chat cach dien
+
+   539. Sample    966
+        File: image-000000984
+        Text: Có Màu Trắng
+
+   540. Sample    967
+        File: image-000000985
+        Text: Các đặc điểm vật lý
+
+   541. Sample    968
+        File: image-000000986
+        Text: Có Màu Trắng Bạc
+
+   542. Sample    969
+        File: image-000000987
+        Text: Có Màu Trắng Đục
+
+   543. Sample    970
+        File: image-000000988
+        Text: có màu trắng xám
+
+   544. Sample    972
+        File: image-000000990
+        Text: có màu vàng
+
+   545. Sample    973
+        File: image-000000991
+        Text: CÓ MÀU VÀNG CHANH TƯƠI
+
+   546. Sample    974
+        File: image-000000992
+        Text: Có Màu Vàng Dạng Như Kim Tuyến Hay Như Hạt Tấm
+
+   547. Sample    975
+        File: image-000000993
+        Text: Có Màu Vàng Ngà
+
+   548. Sample    976
+        File: image-000000994
+        Text: có màu vàng tươi
+
+   549. Sample    977
+        File: image-000000995
+        Text: có màu xám sẫm - ánh xanh kim loại
+
+   550. Sample    978
+        File: image-000000996
+        Text: CÓ MÀU XÁM-XANH ÓNG ÁNH
+
+   551. Sample    979
+        File: image-000000997
+        Text: có màu xanh lá cây sáng hoặc tối
+
+   552. Sample    980
+        File: image-000000998
+        Text: co ma XEU
+
+   553. Sample    982
+        File: image-000001000
+        Text: co may hoa co la rat lon
+
+   554. Sample    983
+        File: image-000001001
+        Text: co may kieu veston.That lung mau nau dam
+
+   555. Sample    984
+        File: image-000001002
+        Text: CÓ MÂY MÙ BAO PHỦ
+
+   556. Sample    985
+        File: image-000001003
+        Text: "Co may nay chua 12,2 tan gali-71 long"
+
+   557. Sample    986
+        File: image-000001004
+        Text: Cỗ Máy Thời Gian
+
+   558. Sample    987
+        File: image-000001005
+        Text: Cac dac diem ve dia phuong hay dia ly (vi du: Scott
+
+   559. Sample    988
+        File: image-000001006
+        Text: Combat (1946)
+
+   560. Sample    989
+        File: image-000001007
+        Text: Combataircraft.Com - Fighters
+
+   561. Sample    990
+        File: image-000001008
+        Text: Combates y Capitulacion de Santiago de Cuba
+
+   562. Sample    991
+        File: image-000001009
+        Text: Combat Legend
+
+   563. Sample    992
+        File: image-000001010
+        Text: Combattler V
+
+   564. Sample    993
+        File: image-000001011
+        Text: Com-Ben
+
+   565. Sample    994
+        File: image-000001012
+        Text: Combinations of up to 1 cent
+
+   566. Sample    995
+        File: image-000001013
+        Text: CỐM BỘT DÙNG GẠO HOẶC NGÔ RANG VÀNG
+
+   567. Sample    996
+        File: image-000001014
+        Text: cac dac diem ve tinh cach
+
+   568. Sample    997
+        File: image-000001015
+        Text: cơm bụi
+
+   569. Sample    998
+        File: image-000001016
+        Text: cơm canh văng tung tóe dưới sảnh
+
+   570. Sample    999
+        File: image-000001017
+        Text: Com ca ri mit o Sri Lanka
+
+   571. Sample   1000
+        File: image-000001018
+        Text: comcast
+
+   572. Sample   1001
+        File: image-000001019
+        Text: COMCAST CABLE
+
+   573. Sample   1002
+        File: image-000001020
+        Text: Comcast chap dut hop dong
+
+   574. Sample   1003
+        File: image-000001021
+        Text: Comcast có trụ sở ở Philadelphia
+
+   575. Sample   1004
+        File: image-000001022
+        Text: Comcast đã bị chỉ trích với nhiều lý do
+
+   576. Sample   1005
+        File: image-000001023
+        Text: cơm cháy hải sản
+
+   577. Sample   1006
+        File: image-000001024
+        Text: Cơm Cháy Ninh Bình
+
+   578. Sample   1007
+        File: image-000001025
+        Text: Com chay - Ruou nep
+
+   579. Sample   1008
+        File: image-000001026
+        Text: Cốm Chiêm Không Khác Cốm Mùa
+
+   580. Sample   1009
+        File: image-000001027
+        Text: CƠM CHIÊN DƯƠNG CHÂU
+
+   581. Sample   1011
+        File: image-000001029
+        Text: cơm chiên hải sản
+
+   582. Sample   1012
+        File: image-000001030
+        Text: cốm cuối mùa
+
+   583. Sample   1013
+        File: image-000001031
+        Text: com cuoi mua hat thuong to
+
+   584. Sample   1014
+        File: image-000001032
+        Text: cốm đãi qua nhiều lần với nước sạch
+
+   585. Sample   1015
+        File: image-000001033
+        Text: Com dep
+
+   586. Sample   1016
+        File: image-000001034
+        Text: cốm dẹp:
+
+   587. Sample   1017
+        File: image-000001035
+        Text: Com dep thinh hanh tai cac tinh Tra Vinh
+
+   588. Sample   1018
+        File: image-000001036
+        Text: CƠM ĐĨA: THỊNH HÀNH Ở CÁC ĐÔ THỊ (CƠM BỤI)
+
+   589. Sample   1019
+        File: image-000001037
+        Text: CƠM ĐỎ
+
+   590. Sample   1020
+        File: image-000001038
+        Text: cơm dừa
+
+   591. Sample   1021
+        File: image-000001039
+        Text: cơm dừa phải dày
+
+   592. Sample   1022
+        File: image-000001040
+        Text: CƠM ĐƯỢC ĐỂ TRONG CHÉN VÀ RÓT NƯỚC ĐÓT
+
+   593. Sample   1023
+        File: image-000001041
+        Text: Com duoc do chin
+
+   594. Sample   1024
+        File: image-000001042
+        Text: Com duoc lam chu yeu vao luc giap hat
+
+   595. Sample   1025
+        File: image-000001043
+        Text: Cốm được làm theo hai cách
+
+   596. Sample   1026
+        File: image-000001044
+        Text: Cốm Được Làm Từ Thóc Nếp
+
+   597. Sample   1027
+        File: image-000001045
+        Text: bức xạ gama cảm ứng
+
+   598. Sample   1028
+        File: image-000001046
+        Text: CÁC ĐẶC KHU KINH TẾ BAO GỒM LA HỒ
+
+   599. Sample   1029
+        File: image-000001047
+        Text: Com duoc rang trong lua nho
+
+   600. Sample   1030
+        File: image-000001048
+        Text: Com duoc tron nuoc theo ty le nhat dinh
+
+   601. Sample   1031
+        File: image-000001049
+        Text: Cơm Dương Châu
+
+   602. Sample   1032
+        File: image-000001050
+        Text: Co Me
+
+   603. Sample   1033
+        File: image-000001051
+        Text: Come Around (M.I.A
+
+   604. Sample   1034
+        File: image-000001052
+        Text: comecon
+
+   605. Sample   1035
+        File: image-000001053
+        Text: COMEDIA
+
+   606. Sample   1036
+        File: image-000001054
+        Text: Come Drink with Me (1966) - Bandit
+
+   607. Sample   1037
+        File: image-000001055
+        Text: COMEDY
+
+   608. Sample   1038
+        File: image-000001056
+        Text: comedy (ca
+
+   609. Sample   1040
+        File: image-000001058
+        Text: COMEDY CENTRAL
+
+   610. Sample   1041
+        File: image-000001059
+        Text: comedy field
+
+   611. Sample   1042
+        File: image-000001060
+        Text: (comedy) hal roach - the music box
+
+   612. Sample   1043
+        File: image-000001061
+        Text: (Comedy) Jack Chertok - How to Sleep
+
+   613. Sample   1044
+        File: image-000001062
+        Text: comedy (licensed 19 tháng 1 năm 1629;
+
+   614. Sample   1045
+        File: image-000001063
+        Text: (comedy) lou brock - so this is harris!
+
+   615. Sample   1046
+        File: image-000001064
+        Text: comedy (performed 1598;
+
+   616. Sample   1047
+        File: image-000001065
+        Text: comedy (performed 1599;
+
+   617. Sample   1048
+        File: image-000001066
+        Text: comedy (performed 1601;
+
+   618. Sample   1049
+        File: image-000001067
+        Text: comedy (performed 1609;
+
+   619. Sample   1050
+        File: image-000001068
+        Text: COMEDY (PERFORMED 1610;
+
+   620. Sample   1051
+        File: image-000001069
+        Text: Comedy (Performed 1616;
+
+   621. Sample   1052
+        File: image-000001070
+        Text: Comedy (Performed 31 Tháng 10 Năm 1614;
+
+   622. Sample   1053
+        File: image-000001071
+        Text: COMEDY (PERFORMED FEB
+
+   623. Sample   1054
+        File: image-000001072
+        Text: Comedy: Phim anime hai (nhu Lu ngoc
+
+   624. Sample   1055
+        File: image-000001073
+        Text: COME INTO MY WORLD (CATHY DENNIS
+
+   625. Sample   1056
+        File: image-000001074
+        Text: Come Into My World (Fischerspooner Mix)
+
+   626. Sample   1057
+        File: image-000001075
+        Text: có mẹ là người Hải Phòng
+
+   627. Sample   1058
+        File: image-000001076
+        Text: cố mệnh...
+
+   628. Sample   1059
+        File: image-000001077
+        Text: co menh gia cho ca hai loai la dola va pounds/shillings
+
+   629. Sample   1060
+        File: image-000001078
+        Text: coment
+
+   630. Sample   1061
+        File: image-000001079
+        Text: come on
+
+   631. Sample   1062
+        File: image-000001081
+        Text: có mép phía tây đã bị đứt gãy và uốn rõ rệt
+
+   632. Sample   1063
+        File: image-000001082
+        Text: Comer in the USA)
+
+   633. Sample   1064
+        File: image-000001083
+        Text: Comesa
+
+   634. Sample   1065
+        File: image-000001084
+        Text: Come See The Paradise
+
+   635. Sample   1066
+        File: image-000001086
+        Text: comet
+
+   636. Sample   1067
+        File: image-000001087
+        Text: Come Tell Me How You Live
+
+   637. Sample   1068
+        File: image-000001088
+        Text: Comet In Moominland
+
+   638. Sample   1069
+        File: image-000001089
+        Text: comet lucifer
+
+   639. Sample   1070
+        File: image-000001090
+        Text: Come Together cho ra đĩa đơn top 40 đầu tiên
+
+   640. Sample   1071
+        File: image-000001091
+        Text: comex và dow jones indexes
+
+   641. Sample   1073
+        File: image-000001093
+        Text: comey có gốc ai len
+
+   642. Sample   1074
+        File: image-000001094
+        Text: Comey Lớn Lên Ở Allendale
+
+   643. Sample   1075
+        File: image-000001095
+        Text: ComfortDelGro Corporation Limited
+
+   644. Sample   1076
+        File: image-000001096
+        Text: Comfort Stand Recordings
+
+   645. Sample   1077
+        File: image-000001097
+        Text: cơm gạo để làm cơm thết đãi du khách
+
+   646. Sample   1078
+        File: image-000001098
+        Text: cơm gà tam kỳ
+
+   647. Sample   1079
+        File: image-000001099
+        Text: CỐM GIÀ
+
+   648. Sample   1080
+        File: image-000001100
+        Text: cốm giữa mùa thường dùng để làm chả cốm;
+
+   649. Sample   1081
+        File: image-000001101
+        Text: Cơm hến: đặc sản Huế
+
+   650. Sample   1082
+        File: image-000001102
+        Text: Comic-Con Magazine
+
+   651. Sample   1083
+        File: image-000001103
+        Text: Các Đặc Sản Biển Hải Hậu
+
+   652. Sample   1084
+        File: image-000001104
+        Text: "có Michael Jackson và những người khác"""
+
+   653. Sample   1085
+        File: image-000001105
+        Text: CÓ MICHEL HENRY (1922 - 2002)
+
+   654. Sample   1086
+        File: image-000001106
+        Text: Comic Party
+
+   655. Sample   1087
+        File: image-000001107
+        Text: comic party revolution ova
+
+   656. Sample   1088
+        File: image-000001108
+        Text: Comic Party Special
+
+   657. Sample   1089
+        File: image-000001109
+        Text: comics
+
+   658. Sample   1090
+        File: image-000001110
+        Text: "Có ""Miệng"" Như Miệng Người Làm Chỗ Ra Vào"
+
+   659. Sample   1091
+        File: image-000001111
+        Text: cờ Milano bên phải
+
+   660. Sample   1092
+        File: image-000001112
+        Text: Comilla
+
+   661. Sample   1093
+        File: image-000001113
+        Text: COMILLA VÀ GAZIPUR
+
+   662. Sample   1094
+        File: image-000001114
+        Text: comilla và sylhet
+
+   663. Sample   1095
+        File: image-000001115
+        Text: coming from 2.1% in 2004
+
+   664. Sample   1096
+        File: image-000001116
+        Text: Coming Up For Air
+
+   665. Sample   1097
+        File: image-000001118
+        Text: co Minh Khiem Duong
+
+   666. Sample   1098
+        File: image-000001119
+        Text: COMINS
+
+   667. Sample   1099
+        File: image-000001120
+        Text: Comins (2001)
+
+   668. Sample   1100
+        File: image-000001121
+        Text: Comisión Nacional De Bancos Y Seguros
+
+   669. Sample   1101
+        File: image-000001122
+        Text: COMISKEY
+
+   670. Sample   1103
+        File: image-000001125
+        Text: comixology
+
+   671. Sample   1104
+        File: image-000001126
+        Text: cơm lam
+
+   672. Sample   1105
+        File: image-000001127
+        Text: các đặc sản từ thịt dê
+
+   673. Sample   1106
+        File: image-000001128
+        Text: Cơm Lam Cephalostachyum
+
+   674. Sample   1107
+        File: image-000001129
+        Text: CƠM LAM: GẠO NẾP NƯƠNG CHO VÀO ỐNG TRE
+
+   675. Sample   1108
+        File: image-000001130
+        Text: Com lam tu giong nep vang gat khi con non
+
+   676. Sample   1109
+        File: image-000001131
+        Text: cốm làng vòng
+
+   677. Sample   1110
+        File: image-000001132
+        Text: COML - CENSUS OF MARINE LIFE
+
+   678. Sample   1111
+        File: image-000001133
+        Text: COM LÊ
+
+   679. Sample   1112
+        File: image-000001134
+        Text: cơm lép
+
+   680. Sample   1113
+        File: image-000001135
+        Text: cốm loại 2 hay cốm mộc
+
+   681. Sample   1114
+        File: image-000001136
+        Text: commagene
+
+   682. Sample   1115
+        File: image-000001137
+        Text: COMMANDANT-IN-CHIEF
+
+   683. Sample   1116
+        File: image-000001138
+        Text: Command & Conquer
+
+   684. Sample   1117
+        File: image-000001139
+        Text: command & conquer 3: tiberium wars
+
+   685. Sample   1118
+        File: image-000001140
+        Text: Commander in Chief
+
+   686. Sample   1119
+        File: image-000001141
+        Text: Commander Task Force 76 News
+
+   687. Sample   1120
+        File: image-000001142
+        Text: Commando
+
+   688. Sample   1123
+        File: image-000001145
+        Text: Commelina abliqua
+
+   689. Sample   1124
+        File: image-000001146
+        Text: COMMELINA AFRICANA - THÀI LÀI CHÂU PHI
+
+   690. Sample   1125
+        File: image-000001147
+        Text: Các Đặc Tính
+
+   691. Sample   1126
+        File: image-000001148
+        Text: COMMELINA AURICULATA
+
+   692. Sample   1127
+        File: image-000001149
+        Text: Commelina caroliniana
+
+   693. Sample   1128
+        File: image-000001150
+        Text: commelinaceae: họ thài lài
+
+   694. Sample   1129
+        File: image-000001151
+        Text: Commelina coelestis (syn
+
+   695. Sample   1130
+        File: image-000001152
+        Text: Commelina condensata
+
+   696. Sample   1131
+        File: image-000001153
+        Text: Commelina cyanea
+
+   697. Sample   1132
+        File: image-000001154
+        Text: Commelina dianthifolia
+
+   698. Sample   1133
+        File: image-000001155
+        Text: Commelina Diffusa
+
+   699. Sample   1134
+        File: image-000001156
+        Text: Cac dac tinh co ban
+
+   700. Sample   1135
+        File: image-000001157
+        Text: Commelina Elegans)
+
+   701. Sample   1136
+        File: image-000001158
+        Text: Commelina erecta (syn
+
+   702. Sample   1137
+        File: image-000001159
+        Text: Commelina forskaolaei)
+
+   703. Sample   1138
+        File: image-000001160
+        Text: Commelina Forskaolii (Syn
+
+   704. Sample   1139
+        File: image-000001161
+        Text: Commelina gambiae
+
+   705. Sample   1140
+        File: image-000001162
+        Text: Commelina hasskarlii
+
+   706. Sample   1141
+        File: image-000001163
+        Text: Commelina hirtella
+
+   707. Sample   1142
+        File: image-000001164
+        Text: Commelina kotschyi
+
+   708. Sample   1143
+        File: image-000001165
+        Text: Commelina latifolia
+
+   709. Sample   1144
+        File: image-000001166
+        Text: commelina leiacarpa
+
+   710. Sample   1145
+        File: image-000001167
+        Text: Commelina lukei
+
+   711. Sample   1146
+        File: image-000001168
+        Text: Commelina Maculata
+
+   712. Sample   1148
+        File: image-000001170
+        Text: COMMELINANAE
+
+   713. Sample   1149
+        File: image-000001171
+        Text: Commelina Nigritana
+
+   714. Sample   1150
+        File: image-000001172
+        Text: COMMELINA NUDIFLORA
+
+   715. Sample   1151
+        File: image-000001173
+        Text: Commelina pallida
+
+   716. Sample   1152
+        File: image-000001174
+        Text: Commelina paludosa
+
+   717. Sample   1153
+        File: image-000001175
+        Text: commelina rufipes
+
+   718. Sample   1154
+        File: image-000001176
+        Text: commelina sellowiana
+
+   719. Sample   1155
+        File: image-000001177
+        Text: COMMELINA SPHAERORRHIZOMA
+
+   720. Sample   1156
+        File: image-000001178
+        Text: COMMELINA STANDLEYI
+
+   721. Sample   1157
+        File: image-000001179
+        Text: commelina subalbescens
+
+   722. Sample   1158
+        File: image-000001180
+        Text: Commelina suffruticosa
+
+   723. Sample   1159
+        File: image-000001181
+        Text: Commelina texcocona
+
+   724. Sample   1160
+        File: image-000001182
+        Text: COMMELINA TUBEROSA
+
+   725. Sample   1161
+        File: image-000001183
+        Text: Commelina Tuberosa)
+
+   726. Sample   1162
+        File: image-000001184
+        Text: Commelina undulata
+
+   727. Sample   1163
+        File: image-000001185
+        Text: Commelina virginica
+
+   728. Sample   1164
+        File: image-000001186
+        Text: Commelinidae
+
+   729. Sample   1166
+        File: image-000001188
+        Text: Commentary
+
+   730. Sample   1167
+        File: image-000001189
+        Text: commentary about jack ma and alibaba's yahoo!
+
+   731. Sample   1168
+        File: image-000001190
+        Text: các đặc tính đáng lưu ý
+
+   732. Sample   1169
+        File: image-000001191
+        Text: Commercenet Singapore
+
+   733. Sample   1170
+        File: image-000001192
+        Text: Commerce Sport
+
+   734. Sample   1171
+        File: image-000001193
+        Text: Commercetrust Limited
+
+   735. Sample   1172
+        File: image-000001194
+        Text: Commercial War
+
+   736. Sample   1173
+        File: image-000001195
+        Text: COMMERZBANK
+
+   737. Sample   1174
+        File: image-000001196
+        Text: Commerzbank Ag Và Dresdner Bank Ag
+
+   738. Sample   1175
+        File: image-000001197
+        Text: COMMERZBANK-ARENA (BÓNG ĐÁ)
+
+   739. Sample   1176
+        File: image-000001198
+        Text: Cốm Mễ Trì;
+
+   740. Sample   1177
+        File: image-000001199
+        Text: Bức xạ hạt
+
+   741. Sample   1178
+        File: image-000001200
+        Text: các đặc tính định nghĩa của lớp quang phổ m
+
+   742. Sample   1179
+        File: image-000001201
+        Text: cốm mễ trì: mỏng hơn và không dẻo bằng cốm vòng
+
+   743. Sample   1180
+        File: image-000001202
+        Text: commewijne
+
+   744. Sample   1181
+        File: image-000001203
+        Text: Commissioner
+
+   745. Sample   1182
+        File: image-000001204
+        Text: Committee on Animal Nutrition (1986)
+
+   746. Sample   1184
+        File: image-000001206
+        Text: Commodore
+
+   747. Sample   1185
+        File: image-000001207
+        Text: COMMODORE 64
+
+   748. Sample   1186
+        File: image-000001208
+        Text: CÁC ĐẶC TÍNH NỔI BẬT
+
+   749. Sample   1187
+        File: image-000001209
+        Text: Common
+
+   750. Sample   1188
+        File: image-000001210
+        Text: Common Commercial Policy)
+
+   751. Sample   1189
+        File: image-000001211
+        Text: common content
+
+   752. Sample   1190
+        File: image-000001212
+        Text: Common Courage Press
+
+   753. Sample   1191
+        File: image-000001213
+        Text: common in the united states:
+
+   754. Sample   1192
+        File: image-000001214
+        Text: Cac dac tinh oxi hoa
+
+   755. Sample   1193
+        File: image-000001215
+        Text: Common law offences
+
+   756. Sample   1194
+        File: image-000001216
+        Text: Commonly Called Woolly Legs
+
+   757. Sample   1195
+        File: image-000001217
+        Text: Common Mango
+
+   758. Sample   1196
+        File: image-000001218
+        Text: COMMON MARKET)
+
+   759. Sample   1197
+        File: image-000001219
+        Text: commons:category:atlas of north america
+
+   760. Sample   1199
+        File: image-000001221
+        Text: Common Sense and Nuclear Warfare
+
+   761. Sample   1200
+        File: image-000001222
+        Text: Common Sense In Mp3 Audio At Americana Phonic
+
+   762. Sample   1201
+        File: image-000001223
+        Text: common sense media
+
+   763. Sample   1202
+        File: image-000001224
+        Text: Commonwealth Hall
+
+   764. Sample   1203
+        File: image-000001225
+        Text: Commonwealth Secretariat
+
+   765. Sample   1204
+        File: image-000001226
+        Text: Communicate
+
+   766. Sample   1205
+        File: image-000001228
+        Text: các đặc trưng
+
+   767. Sample   1206
+        File: image-000001229
+        Text: Communications in Niue
+
+   768. Sample   1207
+        File: image-000001230
+        Text: Communications in Saint Lucia
+
+   769. Sample   1208
+        File: image-000001231
+        Text: Communications Satellites Article By Nasa
+
+   770. Sample   1209
+        File: image-000001232
+        Text: Communications Server
+
+   771. Sample   1210
+        File: image-000001233
+        Text: COMMUNICATIONS (TRUYỀN TIN)
+
+   772. Sample   1211
+        File: image-000001234
+        Text: communicative
+
+   773. Sample   1212
+        File: image-000001235
+        Text: Communicator
+
+   774. Sample   1213
+        File: image-000001236
+        Text: Community
+
+   775. Sample   1215
+        File: image-000001238
+        Text: Community Of Portuguese Speaking Countries
+
+   776. Sample   1216
+        File: image-000001239
+        Text: Community Policing Medal
+
+   777. Sample   1217
+        File: image-000001240
+        Text: Commutators in Quantum Mechanics
+
+   778. Sample   1218
+        File: image-000001241
+        Text: cơm nắm: cơm nấu chín tới
+
+   779. Sample   1220
+        File: image-000001243
+        Text: Com nong.
+
+   780. Sample   1224
+        File: image-000001247
+        Text: có mối liên hệ gần
+
+   781. Sample   1225
+        File: image-000001248
+        Text: có mối liên hệ lẫn nhau
+
+   782. Sample   1226
+        File: image-000001249
+        Text: có mối liên hệ trực tiếp với việc tu khổ hạnh (sa
+
+   783. Sample   1228
+        File: image-000001251
+        Text: có mối quan hệ hữu cơ với nhau
+
+   784. Sample   1229
+        File: image-000001252
+        Text: có mối quan hệ với tín đồ hồi giáo các nước ả rập
+
+   785. Sample   1230
+        File: image-000001253
+        Text: Các Đặc Trưng Của Đồng Bằng:
+
+   786. Sample   1231
+        File: image-000001254
+        Text: có môi trường tốt đẹp
+
+   787. Sample   1232
+        File: image-000001255
+        Text: Como Khoảng 1.00 M
+
+   788. Sample   1234
+        File: image-000001257
+        Text: có mõm ngắn
+
+   789. Sample   1235
+        File: image-000001258
+        Text: Como nacio la Republica de Colombia
+
+   790. Sample   1236
+        File: image-000001259
+        Text: co mo nhung khoa thi tam truong de lay cu nhan
+
+   791. Sample   1237
+        File: image-000001260
+        Text: Comores
+
+   792. Sample   1238
+        File: image-000001261
+        Text: - Các đặc trưng của đường cao tốc:
+
+   793. Sample   1239
+        File: image-000001262
+        Text: COMORIA
+
+   794. Sample   1240
+        File: image-000001263
+        Text: Comorian Franc
+
+   795. Sample   1241
+        File: image-000001264
+        Text: Comorian franc - Comoros
+
+   796. Sample   1242
+        File: image-000001265
+        Text: CÓ MỞ RỘNG RA BÁO CỦA MỘT SỐ NGÀNH NGHỀ
+
+   797. Sample   1243
+        File: image-000001266
+        Text: COMOROS
+
+   798. Sample   1244
+        File: image-000001267
+        Text: COMOROS - 29 THÁNG 7 NĂM 1976
+
+   799. Sample   1245
+        File: image-000001268
+        Text: COMOROS: 6 THÁNG 7
+
+   800. Sample   1246
+        File: image-000001269
+        Text: Các Đặc Trưng Của Ngôn Ngữ Còn Được Thể Hiện
+
+   801. Sample   1247
+        File: image-000001270
+        Text: comoros độc lập đến nay
+
+   802. Sample   1248
+        File: image-000001271
+        Text: Comoros Không Có Hệ Thống Đại Học Ngoài Một Số Trường Sư Phạm
+
+   803. Sample   1249
+        File: image-000001272
+        Text: Comoros (khu vuc Nam Phi)
+
+   804. Sample   1250
+        File: image-000001273
+        Text: Comoros là Cộng hòa Hồi giáo Liên bang
+
+   805. Sample   1251
+        File: image-000001274
+        Text: Comoros nằm ở Đông Phi
+
+   806. Sample   1252
+        File: image-000001275
+        Text: Các đặc trưng của spam
+
+   807. Sample   1253
+        File: image-000001276
+        Text: Comoros tro thanh vung lanh tho hai ngoai cua Phap tu nam 1958
+
+   808. Sample   1254
+        File: image-000001277
+        Text: COMOROS TUYÊN BỐ ĐỘC LẬP NĂM 1975
+
+   809. Sample   1256
+        File: image-000001279
+        Text: "CÓ MỘT BẢN CHÉP LÀ ""QUẢNG LỢI"""
+
+   810. Sample   1257
+        File: image-000001280
+        Text: có một bàn cờ ngang dọc chỉ có 13x13 tạo thành 169 giao điểm
+
+   811. Sample   1258
+        File: image-000001281
+        Text: CÓ MỘT BẢN CỰC LÀM VỎ NỐI MÁT
+
+   812. Sample   1261
+        File: image-000001284
+        Text: Các Đặc Trưng Của Vườn Quốc Gia
+
+   813. Sample   1263
+        File: image-000001286
+        Text: Co mot bo trong chinh phu phu trach ve ton giao
+
+   814. Sample   1264
+        File: image-000001287
+        Text: Có Một Bộ Xương Ngoài (Bộ Xương Vĩnh Viễn)
+
+   815. Sample   1265
+        File: image-000001288
+        Text: có một buổi xem trước cho nhân vật chuyên ngành
+
+   816. Sample   1266
+        File: image-000001289
+        Text: Có Một Cách Điệu Thanh Thản
+
+   817. Sample   1267
+        File: image-000001290
+        Text: "có một cảnh với một tấm bảng viết ""on this spot in 1989"
+
+   818. Sample   1268
+        File: image-000001291
+        Text: có một câu chuyện vui rằng vào đời nhà minh
+
+   819. Sample   1269
+        File: image-000001292
+        Text: Co mot cau noi cua Wayne Gretzky ma toi yeu thich
+
+   820. Sample   1270
+        File: image-000001293
+        Text: Có Một Cây Cột Đá Cao
+
+   821. Sample   1271
+        File: image-000001294
+        Text: có một cây hoa đào mọc đã lâu đời
+
+   822. Sample   1272
+        File: image-000001295
+        Text: Có Một Cây Quế
+
+   823. Sample   1273
+        File: image-000001296
+        Text: có một chất sinh rất huyền diệu
+
+   824. Sample   1274
+        File: image-000001297
+        Text: có một chư hầu là nước đường nổi loạn
+
+   825. Sample   1275
+        File: image-000001298
+        Text: Cac dac trung noi bat
+
+   826. Sample   1276
+        File: image-000001299
+        Text: Co mot co cau nghi vien luong vien
+
+   827. Sample   1277
+        File: image-000001300
+        Text: Có một cô gái giống Oigimi đến tìm gặp Nakanokimi
+
+   828. Sample   1279
+        File: image-000001302
+        Text: có một con gái
+
+   829. Sample   1280
+        File: image-000001303
+        Text: Có Một Con Gái:
+
+   830. Sample   1281
+        File: image-000001304
+        Text: có một con gái là lý nạp
+
+   831. Sample   1282
+        File: image-000001305
+        Text: CÓ MỘT CỘNG ĐỒNG BAHÁ'Í NHỎ
+
+   832. Sample   1283
+        File: image-000001306
+        Text: CÓ MỘT CỘNG ĐỒNG HISPANIC ĐÁNG KỂ
+
+   833. Sample   1285
+        File: image-000001308
+        Text: Có một cộng đồng Hồi giáo nhỏ ở Haiti
+
+   834. Sample   1286
+        File: image-000001309
+        Text: bức xạ hawking
+
+   835. Sample   1287
+        File: image-000001310
+        Text: Có một cộng đồng người Shan khá lớn tại Sri Lanka
+
+   836. Sample   1289
+        File: image-000001312
+        Text: Co mot cong dong nho o Paysandu
+
+   837. Sample   1290
+        File: image-000001313
+        Text: CÁC ĐẶC TRƯNG QUAN TRỌNG
+
+   838. Sample   1291
+        File: image-000001314
+        Text: có một con mắt nhỏ
+
+   839. Sample   1292
+        File: image-000001315
+        Text: Có một con trai:
+
+   840. Sample   1293
+        File: image-000001316
+        Text: Có một cơ quan lập pháp được bầu ra
+
+   841. Sample   1294
+        File: image-000001317
+        Text: có một cửa đi lớn
+
+   842. Sample   1295
+        File: image-000001318
+        Text: các đặc trưng trên có liên quan chặt chẽ với nhau
+
+   843. Sample   1296
+        File: image-000001319
+        Text: CÓ MỘT CỬA RA VÀO
+
+   844. Sample   1297
+        File: image-000001320
+        Text: có một cuộc nổi dậy của người Đảng Hạng
+
+   845. Sample   1298
+        File: image-000001321
+        Text: có một cuộc sống độc lập
+
+   846. Sample   1299
+        File: image-000001322
+        Text: CÁC ĐẶC TRƯNG TỰ NHIÊN
+
+   847. Sample   1300
+        File: image-000001323
+        Text: có một cuộc tuần hành lớn tại Hồng Kông
+
+   848. Sample   1301
+        File: image-000001324
+        Text: Có một đặc điểm dễ nhận thấy ở đây
+
+   849. Sample   1302
+        File: image-000001325
+        Text: co mot dai doi truong
+
+   850. Sample   1303
+        File: image-000001326
+        Text: Co mot dai phat song thuong mai
+
+   851. Sample   1304
+        File: image-000001327
+        Text: Có Một Dải Rừng Nguyên Sinh Lớn
+
+   852. Sample   1305
+        File: image-000001328
+        Text: có một đàn chim của phan huỳnh điểu
+
+   853. Sample   1306
+        File: image-000001329
+        Text: Các Đặc Trưng Và Tiếp Cận
+
+   854. Sample   1307
+        File: image-000001330
+        Text: Co mot dang du lich nua
+
+   855. Sample   1308
+        File: image-000001332
+        Text: Có Một Điều Chắc Chắn
+
+   856. Sample   1310
+        File: image-000001334
+        Text: có một điều khá chua xót đối với nhà vua quá cố
+
+   857. Sample   1311
+        File: image-000001335
+        Text: các đá cũng như thế
+
+   858. Sample   1312
+        File: image-000001336
+        Text: có một điều trùng hợp là
+
+   859. Sample   1313
+        File: image-000001337
+        Text: CÓ MỘT ĐỊNH MỆNH ĐẶC BIỆT
+
+   860. Sample   1314
+        File: image-000001338
+        Text: có một đoạn của thái hành sơn nằm trên ranh giới của hà nam
+
+   861. Sample   1315
+        File: image-000001339
+        Text: có một đội tàu bay điều khiển từ xa
+
+   862. Sample   1316
+        File: image-000001340
+        Text: Có Một Động Cơ
+
+   863. Sample   1317
+        File: image-000001341
+        Text: có một đồn tuyển mộ của lục quân hoa kỳ tại utulei
+
+   864. Sample   1318
+        File: image-000001342
+        Text: Các Đặc Vụ Gián Điệp Chìm
+
+   865. Sample   1319
+        File: image-000001343
+        Text: co mot dot dan nhap cu tu Canada
+
+   866. Sample   1320
+        File: image-000001344
+        Text: co mot dua con trai ten Jack
+
+   867. Sample   1321
+        File: image-000001345
+        Text: có một đường băng dài 3200 mét
+
+   868. Sample   1323
+        File: image-000001347
+        Text: có một ghế trong ban điều hành của tesla
+
+   869. Sample   1324
+        File: image-000001348
+        Text: co mot gia dinh song hanh phuc o nong trai ven bien
+
+   870. Sample   1326
+        File: image-000001350
+        Text: Có Một Giai Đoạn
+
+   871. Sample   1327
+        File: image-000001351
+        Text: Có Một Giai Đoạn Ngắn Nơi Đây Gồm: Tỉnh Nam Định
+
+   872. Sample   1328
+        File: image-000001352
+        Text: Có một giáo khu cho toàn bộ đất nước
+
+   873. Sample   1329
+        File: image-000001353
+        Text: bức xạ hawking gây nhiều tranh cãi
+
+   874. Sample   1331
+        File: image-000001355
+        Text: Có một hạt đặc biệt
+
+   875. Sample   1332
+        File: image-000001356
+        Text: các đá được chia thành 4 cấp:?
+
+   876. Sample   1333
+        File: image-000001357
+        Text: có một hệ thống thang cuốn lớn và các vỉa hè di động
+
+   877. Sample   1334
+        File: image-000001358
+        Text: có một hình ảnh của các danh hiệu
+
+   878. Sample   1335
+        File: image-000001359
+        Text: có một hoặc một số ngành chế tạo tăng trưởng nhanh chóng
+
+   879. Sample   1336
+        File: image-000001360
+        Text: có một ít điền sản
+
+   880. Sample   1337
+        File: image-000001361
+        Text: Có Một Ít Người Là Gốc Việt Nam
+
+   881. Sample   1338
+        File: image-000001362
+        Text: Có một ít người lính thì nghỉ ngơi
+
+   882. Sample   1339
+        File: image-000001363
+        Text: có một ít phương quốc được Hạ thất phân phong
+
+   883. Sample   1340
+        File: image-000001364
+        Text: Có Một Kênh Riêng Biệt Gọi Là Bbc Hd
+
+   884. Sample   1341
+        File: image-000001365
+        Text: có một khí hậu ôn hòa
+
+   885. Sample   1342
+        File: image-000001366
+        Text: có một khối lớn ở giữa và hai khối ở hai bên
+
+   886. Sample   1344
+        File: image-000001368
+        Text: có một khuynh hướng kết hợp 2 môn học này
+
+   887. Sample   1345
+        File: image-000001369
+        Text: CÓ MỘT KÝ HIỆU KHÁC
+
+   888. Sample   1346
+        File: image-000001370
+        Text: có một lần
+
+   889. Sample   1347
+        File: image-000001371
+        Text: Co mot lan ngu trua
+
+   890. Sample   1348
+        File: image-000001372
+        Text: các đa hình cấp cao của nhiều protein của p
+
+   891. Sample   1349
+        File: image-000001373
+        Text: CÓ MỘT LẦN NHÀ THỜ THẾ GIỚI GỌI TÔI LẠI VÀ HỎI
+
+   892. Sample   1350
+        File: image-000001374
+        Text: CÔ MỘT LẦN NỮA GIÀNH HUY CHƯƠNG BẠC
+
+   893. Sample   1351
+        File: image-000001375
+        Text: Co mot lan su doan cua Rommel dua theo cach danh nay
+
+   894. Sample   1352
+        File: image-000001376
+        Text: có một lần tại cối kê tổ chức hội minh bộ lạc
+
+   895. Sample   1353
+        File: image-000001377
+        Text: cac dai bac ngung nha dan vao lau dai
+
+   896. Sample   1354
+        File: image-000001378
+        Text: CÓ MỘT LOẠI CÁ ĐỊA PHƯƠNG GỌI LÀ CÁ GIANG ĐOÀN
+
+   897. Sample   1355
+        File: image-000001379
+        Text: có một loài cây rỗng lòng gọi là phù tang hay khổng tang
+
+   898. Sample   1356
+        File: image-000001380
+        Text: Co mot loai trong ngu boi (voi 60 NST): S
+
+   899. Sample   1358
+        File: image-000001382
+        Text: Có Một Loạt Ở Mặt Sau Có Hai Chữ Vạn Thọ
+
+   900. Sample   1359
+        File: image-000001383
+        Text: có một lời đồn
+
+   901. Sample   1360
+        File: image-000001384
+        Text: Có Một Lớp Thứ Ba
+
+   902. Sample   1361
+        File: image-000001385
+        Text: Có Một Lứa Một Năm
+
+   903. Sample   1362
+        File: image-000001386
+        Text: có một lượng fan nhất định rồi
+
+   904. Sample   1363
+        File: image-000001387
+        Text: có một luồng không khí vào bờ
+
+   905. Sample   1364
+        File: image-000001388
+        Text: có một lượng lớn diện tích sườn đồi
+
+   906. Sample   1365
+        File: image-000001389
+        Text: có một mạng lưới đường sắt khá phát triển
+
+   907. Sample   1366
+        File: image-000001390
+        Text: CÓ MỘT MẬT ĐỘ DÂN SỐ 731 NGƯỜI/KM2
+
+   908. Sample   1367
+        File: image-000001391
+        Text: co mot mau chuyen viet rang
+
+   909. Sample   1368
+        File: image-000001392
+        Text: có một miệng núi lửa mới
+
+   910. Sample   1369
+        File: image-000001393
+        Text: CÓ MỘT MÔ HÌNH HƠI KHÁC BIỆT VỀ KHÍ HẬU
+
+   911. Sample   1370
+        File: image-000001395
+        Text: có một Mr
+
+   912. Sample   1371
+        File: image-000001396
+        Text: Có Một Mùa Đông Khô Và Lạnh
+
+   913. Sample   1373
+        File: image-000001398
+        Text: CÓ MỘT MÙA MƯA RÕ RÀNG
+
+   914. Sample   1374
+        File: image-000001399
+        Text: "có một mức ""trần"""
+
+   915. Sample   1375
+        File: image-000001400
+        Text: CÓ MỘT NỀN VĂN HÓA ĐA DẠNG
+
+   916. Sample   1376
+        File: image-000001401
+        Text: CÓ MỘT NGÀNH KINH TẾ TRỞ NÊN THỊNH VƯỢNG SAU NỘI CHIẾN TẠI TEXAS LÀ BÒ
+
+   917. Sample   1377
+        File: image-000001402
+        Text: có một nghị hội riêng
+
+   918. Sample   1378
+        File: image-000001403
+        Text: CÓ MỘT NGHỊ VIỆN ĐỐI LẬP (HỆ THỐNG ĐA ĐẢNG);
+
+   919. Sample   1379
+        File: image-000001404
+        Text: CÓ MỘT NGHỊ VIỆN ĐƠN VIỆN GỒM 50 THÀNH VIÊN
+
+   920. Sample   1380
+        File: image-000001405
+        Text: có một ngoại lệ áp dụng đối với các thành phố của trung quốc
+
+   921. Sample   1381
+        File: image-000001406
+        Text: có một ngoại lệ đáng ghi nhận
+
+   922. Sample   1382
+        File: image-000001407
+        Text: Có một ngôi mộ
+
+   923. Sample   1383
+        File: image-000001408
+        Text: Co mot ngon ngu am nhac te nhi
+
+   924. Sample   1384
+        File: image-000001409
+        Text: Co mot ngon ngu gioi han cac nut
+
+   925. Sample   1385
+        File: image-000001410
+        Text: CÓ MỘT NGƯỜI CAI TRỊ
+
+   926. Sample   1386
+        File: image-000001411
+        Text: Có Một Người Tế Tửu
+
+   927. Sample   1387
+        File: image-000001412
+        Text: Có Một Người Tiên Phong Tạo Nên Ấn Độ Giáo
+
+   928. Sample   1389
+        File: image-000001414
+        Text: có một nhân vật tiên đoán rằng
+
+   929. Sample   1390
+        File: image-000001415
+        Text: Có một nhà thờ Anh giáo (Giáo hội của Thánh Phaolô)
+
+   930. Sample   1391
+        File: image-000001416
+        Text: có một nhóm các nhà thờ chọn cột trụ là khối trụ
+
+   931. Sample   1392
+        File: image-000001417
+        Text: CÓ MỘT NHÓM NHỎ PHẬT GIÁO TRÊN ĐẢO POHNPEI
+
+   932. Sample   1393
+        File: image-000001418
+        Text: CÓ MỘT NHÓM THỢ VẼ Ở NỘI TẠO
+
+   933. Sample   1394
+        File: image-000001419
+        Text: Co mot niem tin sai lam rang New Mexico
+
+   934. Sample   1395
+        File: image-000001420
+        Text: Có Một Nơi Dành Riêng Để Thờ Cúng Vị Thần Này
+
+   935. Sample   1396
+        File: image-000001421
+        Text: Có một nửa nhân viên quốc hội ủng hộ hoàng gia
+
+   936. Sample   1397
+        File: image-000001422
+        Text: có một nửa số nhà máy đã bị đóng cửa
+
+   937. Sample   1398
+        File: image-000001423
+        Text: CÓ MỘT ÔNG ĐỖ HƯƠNG CỐNG TỚI XIN MỔ TRÂU ĐỂ GIỖ CHA
+
+   938. Sample   1399
+        File: image-000001424
+        Text: có một ông lão nuôi hai người con
+
+   939. Sample   1400
+        File: image-000001425
+        Text: Có Một Ông Trùm Truyền Hình
+
+   940. Sample   1401
+        File: image-000001426
+        Text: Có một phần gọi là Aesop's Village
+
+   941. Sample   1402
+        File: image-000001427
+        Text: cac dai bieu cua Tay Tang
+
+   942. Sample   1404
+        File: image-000001429
+        Text: có một phần vật chất và nghệ thuật
+
+   943. Sample   1405
+        File: image-000001430
+        Text: có một phần xuất khẩu
+
+   944. Sample   1407
+        File: image-000001432
+        Text: có một phong cách riêng biệt
+
+   945. Sample   1408
+        File: image-000001433
+        Text: CÓ MỘT PHONG TỤC PHỔ BIẾN LÀ BẠN BÈ
+
+   946. Sample   1409
+        File: image-000001434
+        Text: có một quan coi các hoạn quan nữa
+
+   947. Sample   1410
+        File: image-000001435
+        Text: CÓ MỘT QUẬN THÚ COI VỀ DÂN SỰ
+
+   948. Sample   1411
+        File: image-000001436
+        Text: có một quy tắc chung là phải được quan sát
+
+   949. Sample   1412
+        File: image-000001437
+        Text: các đại biểu của trung quốc
+
+   950. Sample   1413
+        File: image-000001438
+        Text: có một sân bay ở comoro
+
+   951. Sample   1414
+        File: image-000001439
+        Text: Có Một Sân Bay Quốc Tế
+
+   952. Sample   1415
+        File: image-000001440
+        Text: có một sảnh vinh danh (hall of fame)
+
+   953. Sample   1416
+        File: image-000001441
+        Text: có một số ảnh hưởng đến Trung Quốc
+
+   954. Sample   1418
+        File: image-000001443
+        Text: Có Một Số Bản Đồ Liên Quan Đến Abkhazia
+
+   955. Sample   1419
+        File: image-000001444
+        Text: Có Một Số Bản Đồ Liên Quan Đến Albania
+
+   956. Sample   1420
+        File: image-000001445
+        Text: Các đại biểu của trường phái này bao gồm Smith
+
+   957. Sample   1422
+        File: image-000001447
+        Text: có một số bản đồ liên quan đến ascension island
+
+   958. Sample   1423
+        File: image-000001448
+        Text: có một số bản đồ liên quan đến Bosnia and Herzegovina
+
+   959. Sample   1424
+        File: image-000001449
+        Text: co mot so ban do lien quan den Bulgaria
+
+   960. Sample   1425
+        File: image-000001450
+        Text: Có Một Số Bản Đồ Liên Quan Đến Croatia
+
+   961. Sample   1426
+        File: image-000001451
+        Text: Có Một Số Bản Đồ Liên Quan Đến Cyprus
+
+   962. Sample   1427
+        File: image-000001452
+        Text: CÓ MỘT SỐ BẢN ĐỒ LIÊN QUAN ĐẾN FRENCH POLYNESIA
+
+   963. Sample   1428
+        File: image-000001453
+        Text: co mot so ban do lien quan den Germany
+
+   964. Sample   1429
+        File: image-000001454
+        Text: có một số bản đồ liên quan đến Ghana
+
+   965. Sample   1430
+        File: image-000001455
+        Text: có một số bản đồ liên quan đến grenada
+
+   966. Sample   1431
+        File: image-000001456
+        Text: có một số bản đồ liên quan đến Iran
+
+   967. Sample   1432
+        File: image-000001457
+        Text: có một số bản đồ liên quan đến iraq
+
+   968. Sample   1433
+        File: image-000001458
+        Text: Có Một Số Bản Đồ Liên Quan Đến Ireland
+
+   969. Sample   1434
+        File: image-000001459
+        Text: CÓ MỘT SỐ BẢN ĐỒ LIÊN QUAN ĐẾN JAMAICA
+
+   970. Sample   1436
+        File: image-000001461
+        Text: có một số bản đồ liên quan đến liechtenstein
+
+   971. Sample   1437
+        File: image-000001462
+        Text: có một số bản đồ liên quan đến Macau.Macbeth
+
+   972. Sample   1438
+        File: image-000001463
+        Text: có một số bản đồ liên quan đến Madagascar
+
+   973. Sample   1439
+        File: image-000001464
+        Text: có một số bản đồ liên quan đến mali
+
+   974. Sample   1440
+        File: image-000001465
+        Text: co mot so ban do lien quan den Malta
+
+   975. Sample   1441
+        File: image-000001466
+        Text: có một số bản đồ liên quan đến mayotte
+
+   976. Sample   1442
+        File: image-000001467
+        Text: có một số bản đồ liên quan đến Mongolia
+
+   977. Sample   1443
+        File: image-000001468
+        Text: có một số bản đồ liên quan đến Oman
+
+   978. Sample   1444
+        File: image-000001469
+        Text: có một số bản đồ liên quan đến Pakistan
+
+   979. Sample   1445
+        File: image-000001470
+        Text: có một số bản đồ liên quan đến papua new guinea
+
+   980. Sample   1446
+        File: image-000001471
+        Text: Có Một Số Bản Đồ Liên Quan Đến Paraguay
+
+   981. Sample   1447
+        File: image-000001472
+        Text: co mot so ban do lien quan den Peru
+
+   982. Sample   1448
+        File: image-000001473
+        Text: Có Một Số Bản Đồ Liên Quan Đến Portugal
+
+   983. Sample   1449
+        File: image-000001474
+        Text: CÓ MỘT SỐ BẢN ĐỒ LIÊN QUAN ĐẾN SAN MARINO
+
+   984. Sample   1450
+        File: image-000001475
+        Text: Có Một Số Bản Đồ Liên Quan Đến Saudi Arabia
+
+   985. Sample   1451
+        File: image-000001476
+        Text: có một số bản đồ liên quan đến slovakia
+
+   986. Sample   1452
+        File: image-000001477
+        Text: co mot so ban do lien quan den Solomon Islands
+
+   987. Sample   1453
+        File: image-000001478
+        Text: co mot so ban do lien quan den South Africa
+
+   988. Sample   1454
+        File: image-000001479
+        Text: có một số bản đồ liên quan đến sudan
+
+   989. Sample   1455
+        File: image-000001480
+        Text: có một số bản đồ liên quan đến Syria
+
+   990. Sample   1456
+        File: image-000001481
+        Text: có một số bản đồ liên quan đến tanzania
+
+   991. Sample   1457
+        File: image-000001482
+        Text: co mot so ban do lien quan den Tunisia
+
+   992. Sample   1459
+        File: image-000001484
+        Text: Có Một Số Bản Đồ Liên Quan Đến Ukraine
+
+   993. Sample   1460
+        File: image-000001485
+        Text: có một số bản đồ liên quan đến zimbabwe
+
+   994. Sample   1461
+        File: image-000001486
+        Text: có một số bằng chứng
+
+   995. Sample   1462
+        File: image-000001487
+        Text: Có một số bằng chứng nhỏ
+
+   996. Sample   1463
+        File: image-000001488
+        Text: có một số bệnh chủ yếu ảnh hưởng tới nữ
+
+   997. Sample   1464
+        File: image-000001489
+        Text: CÓ MỘT SỐ BƯU CỤC TRÊN TOÀN THÀNH PHỐ
+
+   998. Sample   1465
+        File: image-000001490
+        Text: có một số cách điều trị để làm giảm triệu chứng
+
+   999. Sample   1466
+        File: image-000001491
+        Text: có một số câu như sau:
+
+  1000. Sample   1467
+        File: image-000001492
+        Text: CÓ MỘT SỐ CÂY NGÀNH THÔNG MỌC
+
+  1001. Sample   1468
+        File: image-000001493
+        Text: CÓ MỘT SỐ CHẤT
+
+  1002. Sample   1469
+        File: image-000001494
+        Text: có một số chế độ làm việc giống với ưu thế của AK-47
+
+  1003. Sample   1470
+        File: image-000001495
+        Text: có một số chỉ trích đối với công ước này
+
+  1004. Sample   1471
+        File: image-000001496
+        Text: có một số cơ quan và ủy ban phụ trợ
+
+  1005. Sample   1472
+        File: image-000001497
+        Text: có một số cửa hàng đã khá nổi tiếng
+
+  1006. Sample   1473
+        File: image-000001498
+        Text: Bức Xạ Mặt Trời
+
+  1007. Sample   1475
+        File: image-000001500
+        Text: Co mot so de xuat rang
+
+  1008. Sample   1476
+        File: image-000001501
+        Text: quả (ngoại trừ lạm phát)
+
+  1009. Sample   1477
+        File: image-000001502
+        Text: Chức năng của tài chính
+
+  1010. Sample   1478
+        File: image-000001503
+        Text: Đây là chức năng tạo lập các nguồn tài chính, thể
+
+  1011. Sample   1479
+        File: image-000001504
+        Text: hiện khả năng tổ chức khai thác các nguồn tài
+
+  1012. Sample   1481
+        File: image-000001506
+        Text: Việc huy động vốn phải tuân thủ cơ chế thị trường,
+
+  1013. Sample   1482
+        File: image-000001507
+        Text: quan hệ cung cầu và giá cả của vốn
+
+  1014. Sample   1483
+        File: image-000001508
+        Text: Chức năng phân phối của tài chính là một khả năng
+
+  1015. Sample   1484
+        File: image-000001509
+        Text: khách quan của phạm trù tài chính
+
+  1016. Sample   1485
+        File: image-000001510
+        Text: Con người nhận thức và vận dụng khả năng khách
+
+  1017. Sample   1486
+        File: image-000001511
+        Text: quan đó để tổ chức việc phân phối của cải xã hội
+
+  1018. Sample   1489
+        File: image-000001514
+        Text: công cụ phân phối
+
+  1019. Sample   1490
+        File: image-000001515
+        Text: Chức năng phân phối của tài chính là chức năng mà
+
+  1020. Sample   1493
+        File: image-000001518
+        Text: khác nhau, để sử dụng cho những mục đích khác
+
+  1021. Sample   1495
+        File: image-000001520
+        Text: nhau của đời sống xã hội
+
+  1022. Sample   1496
+        File: image-000001521
+        Text: Phân phối qua tài chính là sự phân phối tổng sản
+
+  1023. Sample   1497
+        File: image-000001522
+        Text: phẩm xã hội dưới hình thức giá trị
+
+  1024. Sample   1498
+        File: image-000001523
+        Text: Thông qua chức năng này, các quỹ tiền tệ tập trung
+
+  1025. Sample   1499
+        File: image-000001524
+        Text: và không tập trung được hình thành và sử dụng theo
+
+  1026. Sample   1500
+        File: image-000001525
+        Text: những mục đích nhất định
+
+  1027. Sample   1501
+        File: image-000001526
+        Text: Phân phối thông qua tài chính gồm
+
+  1028. Sample   1503
+        File: image-000001528
+        Text: cơ sở, đó là các khâu tham gia trực tiếp vào các
+
+  1029. Sample   1506
+        File: image-000001531
+        Text: quá trình sản xuất mà chỉ nhằm đảm bảo hoạt động
+
+  1030. Sample   1507
+        File: image-000001532
+        Text: bình thường của xã hội)
+
+  1031. Sample   1508
+        File: image-000001533
+        Text: Tuy nhiên, thực tế phân phối được chia thành 3
+
+  1032. Sample   1510
+        File: image-000001535
+        Text: Tín dụng
+
+  1033. Sample   1512
+        File: image-000001537
+        Text: Ngân sách nhà nước
+
+  1034. Sample   1513
+        File: image-000001538
+        Text: Phân phối hoàn lại có điều kiện
+
+  1035. Sample   1514
+        File: image-000001539
+        Text: Bảo hiểm
+
+  1036. Sample   1515
+        File: image-000001540
+        Text: Đối tượng phân phối là của cải xã hội dưới hình
+
+  1037. Sample   1517
+        File: image-000001542
+        Text: trong xã hội
+
+  1038. Sample   1518
+        File: image-000001543
+        Text: Xét về mặt nội dung, nguồn tài chính bao gồm các
+
+  1039. Sample   1519
+        File: image-000001544
+        Text: bộ phận
+
+  1040. Sample   1520
+        File: image-000001545
+        Text: Bộ phận của cải xã hội mới được tạo ra trong kỳ -
+
+  1041. Sample   1521
+        File: image-000001546
+        Text: Tổng sản phẩm trong nước GDP
+
+  1042. Sample   1524
+        File: image-000001549
+        Text: Bộ phận của cải được chuyển từ nước ngoài vào và
+
+  1043. Sample   1525
+        File: image-000001550
+        Text: bộ phận của cải từ trong nước chuyển ra nước ngoài
+
+  1044. Sample   1529
+        File: image-000001554
+        Text: tại dưới dạng
+
+  1045. Sample   1530
+        File: image-000001555
+        Text: Nguồn tài chính hữu hình
+
+  1046. Sample   1531
+        File: image-000001556
+        Text: Nguồn tài chính vô hình
+
+  1047. Sample   1532
+        File: image-000001557
+        Text: Chủ thể phân phối
+
+  1048. Sample   1533
+        File: image-000001558
+        Text: nhà nước, doanh nghiệp, tổ chức xã hội, hộ gia
+
+  1049. Sample   1534
+        File: image-000001559
+        Text: đình, cá nhân
+
+  1050. Sample   1537
+        File: image-000001562
+        Text: đích khác nhau của các chủ thể trong xã hội
+
+  1051. Sample   1538
+        File: image-000001563
+        Text: Đặc điểm của phân phối
+
+  1052. Sample   1539
+        File: image-000001564
+        Text: Là sự phân phối chỉ diễn ra dưới hình thức giá
+
+  1053. Sample   1540
+        File: image-000001565
+        Text: trị, nó không kèm theo sự thay đổi hình thái giá
+
+  1054. Sample   1541
+        File: image-000001566
+        Text: Là sự phân phối luôn luôn gắn liền với sự hình
+
+  1055. Sample   1543
+        File: image-000001568
+        Text: Là quá trình phân phối diễn ra một cách thường
+
+  1056. Sample   1544
+        File: image-000001569
+        Text: xuyên, liên tục bao gồm cả phân phối lần đầu và
+
+  1057. Sample   1545
+        File: image-000001570
+        Text: phân phối lại
+
+  1058. Sample   1546
+        File: image-000001571
+        Text: Phân phối lần đầu sản phẩm xã hội là quá trình
+
+  1059. Sample   1547
+        File: image-000001572
+        Text: phân phối chỉ diễn ra ở lĩnh vực sản xuất cho
+
+  1060. Sample   1548
+        File: image-000001573
+        Text: những chủ thể tham gia vào quá trình tạo ra của
+
+  1061. Sample   1549
+        File: image-000001574
+        Text: cải vật chất hay thực hiện các dịch vụ
+
+  1062. Sample   1550
+        File: image-000001575
+        Text: doanh nghiệp, người lao động, nhà nước, ngân hàng,
+
+  1063. Sample   1551
+        File: image-000001576
+        Text: Kết quả phân phối
+
+  1064. Sample   1552
+        File: image-000001577
+        Text: Hình thành nên các phần thu nhập của các chủ thể
+
+  1065. Sample   1553
+        File: image-000001578
+        Text: phân phối
+
+  1066. Sample   1554
+        File: image-000001579
+        Text: Phân phối lại là quá trình tiếp tục phân phối
+
+  1067. Sample   1555
+        File: image-000001580
+        Text: những phần thu nhập cơ bản đã hình thành qua phân
+
+  1068. Sample   1557
+        File: image-000001582
+        Text: nhiều nhu cầu khác nhau, thỏa mãn nhiều lợi ích
+
+  1069. Sample   1558
+        File: image-000001583
+        Text: khác nhau trong xã hội
+
+  1070. Sample   1559
+        File: image-000001584
+        Text: Đây là chức năng kiểm tra sự vận động của các
+
+  1071. Sample   1560
+        File: image-000001585
+        Text: nguồn tài chính trong quá trình tạo lập và sử dụng
+
+  1072. Sample   1561
+        File: image-000001586
+        Text: các quỹ tiền tệ
+
+  1073. Sample   1563
+        File: image-000001588
+        Text: các quá trình phân phối tổng sản phẩm xã hội dưới
+
+  1074. Sample   1566
+        File: image-000001591
+        Text: độ tài chính của Nhà nước
+
+  1075. Sample   1568
+        File: image-000001593
+        Text: chính trong các lĩnh vực khác nhau của nền kinh tế
+
+  1076. Sample   1569
+        File: image-000001594
+        Text: quốc dân, nhưng có quan hệ hữu cơ với nhau về việc
+
+  1077. Sample   1570
+        File: image-000001595
+        Text: hình thành và sử dụng các quỹ tiền tệ ở các chủ
+
+  1078. Sample   1571
+        File: image-000001596
+        Text: thể kinh tế - xã hội hoạt động trong lĩnh vực đó
+
+  1079. Sample   1572
+        File: image-000001597
+        Text: Hệ thống tài chính bao gồm
+
+  1080. Sample   1573
+        File: image-000001598
+        Text: Tài chính công (gồm ngân sách nhà nước và các quỹ
+
+  1081. Sample   1574
+        File: image-000001599
+        Text: ngoài ngân sách)
+
+  1082. Sample   1575
+        File: image-000001600
+        Text: Tài chính doanh nghiệp
+
+  1083. Sample   1576
+        File: image-000001601
+        Text: Thị trường tài chính (gồm thị trường tiền tệ và
+
+  1084. Sample   1577
+        File: image-000001602
+        Text: thị trường vốn)
+
+  1085. Sample   1579
+        File: image-000001604
+        Text: Tài chính các tổ chức xã hội
+
+  1086. Sample   1584
+        File: image-000001609
+        Text: vẫn đi
+
+  1087. Sample   1585
+        File: image-000001610
+        Text: một chân Lưu trữ ngày 27 tháng 11 năm 2012 tại
+
+  1088. Sample   1586
+        File: image-000001611
+        Text: Marketing (tiếng Việt
+
+  1089. Sample   1588
+        File: image-000001613
+        Text: truyền thông nhằm mục đích đưa hàng hoá hoặc dịch
+
+  1090. Sample   1589
+        File: image-000001614
+        Text: vụ từ nơi sản xuất hay các doanh nghiệp tới người
+
+  1091. Sample   1590
+        File: image-000001615
+        Text: tiêu dùng cũng như là tạo dựng mối quan hệ giữa
+
+  1092. Sample   1591
+        File: image-000001616
+        Text: doanh nghiệp và khách hàng
+
+  1093. Sample   1592
+        File: image-000001617
+        Text: Marketing lấy nền tảng vào việc tập trung vào
+
+  1094. Sample   1593
+        File: image-000001618
+        Text: khách hàng làm một trong những yếu tố hàng đầu
+
+  1095. Sample   1594
+        File: image-000001619
+        Text: trong quản lý và phát triển doanh nghiệp cũng như
+
+  1096. Sample   1595
+        File: image-000001620
+        Text: tăng lợi thế cạnh tranh trên thị trường
+
+  1097. Sample   1596
+        File: image-000001621
+        Text: Hiệp hội Tiếp thị Mỹ (American Marketing
+
+  1098. Sample   1598
+        File: image-000001623
+        Text: "Tiếp thị là hoạt động, tập hợp các tổ chức và quy
+
+  1099. Sample   1599
+        File: image-000001624
+        Text: trình nhằm tạo ra, giao tiếp, phân phối và trao
+
+  1100. Sample   1600
+        File: image-000001625
+        Text: đổi các sản phẩm có giá trị cho khách hàng, đối
+
+  1101. Sample   1601
+        File: image-000001626
+        Text: tác và xã hội nói chung
+
+  1102. Sample   1603
+        File: image-000001628
+        Text: nhân hoặc tập thể đạt được những gì họ cần và muốn
+
+  1103. Sample   1605
+        File: image-000001630
+        Text: do giá trị của các sản phẩm và dịch vụ với nhau
+
+  1104. Sample   1606
+        File: image-000001631
+        Text: (MM - Kotler)
+
+  1105. Sample   1607
+        File: image-000001632
+        Text: Theo định nghĩa dành cho các nhà quản lý,
+
+  1106. Sample   1608
+        File: image-000001633
+        Text: marketing được ví như "nghệ thuật bán hàng", nhưng
+
+  1107. Sample   1610
+        File: image-000001635
+        Text: marketing thật ra không nằm ở chỗ bán sản phẩm
+
+  1108. Sample   1611
+        File: image-000001636
+        Text: Peter Drucker, nhà lý thuyết quản lý hàng đầu cho
+
+  1109. Sample   1612
+        File: image-000001637
+        Text: "Nhưng mục đích của marketing là làm sao để biết
+
+  1110. Sample   1613
+        File: image-000001638
+        Text: và hiểu rõ khách hàng thật tốt sao cho sản phẩm
+
+  1111. Sample   1614
+        File: image-000001639
+        Text: hoặc dịch vụ thích hợp nhất với người đó, và tự nó
+
+  1112. Sample   1615
+        File: image-000001640
+        Text: sẽ bán được nó
+
+  1113. Sample   1618
+        File: image-000001643
+        Text: Từ đó, việc hình thành nên sản phẩm hoặc dịch vụ
+
+  1114. Sample   1619
+        File: image-000001644
+        Text: mới trở nên cần thiết để tạo ra chúng (sự sẵn sàng
+
+  1115. Sample   1620
+        File: image-000001645
+        Text: mua sắm để "tự nó bán được nó")"
+
+  1116. Sample   1621
+        File: image-000001646
+        Text: Quy trình marketing bao gồm 5 bước cơ bản
+
+  1117. Sample   1622
+        File: image-000001647
+        Text: Nghiên cứu thị trường, Lập chiến lược Marketing
+
+  1118. Sample   1623
+        File: image-000001648
+        Text: (bao gồm
+
+  1119. Sample   1624
+        File: image-000001649
+        Text: phân khúc thị trường, định vị thị trường, xác định
+
+  1120. Sample   1625
+        File: image-000001650
+        Text: chiến lược thâm nhập thị trường), Lập kế hoạch &
+
+  1121. Sample   1626
+        File: image-000001651
+        Text: triển khai và cuối cùng là Đo lường và phân tích
+
+  1122. Sample   1627
+        File: image-000001652
+        Text: hiệu quả
+
+  1123. Sample   1629
+        File: image-000001654
+        Text: hiện lần đầu tiên tại Mỹ vào đầu thế kỷ 20 và được
+
+  1124. Sample   1630
+        File: image-000001655
+        Text: đưa vào Từ điển tiếng Anh năm 1944
+
+  1125. Sample   1631
+        File: image-000001656
+        Text: Xét về mặt cấu trúc, thuật ngữ Marketing gồm gốc
+
+  1126. Sample   1635
+        File: image-000001660
+        Text: Market với nghĩa hẹp là "cái chợ" là địa điểm để
+
+  1127. Sample   1636
+        File: image-000001661
+        Text: trao đổi hàng hóa giữa người mua và người bán,
+
+  1128. Sample   1637
+        File: image-000001662
+        Text: thường được hiểu là hàng tiêu dùng thông thường
+
+  1129. Sample   1639
+        File: image-000001664
+        Text: thực hiện khâu lưu thông hàng hóa, không tách rời
+
+  1130. Sample   1640
+        File: image-000001665
+        Text: của quá trình tái sản xuất (bao gồm sản xuất, lưu
+
+  1131. Sample   1642
+        File: image-000001667
+        Text: bán, trao đổi sản phẩm hàng hóa nói chung
+
+  1132. Sample   1644
+        File: image-000001669
+        Text: động tiếp diễn, diễn đạt 2 ý nghĩa chính
+
+  1133. Sample   1645
+        File: image-000001670
+        Text: Nội dung cụ thể đang vận động của thị trường
+
+  1134. Sample   1646
+        File: image-000001671
+        Text: Quá trình vận động trên thị trường đang diễn ra và
+
+  1135. Sample   1648
+        File: image-000001673
+        Text: Quá trình này diễn ra liên tục, nó có bắt đầu
+
+  1136. Sample   1650
+        File: image-000001675
+        Text: Có bắt đầu vì marketing là đi từ nghiên cứu thị
+
+  1137. Sample   1651
+        File: image-000001676
+        Text: trường, doanh nghiệp chỉ hành động khi biết rõ nhu
+
+  1138. Sample   1652
+        File: image-000001677
+        Text: cầu thị trường
+
+  1139. Sample   1654
+        File: image-000001679
+        Text: ngay cả sau khi bán hàng và cung cấp các dịch vụ
+
+  1140. Sample   1655
+        File: image-000001680
+        Text: hậu mãi, marketing còn tiếp tục gợi mở, phát hiện
+
+  1141. Sample   1656
+        File: image-000001681
+        Text: và thỏa mãn nhu cầu ngày một tốt hơn
+
+  1142. Sample   1658
+        File: image-000001683
+        Text: marketing sang tiếng Việt là "tiếp thị"
+
+  1143. Sample   1661
+        File: image-000001686
+        Text: của marketing
+
+  1144. Sample   1662
+        File: image-000001687
+        Text: Trao đổi và Giao dịch
+
+  1145. Sample   1663
+        File: image-000001688
+        Text: Người ta có thể có được một sản phẩm từ bốn cách
+
+  1146. Sample   1664
+        File: image-000001689
+        Text: Tự bản thân họ có thể sản xuất ra sản phẩm hay
+
+  1147. Sample   1666
+        File: image-000001691
+        Text: hoa quả
+
+  1148. Sample   1668
+        File: image-000001693
+        Text: hoặc cướp
+
+  1149. Sample   1671
+        File: image-000001696
+        Text: Hoặc đưa ra một sản phẩm, một dịch vụ, hoặc tiền
+
+  1150. Sample   1673
+        File: image-000001698
+        Text: Trao đổi là khái niệm quan trọng nhất/cốt lõi của
+
+  1151. Sample   1674
+        File: image-000001699
+        Text: Marketing, là tiến trình đạt được 1 sản phẩm từ
+
+  1152. Sample   1676
+        File: image-000001701
+        Text: đó nhằm trao đổi
+
+  1153. Sample   1677
+        File: image-000001702
+        Text: Để khả năng trao đổi tồn tại, 5 điều kiện cơ bản
+
+  1154. Sample   1678
+        File: image-000001703
+        Text: phải được thỏa mãn
+
+  1155. Sample   1679
+        File: image-000001704
+        Text: Có ít nhất 2 bên thành phần tham gia
+
+  1156. Sample   1680
+        File: image-000001705
+        Text: Mỗi bên phải có một thứ gì đó có giá trị đối với
+
+  1157. Sample   1681
+        File: image-000001706
+        Text: bên kia
+
+  1158. Sample   1683
+        File: image-000001708
+        Text: Mỗi bên được tự do trong việc chấp thuận hay từ
+
+  1159. Sample   1684
+        File: image-000001709
+        Text: chối sự trao đổi
+
+  1160. Sample   1685
+        File: image-000001710
+        Text: Mỗi bên tin tưởng rằng có sự hợp lý và mong muốn
+
+  1161. Sample   1686
+        File: image-000001711
+        Text: khi thương lượng với bên kia
+
+  1162. Sample   1687
+        File: image-000001712
+        Text: Khi hai bên đồng ý thỏa thuận trao đổi, và nếu như
+
+  1163. Sample   1689
+        File: image-000001714
+        Text: những điều kiện thích hợp thỏa mãn đôi bên
+
+  1164. Sample   1690
+        File: image-000001715
+        Text: Khi đôi bên đạt được ý nguyện, bước kế đến sẽ là
+
+  1165. Sample   1691
+        File: image-000001716
+        Text: thực hiện giao dịch
+
+  1166. Sample   1692
+        File: image-000001717
+        Text: Một giao dịch là sự trao đổi giá trị giữa hai hay
+
+  1167. Sample   1693
+        File: image-000001718
+        Text: nhiều phía
+
+  1168. Sample   1695
+        File: image-000001720
+        Text: Ông Smith bán cho ông Jones một chiếc tivi và ông
+
+  1169. Sample   1696
+        File: image-000001721
+        Text: Jones trả $400 cho ông Smith
+
+  1170. Sample   1697
+        File: image-000001722
+        Text: Hình thức này được xem như là cổ điển
+
+  1171. Sample   1698
+        File: image-000001723
+        Text: nhưng trong giao dịch, tiền bạc không nhất thiết
+
+  1172. Sample   1699
+        File: image-000001724
+        Text: phải là giá trị trao đổi
+
+  1173. Sample   1701
+        File: image-000001726
+        Text: hay dịch vụ cho những hàng hóa hay dịch vụ khác,
+
+  1174. Sample   1702
+        File: image-000001727
+        Text: ví dụ như khi luật sư Jones thảo hợp đồng giúp cho
+
+  1175. Sample   1703
+        File: image-000001728
+        Text: ông Smith, và ông Smith sẽ đưa ra một cuộc kiểm
+
+  1176. Sample   1705
+        File: image-000001730
+        Text: Một giao dịch bao gồm một số hướng
+
+  1177. Sample   1706
+        File: image-000001731
+        Text: có ít nhất 2 vật có giá trị, đồng ý dựa trên điều
+
+  1178. Sample   1707
+        File: image-000001732
+        Text: khoản, thời gian ký kết, và một nơi để ký kết
+
+  1179. Sample   1708
+        File: image-000001733
+        Text: Một hệ thống luật pháp hỗ trợ và gia cố thêm cho
+
+  1180. Sample   1709
+        File: image-000001734
+        Text: sự bằng lòng của hai bên
+
+  1181. Sample   1710
+        File: image-000001735
+        Text: Một giao dịch khác với sự chuyển khoản
+
+  1182. Sample   1711
+        File: image-000001736
+        Text: Trong một chuyển khoản, bên A đưa X cho bên B
+
+  1183. Sample   1712
+        File: image-000001737
+        Text: nhưng không nhận được bất kỳ vật cụ thể nào
+
+  1184. Sample   1714
+        File: image-000001739
+        Text: Hành vi chuyển khoản có thể được xem như là một
+
+  1185. Sample   1715
+        File: image-000001740
+        Text: khái niệm trong trao đổi
+
+  1186. Sample   1718
+        File: image-000001743
+        Text: như lòng biết ơn, hay thay đổi hành vi của người
+
+  1187. Sample   1719
+        File: image-000001744
+        Text: Những tổ chức Quỹ cứu trợ cung cấp ích lợi đến cho
+
+  1188. Sample   1720
+        File: image-000001745
+        Text: những người cứu trợ như thư cảm ơn, thông báo cảm
+
+  1189. Sample   1722
+        File: image-000001747
+        Text: Nhà tiếp thị làm rộng hơn khái niệm của marketing
+
+  1190. Sample   1723
+        File: image-000001748
+        Text: để học về hành vi chuyển khoản cũng như hành vi
+
+  1191. Sample   1724
+        File: image-000001749
+        Text: Để làm cho chuyển khoản đạt thành công trọn vẹn,
+
+  1192. Sample   1725
+        File: image-000001750
+        Text: các nhà tiếp thị cần tiến hành điều tra từng mong
+
+  1193. Sample   1726
+        File: image-000001751
+        Text: muốn của đối tượng giao dịch
+
+  1194. Sample   1727
+        File: image-000001752
+        Text: Những điều cần được giới thiệu với thị trường
+
+  1195. Sample   1728
+        File: image-000001753
+        Text: Trải nghiệm
+
+  1196. Sample   1729
+        File: image-000001754
+        Text: Một công ty có thể tạo dựng và tiếp thị những kinh
+
+  1197. Sample   1732
+        File: image-000001757
+        Text: thiệu đến trải nghiệm marketing
+
+  1198. Sample   1733
+        File: image-000001758
+        Text: khách hàng được đến thăm một vương quốc thần tiên,
+
+  1199. Sample   1734
+        File: image-000001759
+        Text: một con tàu cướp biển, hay một ngôi nhà ma
+
+  1200. Sample   1735
+        File: image-000001760
+        Text: Người
+
+  1201. Sample   1740
+        File: image-000001765
+        Text: máy chính, và những dân cư mới
+
+  1202. Sample   1741
+        File: image-000001766
+        Text: Tổ chức
+
+  1203. Sample   1742
+        File: image-000001767
+        Text: Các tổ chức làm những việc có tính chất củng cố để
+
+  1204. Sample   1743
+        File: image-000001768
+        Text: xây dựng một hình ảnh vững mạnh, ưu thế, và độc
+
+  1205. Sample   1747
+        File: image-000001772
+        Text: Philips, một hãng điện tử của Hà Lan, đưa lên
+
+  1206. Sample   1748
+        File: image-000001773
+        Text: quảng cáo với dòng chữ chính "Let's make things
+
+  1207. Sample   1751
+        File: image-000001776
+        Text: Tesco đã đưa nó lên hàng đầu của chuỗi siêu thị
+
+  1208. Sample   1752
+        File: image-000001777
+        Text: nơi ấy
+
+  1209. Sample   1753
+        File: image-000001778
+        Text: Trường đại học, bảo tàng, các tổ chức triển lãm
+
+  1210. Sample   1754
+        File: image-000001779
+        Text: nghệ thuật và các tổ chức không quyền lợi đều dùng
+
+  1211. Sample   1755
+        File: image-000001780
+        Text: marketing để đưa hình ảnh lên cao và cạnh tranh
+
+  1212. Sample   1756
+        File: image-000001781
+        Text: cho khán giả và quỹ
+
+  1213. Sample   1757
+        File: image-000001782
+        Text: Thông tin
+
+  1214. Sample   1758
+        File: image-000001783
+        Text: Thông tin có thể được sản xuất và tiếp thị như một
+
+  1215. Sample   1759
+        File: image-000001784
+        Text: món hàng
+
+  1216. Sample   1761
+        File: image-000001786
+        Text: Ý tưởng
+
+  1217. Sample   1762
+        File: image-000001787
+        Text: Mỗi thị trường đều có những ý tưởng được đưa ra
+
+  1218. Sample   1763
+        File: image-000001788
+        Text: Charles Revson của hãng Revlon cho rằng
+
+  1219. Sample   1766
+        File: image-000001791
+        Text: Sản phẩm và dịch vụ là nền tảng để truyền tải
+
+  1220. Sample   1767
+        File: image-000001792
+        Text: những ý tưởng và quyền lợi
+
+  1221. Sample   1768
+        File: image-000001793
+        Text: Các nhà tiếp thị xã hội bận rộn cho việc quảng bá
+
+  1222. Sample   1769
+        File: image-000001794
+        Text: những ý tưởng như
+
+  1223. Sample   1774
+        File: image-000001799
+        Text: cầu khách hàng bằng cách tìm hiểu tập trung vào
+
+  1224. Sample   1775
+        File: image-000001800
+        Text: thị trường và tập trung vào khách hàng
+
+  1225. Sample   1776
+        File: image-000001801
+        Text: Công ty trước tiên phải quan tâm đến các nhu cầu
+
+  1226. Sample   1779
+        File: image-000001804
+        Text: Lý thuyết và thực hành của marketing được thiết
+
+  1227. Sample   1782
+        File: image-000001807
+        Text: hoặc bởi vì sản phẩm ấy/dịch vụ ấy mang lại một
+
+  1228. Sample   1783
+        File: image-000001808
+        Text: ích lợi thiết thực cho họ
+
+  1229. Sample   1784
+        File: image-000001809
+        Text: Hai mặt chính của marketing là tìm khách hàng mới,
+
+  1230. Sample   1785
+        File: image-000001810
+        Text: giữ liên lạc mật thiết với các khách hàng hiện có
+
+  1231. Sample   1788
+        File: image-000001813
+        Text: Đặc biệt là từ môn tâm lý học, xã hội học, kinh tế
+
+  1232. Sample   1789
+        File: image-000001814
+        Text: Nhân loại học cũng có liên quan nhỏ và là một môn
+
+  1233. Sample   1790
+        File: image-000001815
+        Text: đang phát triển có ảnh hưởng đến marketing
+
+  1234. Sample   1792
+        File: image-000001817
+        Text: hoạt động này
+
+  1235. Sample   1793
+        File: image-000001818
+        Text: Thông qua ngành quảng cáo (là một phân ban trong
+
+  1236. Sample   1794
+        File: image-000001819
+        Text: MKT), nó cũng có liên quan rất nhiều đến tố chất
+
+  1237. Sample   1795
+        File: image-000001820
+        Text: sáng tạo nghệ thuật
+
+  1238. Sample   1799
+        File: image-000001824
+        Text: Phân phối, Định giá và Khuyến mãi
+
+  1239. Sample   1801
+        File: image-000001826
+        Text: Do đó marketing hiện đại là một hệ thống kết hợp
+
+  1240. Sample   1803
+        File: image-000001828
+        Text: bản marketing gồm có bốn việc
+
+  1241. Sample   1805
+        File: image-000001830
+        Text: định giá đúng theo nhu cầu, thoả mãn đúng nhu cầu
+
+  1242. Sample   1806
+        File: image-000001831
+        Text: của khách hàng và tạo ra lợi nhuận cho nhà sản
+
+  1243. Sample   1808
+        File: image-000001833
+        Text: sản phẩm, đặc biệt hơn là quảng cáo và gây dựng
+
+  1244. Sample   1809
+        File: image-000001834
+        Text: thương hiệu
+
+  1245. Sample   1810
+        File: image-000001835
+        Text: Tuy nhiên, marketing có nghĩa rộng hơn đó là lấy
+
+  1246. Sample   1815
+        File: image-000001840
+        Text: nhóm khách hàng chuyên biệt
+
+  1247. Sample   1816
+        File: image-000001841
+        Text: Jerome McCarthy phân loại marketing vào 4 nhóm
+
+  1248. Sample   1817
+        File: image-000001842
+        Text: hoạt động cơ bản đã trở nên vô cùng phổ biến, bao
+
+  1249. Sample   1818
+        File: image-000001843
+        Text: Product (Sản phẩm hàng hóa)
+
+  1250. Sample   1824
+        File: image-000001849
+        Text: tiết đặc điểm của một loại hình sản phẩm hoặc dịch
+
+  1251. Sample   1826
+        File: image-000001851
+        Text: nhu cầu và sự cần thiết đến người dùng cuối cùng
+
+  1252. Sample   1827
+        File: image-000001852
+        Text: Phạm vi của một sản phẩm thường bao gồm cung cấp
+
+  1253. Sample   1828
+        File: image-000001853
+        Text: các thành phần cộng thêm như bảo hành, và các dịch
+
+  1254. Sample   1829
+        File: image-000001854
+        Text: vụ khác
+
+  1255. Sample   1830
+        File: image-000001855
+        Text: Pricing (Định giá)
+
+  1256. Sample   1831
+        File: image-000001856
+        Text: là tiến trình để đi đến việc định giá cho một sản
+
+  1257. Sample   1832
+        File: image-000001857
+        Text: phẩm, gồm cả việc bán giảm giá, hạ giá
+
+  1258. Sample   1833
+        File: image-000001858
+        Text: Không nhất thiết phải là tiền mặt không thôi, nó
+
+  1259. Sample   1834
+        File: image-000001859
+        Text: có thể là bất kỳ thứ gì có thể đem ra trao đổi cho
+
+  1260. Sample   1835
+        File: image-000001860
+        Text: một sản phẩm hay dịch vụ
+
+  1261. Sample   1836
+        File: image-000001861
+        Text: thời gian hay sự quan tâm
+
+  1262. Sample   1837
+        File: image-000001862
+        Text: Placement hay distribution (Vị trí - Phân phối)
+
+  1263. Sample   1838
+        File: image-000001863
+        Text: là việc làm sao cho sản phẩm đến được với khách
+
+  1264. Sample   1839
+        File: image-000001864
+        Text: Ví dụ như vị trí điểm bán có thuận lợi cho khách
+
+  1265. Sample   1841
+        File: image-000001866
+        Text: lọt vào tầm mắt của khách hay không
+
+  1266. Sample   1842
+        File: image-000001867
+        Text: Đôi khi nó còn có nghĩa là kênh phân phối mà sản
+
+  1267. Sample   1843
+        File: image-000001868
+        Text: phẩm hay hàng hóa được bán ra
+
+  1268. Sample   1844
+        File: image-000001869
+        Text: Ví dụ bán trên mạng hay bán ở các cửa hàng sỉ, cửa
+
+  1269. Sample   1845
+        File: image-000001870
+        Text: hàng lẻ
+
+  1270. Sample   1846
+        File: image-000001871
+        Text: bán ở tỉnh hay thành phố bán cho nhóm đối tượng
+
+  1271. Sample   1847
+        File: image-000001872
+        Text: nào (thanh niên, gia đình, hay thương nhân)
+
+  1272. Sample   1850
+        File: image-000001875
+        Text: cho mọi người chú ý đến, bán riêng cho khách và
+
+  1273. Sample   1851
+        File: image-000001876
+        Text: liên hệ đến nhiều phương pháp trong việc đánh bóng
+
+  1274. Sample   1852
+        File: image-000001877
+        Text: sản phẩm, thương hiệu hoặc công ty
+
+  1275. Sample   1853
+        File: image-000001878
+        Text: People (Con người )
+
+  1276. Sample   1855
+        File: image-000001880
+        Text: là chữ P thứ 5, ảnh hưởng và liên quan đến các yếu
+
+  1277. Sample   1856
+        File: image-000001881
+        Text: tố còn lại
+
+  1278. Sample   1857
+        File: image-000001882
+        Text: Một nhà tiếp thị có thể dùng những tính chất ấy để
+
+  1279. Sample   1861
+        File: image-000001886
+        Text: Đối với sản phẩm công nghiệp, dịch vụ, sản phẩm
+
+  1280. Sample   1862
+        File: image-000001887
+        Text: tiêu dùng giá trị cao cần có thêm các điều chỉnh
+
+  1281. Sample   1863
+        File: image-000001888
+        Text: cho mô hình này
+
+  1282. Sample   1865
+        File: image-000001890
+        Text: tố chất tự nhiên về giao dịch và sản phẩm khác
+
+  1283. Sample   1866
+        File: image-000001891
+        Text: Marketing dịch vụ thì cần phải có tạo ra một dịch
+
+  1284. Sample   1867
+        File: image-000001892
+        Text: vụ chuyên biệt
+
+  1285. Sample   1868
+        File: image-000001893
+        Text: Marketing cho công nghiệp, hay B2B, thì cần phải
+
+  1286. Sample   1870
+        File: image-000001895
+        Text: thuật và chuyên biệt cho nhóm sản phẩm này
+
+  1287. Sample   1871
+        File: image-000001896
+        Text: Marketing mối quan hệ (relationship marketing) thì
+
+  1288. Sample   1872
+        File: image-000001897
+        Text: phải nhìn về hướng thiết lập mối liên kết lâu dài
+
+  1289. Sample   1873
+        File: image-000001898
+        Text: hơn là các bản hợp đồng cá nhân
+
+  1290. Sample   1874
+        File: image-000001899
+        Text: Chỉ trích về mô hình 4P
+
+  1291. Sample   1875
+        File: image-000001900
+        Text: Trong cuốn sách Riding the Waves of Change
+
+  1292. Sample   1877
+        File: image-000001902
+        Text: hạn chế của phương pháp 4P là phương pháp này vô
+
+  1293. Sample   1878
+        File: image-000001903
+        Text: hình trung nhấn mạnh vào cách nhìn từ bên trong
+
+  1294. Sample   1879
+        File: image-000001904
+        Text: (từ trong công ty ra ngoài), trong khi bản chất
+
+  1295. Sample   1880
+        File: image-000001905
+        Text: của tiếp thị nên là từ cách nhìn từ bên ngoài vào
+
+  1296. Sample   1881
+        File: image-000001906
+        Text: Một số tác gia chỉ ra những hướng phát triển thêm
+
+  1297. Sample   1882
+        File: image-000001907
+        Text: của mô hình 4P ví dụ như
+
+  1298. Sample   1883
+        File: image-000001908
+        Text: Tiếp thị trong cách ngành công nghiệp hoặc mô hình
+
+  1299. Sample   1884
+        File: image-000001909
+        Text: B2B (Doanh nghiệp với Doanh nghiệp) thì cần xem
+
+  1300. Sample   1885
+        File: image-000001910
+        Text: xét những mối quan hệ và thoả ước manh tính chất
+
+  1301. Sample   1886
+        File: image-000001911
+        Text: lâu dài trong các giao dịch của nguồn cung ứng
+
+  1302. Sample   1887
+        File: image-000001912
+        Text: (supply chain transaction)
+
+  1303. Sample   1888
+        File: image-000001913
+        Text: Tiếp thị mối quan hệ (Relationship marketing) quan
+
+  1304. Sample   1892
+        File: image-000001917
+        Text: của dịch vụ đó
+
+  1305. Sample   1898
+        File: image-000001923
+        Text: người (people)
+
+  1306. Sample   1899
+        File: image-000001924
+        Text: Một vài tác giả thậm chí đề cập đến yếu tố P khác
+
+  1307. Sample   1900
+        File: image-000001925
+        Text: là bao bì (Packaging) cho dù yếu tố này được cho
+
+  1308. Sample   1901
+        File: image-000001926
+        Text: là thuộc yếu tố sản phẩm (Product)
+
+  1309. Sample   1902
+        File: image-000001927
+        Text: Tuy nhiên, ở các thị trường như Nhật Bản, Trung
+
+  1310. Sample   1903
+        File: image-000001928
+        Text: Quốc, Hàn Quốc hay các ngành công nghiệp về thời
+
+  1311. Sample   1904
+        File: image-000001929
+        Text: trang, mỹ phẩm, nước hoa thì bao bì giữ một vai
+
+  1312. Sample   1907
+        File: image-000001932
+        Text: Các loại hình của Tiếp thị
+
+  1313. Sample   1909
+        File: image-000001934
+        Text: Tiếp thị dịch vụ (Service marketing)
+
+  1314. Sample   1911
+        File: image-000001936
+        Text: Tiếp thị kỹ thuật số (Digital marketing)
+
+  1315. Sample   1912
+        File: image-000001937
+        Text: Tiếp thị toàn cầu (Global marketing)
+
+  1316. Sample   1914
+        File: image-000001939
+        Text: Marketing Management
+
+  1317. Sample   1915
+        File: image-000001940
+        Text: Keller
+
+  1318. Sample   1916
+        File: image-000001941
+        Text: PearsonEducation
+
+  1319. Sample   1917
+        File: image-000001942
+        Text: ISBN 0-13-196853-X
+
+  1320. Sample   1919
+        File: image-000001944
+        Text: từ đó đã nhanh chóng trở thành một trong những nền
+
+  1321. Sample   1920
+        File: image-000001945
+        Text: điện ảnh hàng đầu thế giới cả về số lượng phim và
+
+  1322. Sample   1921
+        File: image-000001946
+        Text: chất lượng nghệ thuật
+
+  1323. Sample   1924
+        File: image-000001949
+        Text: nơi tập trung các hãng phim và trường quay lớn
+
+  1324. Sample   1925
+        File: image-000001950
+        Text: nhất của Mỹ), tuy vậy cần chú ý rằng rất nhiều bộ
+
+  1325. Sample   1926
+        File: image-000001951
+        Text: phim của điện ảnh nước này được sản xuất bởi các
+
+  1326. Sample   1927
+        File: image-000001952
+        Text: hãng phim độc lập nằm ngoài Hollywood do đó thuật
+
+  1327. Sample   1929
+        File: image-000001954
+        Text: theo thể loại như
+
+  1328. Sample   1931
+        File: image-000001956
+        Text: Mỹ, phim tâm lý Mỹ, phim sex Mỹ
+
+  1329. Sample   1933
+        File: image-000001958
+        Text: Những hình ảnh "chuyển động đầu tiên", tiền thân
+
+  1330. Sample   1936
+        File: image-000001961
+        Text: ở Palo Alto, California, ông này đã dùng một máy
+
+  1331. Sample   1938
+        File: image-000001963
+        Text: ảnh mô tả lại chuyển động của con ngựa
+
+  1332. Sample   1939
+        File: image-000001964
+        Text: Phương pháp của Muybridge đã nhanh chóng được các
+
+  1333. Sample   1940
+        File: image-000001965
+        Text: nhà phát minh Mỹ phát triển để cố gắng ghi lại
+
+  1334. Sample   1941
+        File: image-000001966
+        Text: những hình ảnh chuyển động thực sự, trong đó phải
+
+  1335. Sample   1943
+        File: image-000001968
+        Text: Edison, tuy vậy do không nhìn thấy được tầm quan
+
+  1336. Sample   1945
+        File: image-000001970
+        Text: cha đẻ của điện ảnh thế giới vào tay anh em
+
+  1337. Sample   1946
+        File: image-000001971
+        Text: Lumière người Pháp
+
+  1338. Sample   1947
+        File: image-000001972
+        Text: Sau khi điện ảnh ra đời ở châu Âu, việc trình
+
+  1339. Sample   1948
+        File: image-000001973
+        Text: chiếu các đoạn phim cũng nhanh chóng đến với
+
+  1340. Sample   1950
+        File: image-000001975
+        Text: Các nhà kinh doanh Hoa Kỳ nổi tiếng nhanh nhậy bắt
+
+  1341. Sample   1952
+        File: image-000001977
+        Text: hơn bằng cách đưa vào các cảnh quay có kịch bản và
+
+  1342. Sample   1953
+        File: image-000001978
+        Text: diễn viên thay cho những cảnh quay đời sống thường
+
+  1343. Sample   1954
+        File: image-000001979
+        Text: Thành công lớn nhất của xu hướng này là bộ phim
+
+  1344. Sample   1955
+        File: image-000001980
+        Text: thực hiện năm 1903, The Great Train Robbery của
+
+  1345. Sample   1956
+        File: image-000001981
+        Text: đạo diễn Edwin S
+
+  1346. Sample   1958
+        File: image-000001983
+        Text: Sự nổi lên của Hollywood
+
+  1347. Sample   1959
+        File: image-000001984
+        Text: Đầu năm 1910, đạo diễn huyền thoại D
+
+  1348. Sample   1960
+        File: image-000001985
+        Text: Griffith được công ty Biograph Company cử đến bờ
+
+  1349. Sample   1964
+        File: image-000001989
+        Text: dựng cơ sở điện ảnh mới ở đây
+
+  1350. Sample   1967
+        File: image-000001992
+        Text: Để mở rộng xưởng phim, công ty đã quyết định
+
+  1351. Sample   1970
+        File: image-000001995
+        Text: "Hollywood"
+
+  1352. Sample   1971
+        File: image-000001996
+        Text: Cùng năm 1910, bộ phim đầu tiên trong lịch sử
+
+  1353. Sample   1977
+        File: image-000002002
+        Text: khổng lồ khi quay phim cho công ty của Edison, vốn
+
+  1354. Sample   1980
+        File: image-000002005
+        Text: Trước Chiến tranh thế giới thứ nhất, tuy cũng có
+
+  1355. Sample   1982
+        File: image-000002007
+        Text: phía nam California đã nhanh chóng chiếm ưu thế
+
+  1356. Sample   1984
+        File: image-000002009
+        Text: quanh năm thuận lợi cho việc quay các ngoại cảnh
+
+  1357. Sample   1985
+        File: image-000002010
+        Text: và thay đổi bối cảnh phim
+
+  1358. Sample   1986
+        File: image-000002011
+        Text: Năm 1915, Hollywood bắt đầu khẳng định được vị trí
+
+  1359. Sample   1988
+        File: image-000002013
+        Text: Birth of a Nation của Griffith
+
+  1360. Sample   1991
+        File: image-000002016
+        Text: Chính họ là những người nhận ra mối lợi to lớn từ
+
+  1361. Sample   1992
+        File: image-000002017
+        Text: điện ảnh và đi tiên phong trong việc xây dựng các
+
+  1362. Sample   1997
+        File: image-000002022
+        Text: hãng phim lớn đầu tiên của Hollywood, đó là Samuel
+
+  1363. Sample   1999
+        File: image-000002024
+        Text: Mayer (hai đồng sáng lập của hãng phim nổi tiếng
+
+  1364. Sample   2001
+        File: image-000002026
+        Text: những người khai sinh hãng Universal Studios),
+
+  1365. Sample   2004
+        File: image-000002029
+        Text: những người thành lập hãng Warner Bros
+
+  1366. Sample   2006
+        File: image-000002031
+        Text: Thái, trong đó có nhiều người là dân nhập cư, vì
+
+  1367. Sample   2007
+        File: image-000002032
+        Text: vậy ngay từ đầu Hollywood đã thể hiện tính quốc tế
+
+  1368. Sample   2008
+        File: image-000002033
+        Text: hóa rất cao và thu hút nhiều tài năng điện ảnh
+
+  1369. Sample   2010
+        File: image-000002035
+        Text: Greta Garbo, đạo diễn gốc Hungary Michael Curtiz ở
+
+  1370. Sample   2012
+        File: image-000002037
+        Text: Úc Nicole Kidman, đạo diễn gốc México Alfonso
+
+  1371. Sample   2016
+        File: image-000002041
+        Text: nhiều phong cách nghệ thuật và diễn xuất đa dạng
+
+  1372. Sample   2017
+        File: image-000002042
+        Text: cũng như dễ dàng thu hút được khán giả ở nhiều khu
+
+  1373. Sample   2018
+        File: image-000002043
+        Text: vực khác nhau trên thế giới
+
+  1374. Sample   2019
+        File: image-000002044
+        Text: Thời hoàng kim của Hollywood
+
+  1375. Sample   2022
+        File: image-000002047
+        Text: Thời kì này bắt đầu với sự ra đời của phim có
+
+  1376. Sample   2023
+        File: image-000002048
+        Text: tiếng vào cuối thập niên 1920 với bộ phim The Jazz
+
+  1377. Sample   2024
+        File: image-000002049
+        Text: Singer sản xuất năm 1927
+
+  1378. Sample   2025
+        File: image-000002050
+        Text: Với bước tiến về kỹ thuật này, các bộ phim đã thu
+
+  1379. Sample   2027
+        File: image-000002052
+        Text: hiện tượng văn hóa của xã hội Mỹ
+
+  1380. Sample   2028
+        File: image-000002053
+        Text: Các bộ phim Hollywood thời kì này thường thuộc thể
+
+  1381. Sample   2029
+        File: image-000002054
+        Text: loại phim miền Tây, phim hài, phim ca nhạc, phim
+
+  1382. Sample   2032
+        File: image-000002057
+        Text: chiếu phim quy mô được xây dựng
+
+  1383. Sample   2034
+        File: image-000002059
+        Text: dựng phong cách riêng cho các bộ phim của mình
+
+  1384. Sample   2037
+        File: image-000002062
+        Text: độc quyền
+
+  1385. Sample   2038
+        File: image-000002063
+        Text: Ví dụ, đạo diễn nổi tiếng Cedric Gibbons luôn làm
+
+  1386. Sample   2040
+        File: image-000002065
+        Text: Alfred Newman trong suốt 20 năm chỉ làm việc cho
+
+  1387. Sample   2041
+        File: image-000002066
+        Text: Twentieth Century Fox, các bộ phim của Cecil B
+
+  1388. Sample   2043
+        File: image-000002068
+        Text: Pictures
+
+  1389. Sample   2044
+        File: image-000002069
+        Text: Hãng MGM thậm chí còn từng tuyên bố số ngôi sao đã
+
+  1390. Sample   2046
+        File: image-000002071
+        Text: số sao trên trời"
+
+  1391. Sample   2050
+        File: image-000002075
+        Text: có thể vì do thời kì này có rất nhiều phim được
+
+  1392. Sample   2052
+        File: image-000002077
+        Text: phim có diễn viên không nổi tiếng, triển vọng
+
+  1393. Sample   2053
+        File: image-000002078
+        Text: doanh thu không cao nhưng có kịch bản tốt, chất
+
+  1394. Sample   2054
+        File: image-000002079
+        Text: lượng nghệ thuật cao ra đời
+
+  1395. Sample   2055
+        File: image-000002080
+        Text: Năm 1941, hãng RKO Pictures đầu tư cho đạo diễn 26
+
+  1396. Sample   2057
+        File: image-000002082
+        Text: ông này là Công dân Kane (Citizen Kane), bộ phim
+
+  1397. Sample   2062
+        File: image-000002087
+        Text: được coi là kinh điển đã ra mắt, đó là The Wizard
+
+  1398. Sample   2064
+        File: image-000002089
+        Text: Smith Goes to Washington, Đồi gió hú (Wuthering
+
+  1399. Sample   2066
+        File: image-000002091
+        Text: Các bộ phim kinh điển khác của thời kì hoàng kim
+
+  1400. Sample   2070
+        File: image-000002095
+        Text: the Seven Dwarfs, 1937)
+
+  1401. Sample   2073
+        File: image-000002098
+        Text: Hollywood cinema)
+
+  1402. Sample   2074
+        File: image-000002099
+        Text: Sau Chiến tranh thế giới thứ nhất và trong giai
+
+  1403. Sample   2078
+        File: image-000002103
+        Text: chiến tranh và các giai đoạn khủng hoảng kinh tế
+
+  1404. Sample   2079
+        File: image-000002104
+        Text: triền miên
+
+  1405. Sample   2081
+        File: image-000002106
+        Text: tiếng như Ernst Lubitsch, Fritz Lang, đạo diễn
+
+  1406. Sample   2082
+        File: image-000002107
+        Text: huyền thoại người Anh Alfred Hitchcock, nhà điện
+
+  1407. Sample   2083
+        File: image-000002108
+        Text: ảnh Pháp Jean Renoir
+
+  1408. Sample   2084
+        File: image-000002109
+        Text: Một số diễn viên người nước ngoài cũng gia nhập
+
+  1409. Sample   2085
+        File: image-000002110
+        Text: Hollywood như Rudolph Valentino, Marlene Dietrich,
+
+  1410. Sample   2088
+        File: image-000002113
+        Text: hút vì sự ra đời của các bộ phim có tiếng đã tạo
+
+  1411. Sample   2089
+        File: image-000002114
+        Text: nên một trong những thời kì phát triển mạnh mẽ
+
+  1412. Sample   2090
+        File: image-000002115
+        Text: nhất của công nghiệp điện ảnh
+
+  1413. Sample   2091
+        File: image-000002116
+        Text: Vào thời cao điểm giữa thập niên 1940, các xưởng
+
+  1414. Sample   2092
+        File: image-000002117
+        Text: phim ở Hollywood mỗi năm cho ra đời tới khoảng 400
+
+  1415. Sample   2093
+        File: image-000002118
+        Text: bộ phim với lượng khán giả mỗi tuần khoảng 90
+
+  1416. Sample   2094
+        File: image-000002119
+        Text: Cuối thập niên 1940, các hãng phim lớn của
+
+  1417. Sample   2095
+        File: image-000002120
+        Text: Hollywood gặp phải hai sự kiện lớn dẫn đến sự suy
+
+  1418. Sample   2096
+        File: image-000002121
+        Text: thoái của công nghiệp điện ảnh, sự kiện đầu tiên
+
+  1419. Sample   2098
+        File: image-000002123
+        Text: Pictures dẫn đến việc các hãng phim không còn được
+
+  1420. Sample   2101
+        File: image-000002126
+        Text: phần khác của việc làm phim, sự kiện thứ hai là sự
+
+  1421. Sample   2102
+        File: image-000002127
+        Text: ra đời và phát triển mạnh mẽ của truyền hình
+
+  1422. Sample   2103
+        File: image-000002128
+        Text: Các diễn viên, đạo diễn được giải phóng khỏi hợp
+
+  1423. Sample   2104
+        File: image-000002129
+        Text: đồng độc quyền đã có thể tự chọn lựa bộ phim yêu
+
+  1424. Sample   2105
+        File: image-000002130
+        Text: thích của bất cứ hãng nào, việc này đã làm mất đi
+
+  1425. Sample   2107
+        File: image-000002132
+        Text: Universal, Columbia, RKO và Twentieth-Century Fox
+
+  1426. Sample   2108
+        File: image-000002133
+        Text: Công chúng thay vì đến rạp xem phim đã chọn lựa
+
+  1427. Sample   2111
+        File: image-000002136
+        Text: phim sản xuất và ngân sách làm phim giảm sút nhanh
+
+  1428. Sample   2112
+        File: image-000002137
+        Text: chóng
+
+  1429. Sample   2115
+        File: image-000002140
+        Text: mình, nhấn mạnh đến các yếu tố tạo sự khác biệt
+
+  1430. Sample   2116
+        File: image-000002141
+        Text: với truyền hình như chất lượng hình (dẫn đến việc
+
+  1431. Sample   2118
+        File: image-000002143
+        Text: rộng), chất lượng tiếng và đặc biệt là chất lượng
+
+  1432. Sample   2119
+        File: image-000002144
+        Text: nghệ thuật
+
+  1433. Sample   2120
+        File: image-000002145
+        Text: Chính nhờ giai đoạn này mà điện ảnh Mỹ mới được
+
+  1434. Sample   2121
+        File: image-000002146
+        Text: định hình như một môn nghệ thuật thực sự chứ không
+
+  1435. Sample   2122
+        File: image-000002147
+        Text: còn đơn thuần chỉ là một lĩnh vực giải trí
+
+  1436. Sample   2123
+        File: image-000002148
+        Text: Hollywood mới và các phim bom tấn
+
+  1437. Sample   2124
+        File: image-000002149
+        Text: Điện ảnh hậu cổ điển (hay hậu kinh điển,
+
+  1438. Sample   2125
+        File: image-000002150
+        Text: Post-classical cinema) là cụm từ dùng để chỉ sự
+
+  1439. Sample   2126
+        File: image-000002151
+        Text: thay đổi phong cách dàn dựng và cốt truyện của các
+
+  1440. Sample   2128
+        File: image-000002153
+        Text: Hollywood)
+
+  1441. Sample   2129
+        File: image-000002154
+        Text: Các đạo diễn tiêu biểu của thế hệ này là Francis
+
+  1442. Sample   2130
+        File: image-000002155
+        Text: Ford Coppola, George Lucas, Brian de Palma, Martin
+
+  1443. Sample   2131
+        File: image-000002156
+        Text: Scorsese, William Friedkin, Stanley Kubrick và
+
+  1444. Sample   2132
+        File: image-000002157
+        Text: Steven Spielberg
+
+  1445. Sample   2133
+        File: image-000002158
+        Text: Họ đã đưa đến cho các bộ phim những phong cách mới
+
+  1446. Sample   2134
+        File: image-000002159
+        Text: và kéo khán giả trở lại với màn ảnh lớn bằng những
+
+  1447. Sample   2135
+        File: image-000002160
+        Text: bộ phim bom tấn (blockbuster)
+
+  1448. Sample   2137
+        File: image-000002162
+        Text: được coi là một trong những bộ phim hay nhất của
+
+  1449. Sample   2139
+        File: image-000002164
+        Text: 1975) mở đầu cho xu hướng tung ra các bộ phim bom
+
+  1450. Sample   2141
+        File: image-000002166
+        Text: tranh giữa các vì sao (Star Wars) trở thành hiện
+
+  1451. Sample   2142
+        File: image-000002167
+        Text: tượng văn hóa tầm cỡ thế giới
+
+  1452. Sample   2145
+        File: image-000002170
+        Text: Một phía là các bộ phim bom tấn được đầu tư cực
+
+  1453. Sample   2147
+        File: image-000002172
+        Text: cảnh và kỹ xảo đặc biệt, quảng cáo rộng rãi nhằm
+
+  1454. Sample   2148
+        File: image-000002173
+        Text: thu hút thật nhiều khán giả
+
+  1455. Sample   2150
+        File: image-000002175
+        Text: các hãng phim vì nó có thể mang loại doanh thu lớn
+
+  1456. Sample   2152
+        File: image-000002177
+        Text: khán giả
+
+  1457. Sample   2153
+        File: image-000002178
+        Text: Phía kia của Hollywood là các bộ phim độc lập kinh
+
+  1458. Sample   2154
+        File: image-000002179
+        Text: phí thấp, mang nhiều thử nghiệm nghệ thuật mới
+
+  1459. Sample   2155
+        File: image-000002180
+        Text: Những bộ phim này thường được đánh giá cao về mặt
+
+  1460. Sample   2158
+        File: image-000002183
+        Text: tư nhỏ hơn rất nhiều
+
+  1461. Sample   2159
+        File: image-000002184
+        Text: Thị trường phim tại nhà
+
+  1462. Sample   2162
+        File: image-000002187
+        Text: VCR, CD và DVD
+
+  1463. Sample   2164
+        File: image-000002189
+        Text: thuê một DVD phim để xem tại nhà thay vì phải đến
+
+  1464. Sample   2165
+        File: image-000002190
+        Text: rạp mà chất lượng hình ảnh và âm thanh vẫn đạt
+
+  1465. Sample   2167
+        File: image-000002192
+        Text: các hãng phim chú ý khai thác và mang lại lợi
+
+  1466. Sample   2169
+        File: image-000002194
+        Text: rạp phim
+
+  1467. Sample   2170
+        File: image-000002195
+        Text: Theo một nghiên cứu năm 2000 của ngân hàng ABN
+
+  1468. Sample   2174
+        File: image-000002199
+        Text: Phim độc lập là
+
+  1469. Sample   2178
+        File: image-000002203
+        Text: Universal Pictures, Warner Bros, Walt Disney
+
+  1470. Sample   2180
+        File: image-000002205
+        Text: Bên cạnh các hãng phim lớn ở Hollywood, cũng có
+
+  1471. Sample   2184
+        File: image-000002209
+        Text: Các bộ phim này thường tập trung vào chất lượng
+
+  1472. Sample   2185
+        File: image-000002210
+        Text: nghệ thuật như kịch bản, đạo diễn, diễn xuất và
+
+  1473. Sample   2189
+        File: image-000002214
+        Text: phát triển các bộ phim bom tấn
+
+  1474. Sample   2190
+        File: image-000002215
+        Text: Một thế hệ các nhà làm phim độc lập thành công đã
+
+  1475. Sample   2192
+        File: image-000002217
+        Text: Soderbergh, Kevin Smith và Quentin Tarantino
+
+  1476. Sample   2193
+        File: image-000002218
+        Text: Các bộ phim của nhóm đạo diễn này như Do the Right
+
+  1477. Sample   2196
+        File: image-000002221
+        Text: những sáng tạo đi ngược lại các quy tắc thông
+
+  1478. Sample   2198
+        File: image-000002223
+        Text: Không chỉ thành công về nghệ thuật, các bộ phim
+
+  1479. Sample   2200
+        File: image-000002225
+        Text: tạo chỗ đứng vững chắc cho việc sản xuất các bộ
+
+  1480. Sample   2201
+        File: image-000002226
+        Text: phim độc lập khác
+
+  1481. Sample   2203
+        File: image-000002228
+        Text: vị trí trong nền điện ảnh Mỹ nói chung, thậm chí
+
+  1482. Sample   2204
+        File: image-000002229
+        Text: chính các ông lớn của Hollywood cũng đầu tư thành
+
+  1483. Sample   2206
+        File: image-000002231
+        Text: phim mang phong cách riêng, ví dụ tiêu biểu là Fox
+
+  1484. Sample   2207
+        File: image-000002232
+        Text: Searchlight Pictures, một hãng con của 20th
+
+  1485. Sample   2209
+        File: image-000002234
+        Text: Bên cạnh sự thành công của các bộ phim độc lập Mỹ,
+
+  1486. Sample   2210
+        File: image-000002235
+        Text: cũng phải kể tới sự tham gia tích cực của các bộ
+
+  1487. Sample   2212
+        File: image-000002237
+        Text: long của Lý An hay Anh hùng của Trương Nghệ Mưu
+
+  1488. Sample   2213
+        File: image-000002238
+        Text: Một hướng đi khác là các phim tài liệu có tính
+
+  1489. Sample   2214
+        File: image-000002239
+        Text: thương mại hóa cao như Bowling for Columbine và
+
+  1490. Sample   2215
+        File: image-000002240
+        Text: Fahrenheit 9/11 của Michael Moore
+
+  1491. Sample   2216
+        File: image-000002241
+        Text: Những nhân vật nổi bật
+
+  1492. Sample   2217
+        File: image-000002242
+        Text: Các ngôi sao điện ảnh
+
+  1493. Sample   2220
+        File: image-000002245
+        Text: Byung Hun,Brucce Willis,Dwayne Johnson,Jean Claude
+
+  1494. Sample   2222
+        File: image-000002247
+        Text: Conerry,Keanu Reeves,Tom Cruise,
+
+  1495. Sample   2223
+        File: image-000002248
+        Text: Danh sách bình chọn của Viện phim Mỹ
+
+  1496. Sample   2226
+        File: image-000002251
+        Text: Rottentomatoes
+
+  1497. Sample   2227
+        File: image-000002252
+        Text: com - Tập hợp các bài giới thiệu và phê bình phim
+
+  1498. Sample   2229
+        File: image-000002254
+        Text: Thế giới Điện ảnh
+
+  1499. Sample   2231
+        File: image-000002256
+        Text: Anime (Nhật
+
+  1500. Sample   2234
+        File: image-000002259
+        Text: hình vẽ tay và máy tính có nguồn gốc từ Nhật Bản
+
+  1501. Sample   2236
+        File: image-000002261
+        Text: Bên ngoài Nhật Bản, thuật ngữ này thường được sử
+
+  1502. Sample   2237
+        File: image-000002262
+        Text: dụng nhằm ám chỉ tính đặc trưng và riêng biệt của
+
+  1503. Sample   2238
+        File: image-000002263
+        Text: hoạt hình Nhật Bản hoặc như một phong cách hoạt
+
+  1504. Sample   2239
+        File: image-000002264
+        Text: hình phổ biến tại Nhật Bản thường được vẽ nên bởi
+
+  1505. Sample   2242
+        File: image-000002267
+        Text: Hoạt hình Nhật Bản giao thương rất sớm từ năm 1917
+
+  1506. Sample   2243
+        File: image-000002268
+        Text: và quá trình sản xuất các tác phẩm anime tại Nhật
+
+  1507. Sample   2245
+        File: image-000002270
+        Text: Phong cách nghệ thuật anime đặc trưng được nổi bật
+
+  1508. Sample   2247
+        File: image-000002272
+        Text: Osamu trước khi nhanh chóng lan rộng ra quốc tế
+
+  1509. Sample   2248
+        File: image-000002273
+        Text: trong những năm ở cuối thế kỷ 20 và dần phát triển
+
+  1510. Sample   2250
+        File: image-000002275
+        Text: Anime được phân phối tại các rạp chiếu phim, phát
+
+  1511. Sample   2251
+        File: image-000002276
+        Text: sóng qua hệ thống đài truyền hình, xem trực tiếp
+
+  1512. Sample   2252
+        File: image-000002277
+        Text: từ phương tiện truyền thông tại nhà và trên
+
+  1513. Sample   2254
+        File: image-000002279
+        Text: các mục đích đa dạng và những đối tượng khán giả
+
+  1514. Sample   2255
+        File: image-000002280
+        Text: thích hợp
+
+  1515. Sample   2258
+        File: image-000002283
+        Text: nghệ mới nổi
+
+  1516. Sample   2259
+        File: image-000002284
+        Text: Nó là sự kết hợp giữa nghệ thuật đồ họa, phương
+
+  1517. Sample   2261
+        File: image-000002286
+        Text: tượng và chủ nghĩa cá nhân
+
+  1518. Sample   2263
+        File: image-000002288
+        Text: ít tập trung vào chuyển động mà thay vào đó là các
+
+  1519. Sample   2264
+        File: image-000002289
+        Text: kĩ thuật như dựng phim, lia máy hay chụp góc
+
+  1520. Sample   2265
+        File: image-000002290
+        Text: Một số phong cách nghệ thuật khác như tỉ lệ nhân
+
+  1521. Sample   2266
+        File: image-000002291
+        Text: vật hay đặc điểm trong thể loại này đa dạng với
+
+  1522. Sample   2268
+        File: image-000002293
+        Text: Năm 2015, ngành công nghiệp anime Nhật Bản có
+
+  1523. Sample   2272
+        File: image-000002297
+        Text: Mặc dù chỉ chiếm một thị phần nhỏ trong thị trường
+
+  1524. Sample   2273
+        File: image-000002298
+        Text: phim nội địa tại Nhật Bản nhưng lại đem đến một
+
+  1525. Sample   2275
+        File: image-000002300
+        Text: Sự gia tăng trong văn hóa đại chúng quốc tế dẫn
+
+  1526. Sample   2277
+        File: image-000002302
+        Text: sử dụng phong cách anime, những tác phẩm này
+
+  1527. Sample   2278
+        File: image-000002303
+        Text: thường được miêu tả như hoạt hình chịu ảnh hưởng
+
+  1528. Sample   2280
+        File: image-000002305
+        Text: Tính đến năm 2016, anime chiếm 60% các phim hoạt
+
+  1529. Sample   2281
+        File: image-000002306
+        Text: hình truyền hình trên toàn thế giới
+
+  1530. Sample   2282
+        File: image-000002307
+        Text: Anime là một hình thái nghệ thuật, hoạt họa đặc
+
+  1531. Sample   2284
+        File: image-000002309
+        Text: điện ảnh nhưng bản thân anime cũng thường bị phân
+
+  1532. Sample   2285
+        File: image-000002310
+        Text: loại nhầm lẫn như một thể loại
+
+  1533. Sample   2286
+        File: image-000002311
+        Text: Trong tiếng Nhật, thuật ngữ anime được sử dụng như
+
+  1534. Sample   2288
+        File: image-000002313
+        Text: phim hoạt hình trên thế giới
+
+  1535. Sample   2290
+        File: image-000002315
+        Text: trong phạm vi giới hạn hơn để chỉ "phim điện ảnh
+
+  1536. Sample   2292
+        File: image-000002317
+        Text: Bản" hoặc như "một phong cách hoạt hình được sáng
+
+  1537. Sample   2293
+        File: image-000002318
+        Text: tạo tại Nhật Bản"
+
+  1538. Sample   2295
+        File: image-000002320
+        Text: Trong tiếng Nhật, thuật ngữ "animation" tiếng Anh
+
+  1539. Sample   2298
+        File: image-000002323
+        Text: ngắn gọn
+
+  1540. Sample   2299
+        File: image-000002324
+        Text: Một vài nguồn tin nói rằng anime bắt nguồn từ
+
+  1541. Sample   2300
+        File: image-000002325
+        Text: thuật ngữ tiếng Pháp về hoạt họa là dessin animé,
+
+  1542. Sample   2301
+        File: image-000002326
+        Text: nhưng một số nguồn tin khác cho rằng thông tin đó
+
+  1543. Sample   2303
+        File: image-000002328
+        Text: thông đại chúng tại Pháp trong cuối thập niên 1970
+
+  1544. Sample   2304
+        File: image-000002329
+        Text: và thập niên 1980
+
+  1545. Sample   2305
+        File: image-000002330
+        Text: Trong tiếng Anh, khi anime được dùng như một danh
+
+  1546. Sample   2306
+        File: image-000002331
+        Text: từ chung thì chức năng của nó như một danh từ
+
+  1547. Sample   2307
+        File: image-000002332
+        Text: không đếm được
+
+  1548. Sample   2310
+        File: image-000002335
+        Text: )" hay "How much anime have you collected
+
+  1549. Sample   2311
+        File: image-000002336
+        Text: (Bạn đã sưu tập được bao nhiêu anime
+
+  1550. Sample   2312
+        File: image-000002337
+        Text: Trước khi thuật ngữ anime được sử dụng,
+
+  1551. Sample   2314
+        File: image-000002339
+        Text: khoảng thời gian từ thập niên 1970 cho đến thập
+
+  1552. Sample   2315
+        File: image-000002340
+        Text: niên 1980 trước khi được anime dần thay thế
+
+  1553. Sample   2317
+        File: image-000002342
+        Text: trong các tác phẩm đương đại hiện nay nhằm phân
+
+  1554. Sample   2318
+        File: image-000002343
+        Text: biệt các loại hoạt hình khác với hoạt hình Nhật
+
+  1555. Sample   2319
+        File: image-000002344
+        Text: Từ "anime" cũng đã từng nhiều lần bình phẩm như
+
+  1556. Sample   2321
+        File: image-000002346
+        Text: lập xưởng phim hoạt hình Ghibi, phát biểu rằng ông
+
+  1557. Sample   2322
+        File: image-000002347
+        Text: xem thường từ bị cắt xén "anime" bởi vì với ông
+
+  1558. Sample   2323
+        File: image-000002348
+        Text: thì nó thể hiện sự hoang tàn của ngành công nghiệp
+
+  1559. Sample   2325
+        File: image-000002350
+        Text: sĩ diễn hoạt thiếu động lực và các sản phẩm thái
+
+  1560. Sample   2328
+        File: image-000002353
+        Text: khuôn mặt cùng những phân cảnh hành động bị kéo
+
+  1561. Sample   2330
+        File: image-000002355
+        Text: sâu và sự tinh tế bên trong do họ không cố gắng
+
+  1562. Sample   2331
+        File: image-000002356
+        Text: truyền đạt cảm xúc hoặc suy nghĩ
+
+  1563. Sample   2333
+        File: image-000002358
+        Text: phương tiện truyền thông gồm những hình ảnh được
+
+  1564. Sample   2334
+        File: image-000002359
+        Text: xử lý để xuất hiện như những hình ảnh chuyển động"
+
+  1565. Sample   2335
+        File: image-000002360
+        Text: và liên tục được mở rộng với những tiến bộ công
+
+  1566. Sample   2341
+        File: image-000002366
+        Text: Còn với giáo sư Ian Condry, ông cho rằng sự thành
+
+  1567. Sample   2342
+        File: image-000002367
+        Text: công toàn cầu của anime là "sự phát triển từ năng
+
+  1568. Sample   2343
+        File: image-000002368
+        Text: lượng xã hội tập thể với hoạt động giao thoa giữa
+
+  1569. Sample   2344
+        File: image-000002369
+        Text: các ngành công nghiệp như điện ảnh, truyền hình,
+
+  1570. Sample   2345
+        File: image-000002370
+        Text: manga, đồ chơi và các buôn bán cấp phép khác, kết
+
+  1571. Sample   2348
+        File: image-000002373
+        Text: " Theo ông, chính những năng lượng xã hội tập thể
+
+  1572. Sample   2349
+        File: image-000002374
+        Text: này là linh hồn của anime
+
+  1573. Sample   2350
+        File: image-000002375
+        Text: Định dạng đầu tiên của anime là hình thức chiếu
+
+  1574. Sample   2351
+        File: image-000002376
+        Text: rạp mà khởi đầu trước tiên với các sản phẩm thương
+
+  1575. Sample   2353
+        File: image-000002378
+        Text: Các tập sách lật được hoạt họa ban đầu thô và được
+
+  1576. Sample   2355
+        File: image-000002380
+        Text: giọng hát để sản xuất
+
+  1577. Sample   2358
+        File: image-000002383
+        Text: anime màu đầu tiên và truyền hình đầu tiên ra mắt
+
+  1578. Sample   2359
+        File: image-000002384
+        Text: Mãi cho đến thập niên 1960 khi các loạt phim
+
+  1579. Sample   2360
+        File: image-000002385
+        Text: truyền hình dài tập đầu tiên được phát sóng và
+
+  1580. Sample   2361
+        File: image-000002386
+        Text: định dạng truyền hình là một phương tiện phổ biến
+
+  1581. Sample   2362
+        File: image-000002387
+        Text: kể từ đó
+
+  1582. Sample   2364
+        File: image-000002389
+        Text: video trực tiếp với tên gọi "original video
+
+  1583. Sample   2366
+        File: image-000002391
+        Text: (OAV)
+
+  1584. Sample   2368
+        File: image-000002393
+        Text: truyền hình trước khi phát hành trên các phương
+
+  1585. Sample   2369
+        File: image-000002394
+        Text: tiện tại gia
+
+  1586. Sample   2371
+        File: image-000002396
+        Text: diễn hoạt phân phối các tác phẩm trực tuyến trong
+
+  1587. Sample   2372
+        File: image-000002397
+        Text: một định dạng gọi là "original net anime" (ONA)
+
+  1588. Sample   2373
+        File: image-000002398
+        Text: Phân phối băng đĩa tại gia trong việc phát hành
+
+  1589. Sample   2374
+        File: image-000002399
+        Text: anime đã được phổ biến rộng rãi vào thập niên 1980
+
+  1590. Sample   2375
+        File: image-000002400
+        Text: với các định dạng VHS và đĩa lade
+
+  1591. Sample   2376
+        File: image-000002401
+        Text: Định dạng video NTSC VHS được sử dụng tại Nhật Bản
+
+  1592. Sample   2377
+        File: image-000002402
+        Text: và Hoa Kỳ đã được công nhận, cũng như hỗ trợ sự
+
+  1593. Sample   2378
+        File: image-000002403
+        Text: gia tăng tính đại chúng của anime trong thập niên
+
+  1594. Sample   2382
+        File: image-000002407
+        Text: tiếng trên cùng một đĩa phim
+
+  1595. Sample   2384
+        File: image-000002409
+        Text: mã hóa vùng được ngành công nghiệp anime chấp nhận
+
+  1596. Sample   2386
+        File: image-000002411
+        Text: bản quyền và xuất khẩu, cũng như giới hạn khu vực
+
+  1597. Sample   2387
+        File: image-000002412
+        Text: được chỉ định trên đầu đĩa DVD
+
+  1598. Sample   2390
+        File: image-000002415
+        Text: phổ biến tại Hoa Kỳ được liên kết chặt chẽ với các
+
+  1599. Sample   2391
+        File: image-000002416
+        Text: bản sao lậu
+
+  1600. Sample   2392
+        File: image-000002417
+        Text: Hoạt hình Nhật Bản bắt đầu hình thành vào những
+
+  1601. Sample   2393
+        File: image-000002418
+        Text: năm đầu của thế kỷ 20, khi các nhà làm phim Nhật
+
+  1602. Sample   2394
+        File: image-000002419
+        Text: Bản tiến hành thử nghiệm với các kỹ thuật hoạt
+
+  1603. Sample   2395
+        File: image-000002420
+        Text: hình đang được phát triển tiên phong tại Pháp,
+
+  1604. Sample   2396
+        File: image-000002421
+        Text: Đức, Hoa Kỳ và Nga
+
+  1605. Sample   2397
+        File: image-000002422
+        Text: Một xác nhận cho rằng bộ phim hoạt hình Nhật Bản
+
+  1606. Sample   2398
+        File: image-000002423
+        Text: xuất hiện sớm nhất là Katsud Shashin, một tác phẩm
+
+  1607. Sample   2399
+        File: image-000002424
+        Text: không công khai và chưa xác định được thời gian
+
+  1608. Sample   2400
+        File: image-000002425
+        Text: sản xuất do một tác giả vô danh thực hiện
+
+  1609. Sample   2401
+        File: image-000002426
+        Text: Năm 1917, các tác phẩm chuyên nghiệp và được trình
+
+  1610. Sample   2402
+        File: image-000002427
+        Text: chiếu công khai bắt đầu xuất hiện
+
+  1611. Sample   2403
+        File: image-000002428
+        Text: Nhiều họa sĩ diễn hoạt như Shimokawa ten và
+
+  1612. Sample   2404
+        File: image-000002429
+        Text: Kitayama Seitar đã tạo ra nhiều tác phẩm
+
+  1613. Sample   2405
+        File: image-000002430
+        Text: trong đó tác phẩm Namakura Gatana của Kuchi
+
+  1614. Sample   2408
+        File: image-000002433
+        Text: một thanh kiếm mới mua vào các mục tiêu của anh ta
+
+  1615. Sample   2409
+        File: image-000002434
+        Text: nhưng phải chịu thất bại đau đớn
+
+  1616. Sample   2411
+        File: image-000002436
+        Text: trên diện rộng các cơ sở hạ tầng tại Nhật Bản và
+
+  1617. Sample   2412
+        File: image-000002437
+        Text: nhà kho ở Shimokawa cũng đã bị phá hủy
+
+  1618. Sample   2414
+        File: image-000002439
+        Text: Hoạt hình những năm 1930 đã được củng cố vững chắc
+
+  1619. Sample   2416
+        File: image-000002441
+        Text: công nghiệp phim người đóng
+
+  1620. Sample   2417
+        File: image-000002442
+        Text: Nó đã chịu sự cạnh tranh từ các nhà sản xuất và
+
+  1621. Sample   2418
+        File: image-000002443
+        Text: những họa sĩ diễn hoạt nước ngoài
+
+  1622. Sample   2426
+        File: image-000002451
+        Text: giáo dục và tuyên truyền
+
+  1623. Sample   2428
+        File: image-000002453
+        Text: no Naka được sản xuất bởi Masaoka vào năm 1933
+
+  1624. Sample   2429
+        File: image-000002454
+        Text: Năm 1940, các tổ chức của nhiều họa sĩ anime đã
+
+  1625. Sample   2430
+        File: image-000002455
+        Text: tăng lên, bao gồm Shin Mangaha Shudan và Shin
+
+  1626. Sample   2431
+        File: image-000002456
+        Text: Nippon Mangaka
+
+  1627. Sample   2432
+        File: image-000002457
+        Text: Phim dài hoạt hình đầu tiên là Momotar
+
+  1628. Sample   2436
+        File: image-000002461
+        Text: chú lùn (năm 1937) của Công ty Walt Disney đã ảnh
+
+  1629. Sample   2437
+        File: image-000002462
+        Text: hưởng sâu sắc đến nhiều họa sĩ diễn hoạt Nhật Bản
+
+  1630. Sample   2440
+        File: image-000002465
+        Text: lược hóa nhiều kỹ thuật hoạt hình của Walt Disney
+
+  1631. Sample   2442
+        File: image-000002467
+        Text: Tezuka Osamu đã chủ định điều đó như một biện pháp
+
+  1632. Sample   2443
+        File: image-000002468
+        Text: tạm thời cho phép ông sản xuất các bộ phim trên
+
+  1633. Sample   2445
+        File: image-000002470
+        Text: còn thiếu kinh nghiệm
+
+  1634. Sample   2446
+        File: image-000002471
+        Text: Bộ phim Three Tales phát sóng năm 1960, là anime
+
+  1635. Sample   2447
+        File: image-000002472
+        Text: đầu tiên được chiếu trên truyền hình
+
+  1636. Sample   2448
+        File: image-000002473
+        Text: Loạt anime theo tiêu chuẩn phim truyền hình đầu
+
+  1637. Sample   2452
+        File: image-000002477
+        Text: mang tính đại chúng của manga, truyện đồ họa, sách
+
+  1638. Sample   2453
+        File: image-000002478
+        Text: tranh Nhật Bản
+
+  1639. Sample   2454
+        File: image-000002479
+        Text: nhiều trong số đó đã được hoạt họa hóa sau này
+
+  1640. Sample   2456
+        File: image-000002481
+        Text: ông đã được gọi là một "huyền thoại" và "Thần
+
+  1641. Sample   2457
+        File: image-000002482
+        Text: manga"
+
+  1642. Sample   2460
+        File: image-000002485
+        Text: cho anime những đặc trưng và các thể loại mà vẫn
+
+  1643. Sample   2461
+        File: image-000002486
+        Text: còn ảnh hưởng đến các quy tắc cơ bản của hoạt hình
+
+  1644. Sample   2462
+        File: image-000002487
+        Text: Thể loại robot khổng lồ (hay còn được gọi là
+
+  1645. Sample   2463
+        File: image-000002488
+        Text: "mecha" bên ngoài Nhật Bản) là một ví dụ
+
+  1646. Sample   2466
+        File: image-000002491
+        Text: những tác giả khác phát triển thành thành thể loại
+
+  1647. Sample   2468
+        File: image-000002493
+        Text: tiếp tục được Tomino Yoshiyuki cách mạng hóa vào
+
+  1648. Sample   2470
+        File: image-000002495
+        Text: thực"
+
+  1649. Sample   2472
+        File: image-000002497
+        Text: Macross đã lập tức trở thành kinh điển trong những
+
+  1650. Sample   2474
+        File: image-000002499
+        Text: trong những thể loại phổ biến tại Nhật Bản và trên
+
+  1651. Sample   2475
+        File: image-000002500
+        Text: toàn thế giới hiện tại
+

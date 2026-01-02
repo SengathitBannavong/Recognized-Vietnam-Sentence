@@ -1,0 +1,4122 @@
+INCORRECT PREDICTIONS
+================================================================================
+     1. Sample      2 | CharErr:   5
+        File: image-000000002
+        GT:   thì bị cáo không biết phải trả lời như thế nào ". Ngoài những khoản chi liên quan đến
+        Pred: thì bị cáo không biết phải tỉnhỗi như thế nào ". Ngoài những khoản chi liên quan đến
+
+     2. Sample      3 | CharErr:   6
+        File: image-000000003
+        GT:   để giảm 25% lượng xe tải vào TP. Ông thông tin : " Nhà nước chỉ cần hỗ trợ 30 tỉ đồng tiền
+        Pred: để giảm 25% lượng xe tải và TP. Ông thông tin : " Nhà nưới cảỉ cần hỗ tự 10 tỉ đồng tiền
+
+     3. Sample      4 | CharErr:   4
+        File: image-000000004
+        GT:   Phước Hương một năm làm ra gần 2.000 tấn nước mắm, cả chục hầm nuôi cá,
+        Pred: thước Hương một năm làm ra gần 2.000 đàn nước mắm, cả chục hầm nuôi cá
+
+     4. Sample      5 | CharErr:   6
+        File: image-000000005
+        GT:   đến TP.HCM sau cuộc hành trình ba ngày từ Malaysia qua Thái Lan, Campuchia
+        Pred: đến TPHCM sau cuộc hành tình va ngày từ Malaywia qua Thái Lan, Canjuchia
+
+     5. Sample      6 | CharErr:   4
+        File: image-000000006
+        GT:   nhận lại giấy CMND. Chị cầm tờ giấy đã bị thấm nước, hai mặt nilông bị bong,
+        Pred: nhận lại giây CMND Chị cầm tớ giấy đã bị thẩm nước, hai mặt nilông bị bong,
+
+     6. Sample      7 | CharErr:   1
+        File: image-000000007
+        GT:   phải có màu đỏ sậm thì lại ngả sang màu... đen cháy. Nhưng nhìn mâm cơm,
+        Pred: phải có màu đỏ sậm thì lại ngả sang màu... đen cháy. Nhưng nhìn mâm côm,
+
+     7. Sample      8 | CharErr:   2
+        File: image-000000008
+        GT:   quyết định trích từ ngân sách tỉnh hỗ trợ mỗi nạn nhân thiệt mạng 1 triệu đồng và 500.000
+        Pred: quyết định trích từ ngân sách tỉnh hỗ trợ mỗi nan nhân thiệt mạng 1 triệu đồng và 50.000
+
+     8. Sample      9 | CharErr:   7
+        File: image-000000009
+        GT:   Lúc này Khoán có mâu thuẫn, cãi vã với một số công nhân làm việc ở thủy
+        Pred: lúc này khoán có nâu thuần, cái vã với một số công nhân làm việc ở thủng
+
+     9. Sample     10 | CharErr:   2
+        File: image-000000010
+        GT:   Bình nói. Bí thư Thành ủy Nguyễn Minh Triết : " Anh là Phó Chủ tịch mà nói thế là
+        Pred: Bình nói. Bí thư thành ủy Nguyễn Minh Triết : " Anh là Phó Chủ tịch mà nói thể là
+
+    10. Sample     11 | CharErr:   6
+        File: image-000000011
+        GT:   Phải chăng đó là kết quả hoàn hảo trong công việc, sự chính xác đến từng chi tiết?
+        Pred: Phải chăng đó là kết quả hoàn hải trong công việc, sự chính xáo đến từng ci trên?
+
+    11. Sample     12 | CharErr:   4
+        File: image-000000012
+        GT:   không thực hiện thủ tục hành chính mà theo qui định đã đủ điều kiện để
+        Pred: không thực hiện thỏ tục hành chính mà theo qui định để đả điều hiện để
+
+    12. Sample     13 | CharErr:   5
+        File: image-000000013
+        GT:   giá sát sao của dư luận trong và ngoài nước. Điểm mới nổi bật thứ
+        Pred: giá sát sao của dư luân trung và ngùà nước. Điểm mới nổi bậi thứ
+
+    13. Sample     14 | CharErr:   2
+        File: image-000000014
+        GT:   Bán thuốc giá cao, Công ty Sanofi phải giải trình. Trao đổi với Tuổi
+        Pred: Bản thuốc giá cao, Công ty Sanofi phải giải trình. Trao đổi với Truổi
+
+    14. Sample     15 | CharErr:   1
+        File: image-000000016
+        GT:   thành công khi tặng mẹ " đoá hồng " của tình yêu. Một món quà ý nghĩa hơn cả
+        Pred: thành công khi tặng mẹ " đóá hồng " của tình yêu. Một món quà ý nghĩa hơn cả
+
+    15. Sample     16 | CharErr:  12
+        File: image-000000017
+        GT:   bố mẹ, dì tôi sẽ không lấy đó làm điều đau khổ đâu. Nếu sự thật xảy ra, mong các bạn
+        Pred: bở nc, dí tôi sẽ không kẳy đó làm điềm đau khổ đân. Nắu sự thật nảy ra, mong cácu bạo
+
+    16. Sample     17 | CharErr:   7
+        File: image-000000018
+        GT:   đi xe đạp, ngồi cố định một chỗ mới có nhiều cơ hội nhìn xuống
+        Pred: đã xe đạn, ngồi cố định một chỗ mới có nhiều cơ hội xuống
+
+    17. Sample     18 | CharErr:   2
+        File: image-000000019
+        GT:   ngày sau đó, chúng tôi theo những chiếc xe tải chở hàng vào Khu công nghiệp Biên
+        Pred: ngày sau đó, chúng tôi theo những chiếu xe tải chở hàng vào khu công nghiệp Biên
+
+    18. Sample     19 | CharErr:   3
+        File: image-000000020
+        GT:   " Nếu nhặt được, chúng tôi sẽ cất giữ ", ai cũng hồ hởi hứa như vậy. Tìm và trả.
+        Pred: " đếu nhặt được, chúng tôi sẽ cất giữ ", ai cũng hồ bởi hứa như vậy. Tàm và trả.
+
+    19. Sample     20 | CharErr:   3
+        File: image-000000021
+        GT:   cho UBND huyện Sông Cầu thực hiện. Sơ đồ qui hoạch được chính quyền sở tại
+        Pred: cho UBND huyện Sông Cầu thực hiện. Sơ đồ quí hoạch được, chính quyền số tại
+
+    20. Sample     21 | CharErr:  10
+        File: image-000000022
+        GT:   chịu. Và như thế đây sẽ là một câu chuyện đàng hoàng về những con người
+        Pred: chựu. Vó như thế g đây sẽ là minh câu chuyn đông hoàng và những con người
+
+    21. Sample     22 | CharErr:   9
+        File: image-000000023
+        GT:   Có khí hậu biển là vùng nhiệt đới tạo điều kiện cho sinh vật biển phát
+        Pred: có khí hậu biển là nhiệt đới tạo điều Liện cho sinh vật biển phải
+
+    22. Sample     23 | CharErr:   5
+        File: image-000000024
+        GT:   cải tiến toàn diện nhằm cập nhật liên tục các thông tin phục vụ bà con.
+        Pred: cả tiến toàn diện nhầm cập nhật liên tục các thông tin phục cụi bà con,
+
+    23. Sample     24 | CharErr:   7
+        File: image-000000025
+        GT:   tinh thần của Bộ Chính trị, Bộ Ngoại giao sẽ phải có tham mưu và kiến
+        Pred: tinh thần của bộ chính trị, Bộ ngoài giao Sẽ phải cô tham mưu và tiến
+
+    24. Sample     26 | CharErr:   5
+        File: image-000000027
+        GT:   " Có thể những người này đã làm được giấy tờ khác, nhưng biết đâu một
+        Pred: " Có thể những người này đã làm được giống từ khác, nhưng biết đầu một
+
+    25. Sample     27 | CharErr:   1
+        File: image-000000028
+        GT:   Chúng tôi được sự chăm sóc của trung tâm tư vấn, nhưng còn bao nhiêu
+        Pred: Chúng tôi được sự chăm sóc của trung tâm tư vẫn, nhưng còn bao nhiêu
+
+    26. Sample     28 | CharErr:  11
+        File: image-000000029
+        GT:   nghiệp & phát triển nông thôn) dự báo khu vực Tây Nguyên và Nam bộ có khả
+        Pred: nghiện và phát t riển nông thòn) dự bái khu Vực tây nguyện và Nam sộ có khả
+
+    27. Sample     29 | CharErr:   1
+        File: image-000000030
+        GT:   may mắn hơn những bạn bè khác hiện đang còn kẹt lại ở xứ người ".
+        Pred: may mắn hơn những bạn bè khác hiện đang còn bẹt lại ở xứ người ".
+
+    28. Sample     30 | CharErr:   1
+        File: image-000000031
+        GT:   của những ngày cũ cứ ào tới... Nước mắt và sự thảng thốt vẫn còn hiện rõ trên
+        Pred: của những ngày cũ cứ ào tới... Nước mắt và sự thảng thốt vẫn còn hện rõ trên
+
+    29. Sample     31 | CharErr:   2
+        File: image-000000032
+        GT:   Tám mặc quần đùi, cởi trần cùng thanh niên trai tráng lội bì bõm dưới
+        Pred: Tám mặc quần đùi, cói trần cùng thanh niên trai tráng lội bì bốm dưới
+
+    30. Sample     32 | CharErr:  11
+        File: image-000000033
+        GT:   kinh doanh lòng vòng làm nâng giá thuốc; lập ngân hàng dữ liệu giá thuốc
+        Pred: hinh doanh lãng vòng làm nâng giải thuốc, lập ngân hàng dữ hậu giá hước
+
+    31. Sample     33 | CharErr:   1
+        File: image-000000034
+        GT:   ở các nước trong khu vực) để có cơ sở quản lý giá; quản lý khâu
+        Pred: ở các nước trong khu vực) để có cơ sở quản lý giá; quán lý khâu
+
+    32. Sample     34 | CharErr:   2
+        File: image-000000035
+        GT:   thể kiểm soát hết được. Hiện có các nguồn thịt rừng từ
+        Pred: thể kiểm sóát hết được. Niện có các nguồn thịt rừng từ
+
+    33. Sample     35 | CharErr:   2
+        File: image-000000036
+        GT:   Dự báo nếu tiếp tục không mưa và nước mặn xâm nhập sâu sẽ
+        Pred: Bự báo nếu tiếp tục không mưa và nước mặn xâm nhập Sâu sẽ
+
+    34. Sample     37 | CharErr:   2
+        File: image-000000038
+        GT:   Tám Nhiều đang thui con heo rừng bằng lửa của bình gas. Tám Nhiều nói :
+        Pred: Tám Nhiều đang thui eon heo rừng bằng lửa của bình gau. Tám Nhiều nói :
+
+    35. Sample     38 | CharErr:   4
+        File: image-000000039
+        GT:   nghị lực và quyết tâm, đã chiến thắng hoàn cảnh để theo đuổi ước mơ từ ngày thơ bé.
+        Pred: nghị lực và quyết tân, đã dhiền thẳng hoàn cảnh để theo đuổi ước mơ từ ngày thơ bé.
+
+    36. Sample     39 | CharErr:   7
+        File: image-000000040
+        GT:   hộ khẩu thường trú tại Hà Nội chứ không ai biết chính xác hắn làm nghề gì. Hắn thường
+        Pred: hộ khẩu thường trí tự Hà Nội chứ không ai biết chính xác hắn làm nghồ gì, Hăi thường
+
+    37. Sample     40 | CharErr:   3
+        File: image-000000041
+        GT:   vậy cũng có một số lượng người thiếu các giấy tờ hợp pháp. Chủ trương
+        Pred: cậy cũng có một số lượng người thiếu các giấy từ hợp phép. Chủ trương
+
+    38. Sample     41 | CharErr:   4
+        File: image-000000042
+        GT:   chính sách tạo thuận lợi cho bà con trong việc về thăm thân nhân, sở hữu nhà đất,
+        Pred: Chính sách tạo thuận lợi cho bà con trong việc về thìm thân nhân, sở hữu nhà đãi,
+
+    39. Sample     42 | CharErr:   2
+        File: image-000000043
+        GT:   Bán thuốc giá cao, Công ty Sanofi phải giải trình. Trao đổi với Tuổi
+        Pred: Bán thuốc giá cao, Công ty Sanogi phải giải trình Trao đổi với Tuổi
+
+    40. Sample     43 | CharErr:   1
+        File: image-000000044
+        GT:   các nhân viên của Khai Minh nói như vậy. Phi cho biết khi làm dự án về dịch vụ báo mất
+        Pred: các nhân viên của khai Minh nói như vậy. Phi cho biết khi làm dự án về dịch vụ báo mất
+
+    41. Sample     44 | CharErr:   6
+        File: image-000000045
+        GT:   hầm bắc để thực hiện những mét khoan " hữu nghị " cuối cùng trước khi hoàn thành sứ
+        Pred: hần bắc để thực hược những mút khoan " lữu nghị " cuối cùng trước khi hoàn thành sứ
+
+    42. Sample     45 | CharErr:   1
+        File: image-000000046
+        GT:   Anh khẳng định : " Trong vụ kiện này, tiền bạc đối với tôi
+        Pred: Anh khẳng định : " Trong vụ hiện này, tiền bạc đối với tôi
+
+    43. Sample     47 | CharErr:   3
+        File: image-000000048
+        GT:   kinh doanh lòng vòng làm nâng giá thuốc; lập ngân hàng dữ liệu giá thuốc (giá thuốc cùng
+        Pred: kinh doanh lòng vòng làm râng giớá thuốc; lập ngân hàng dữ hiệu giá thuốc (giá thuốc cùng
+
+    44. Sample     49 | CharErr:   3
+        File: image-000000050
+        GT:   Nhiệm vụ của chúng tôi mà. Anh ấy bình phục là tôt rồi ".
+        Pred: Nhiệm vụ của chúng tôi mà Anh ấy bình phục là tốt rối ".
+
+    45. Sample     50 | CharErr:   7
+        File: image-000000051
+        GT:   chở sắt cây dài cộng thêm một chiếc xe cơ giới). Ra tới Tazon, Bình Thuận, anh mới than :
+        Pred: chợ sắt dài cộng thêm một chiếc xe có giới). Ra tới Tazon, Bình Thuận, anh mỗi than :
+
+    46. Sample     51 | CharErr:   3
+        File: image-000000052
+        GT:   hai ở nghị quyết này là lần đầu tiên đã xác định rõ trách nhiệm của
+        Pred: hai ở nghi quyết này là lần đầu tiên đã xóc định rẽ trách nhiệm của
+
+    47. Sample     52 | CharErr:   6
+        File: image-000000053
+        GT:   ít kiềm chế được bản thân, còn người nhà họ vì xót cho
+        Pred: v& kiêm chế được bản thận, còn người nhà họ vì xóch cho
+
+    48. Sample     53 | CharErr:   4
+        File: image-000000054
+        GT:   bị trúng thực. Cả êkip bị gã say văng tục chửi thề không
+        Pred: bị trúng thực. Cả ehịp bị gã say văng tục chứi thề không
+
+    49. Sample     56 | CharErr:   5
+        File: image-000000057
+        GT:   bán buôn nhằm hạn chế kinh doanh lòng vòng làm nâng giá thuốc; lập
+        Pred: bá buôn nhằm hạn chế kinh doanh long vàng làm màng giá thuốc; lập
+
+    50. Sample     57 | CharErr:   4
+        File: image-000000058
+        GT:   lên cầu thang và đi vào bên trong phòng xử rất nhanh để tránh ống kính
+        Pred: lên cầu thang và đi vào biên trọng phòng sử rất nhanh để trách ống kính
+
+    51. Sample     58 | CharErr:   6
+        File: image-000000059
+        GT:   không có giấy tờ tùy thân. Chu Văn Thiệp (Lâm Xuân, Nghĩa Hoàn, Tân Kỳ,
+        Pred: hông có giấy tờ tuy thân. chu Văn Thiệp (Lâm Xuân, Nghĩa Hoàn Tần Ký,
+
+    52. Sample     59 | CharErr:   7
+        File: image-000000060
+        GT:   người phụ trách phẫu thuật giám định - cũng không cầm được xúc động : " Dù có
+        Pred: người phụ trách phẵi thuật gióm định - Cũng không cầm được xua tộng : " Dù có
+
+    53. Sample     60 | CharErr:  15
+        File: image-000000061
+        GT:   thân xác, cũng có thể tất cả đã hòa tan vào núi non sông nước của mảnh đất này.
+        Pred: thôa xác, cũng có thể tết củ đã hàn tưạn vào núữi nón ròng nướu của mỉnh đất nay.
+
+    54. Sample     62 | CharErr:   3
+        File: image-000000063
+        GT:   đạo của cấp ủy Đảng theo phương châm hướng mạnh về cơ sở.
+        Pred: đạo của cấp Ủy Đảng theo phương châm hưởng mạnh về cơ sở
+
+    55. Sample     63 | CharErr:   1
+        File: image-000000064
+        GT:   đều mang đậm tính chuyên nghiệp. Có sới đá liền cả tuần như sới
+        Pred: đều mang đậm tính chuyên nghiệp. Có sới đá liền cả tuần như cới
+
+    56. Sample     64 | CharErr:   6
+        File: image-000000065
+        GT:   Trần Văn Nhật, giám đốc Trung tâm Y học dự phòng, kể thêm Trung tâm
+        Pred: Trồn Văi Nhật, gián đốc Trung tâm Y học dự phòng, hể thân Trung tâm
+
+    57. Sample     65 | CharErr:   1
+        File: image-000000066
+        GT:   quận, huyện (thay vì qui định như hiện nay, " ông bố " muốn làm điều này phải thông
+        Pred: quận, huyện (thay vì qui định như hiện nay, " ông bó " muốn làm điều này phải thông
+
+    58. Sample     67 | CharErr:   8
+        File: image-000000068
+        GT:   cả bộ máy từ khâu này đến khâu kia lên đến TP đều chậm ". Ông Bình cho biết sắp tới
+        Pred: cả bộ máy vừ khân này đến Khâm kia lên đến TP đều chậm. " Ông Bình cho biết tếp tới
+
+    59. Sample     68 | CharErr:   2
+        File: image-000000069
+        GT:   m3 / ngày và dự kiến cấp nước trước ngày 30 - 4 - 2004. Bên cạnh đó TP cũng đang
+        Pred: v / ngày và dự kiến cấp nước trước ngày 30 - 4 - 2004. Bên cạnh đó TP cũng đang
+
+    60. Sample     69 | CharErr:   4
+        File: image-000000070
+        GT:   Thưa ông, một vấn đề được nhiều NVƠNN băn khoăn là tư cách pháp nhân
+        Pred: thưa ông, một vấn đề được nhiền NVƠNN băn khoăn là tư cách pháp, thân
+
+    61. Sample     70 | CharErr:   8
+        File: image-000000071
+        GT:   dâm tại khách sạn Ngọc Vân 2, tiếp tục điều tra làm rõ để xử lý hành vi phạm tội
+        Pred: dâm tại khách sau Ngọc Váu 2, tiếp tọc điều tra làm sổ để xử lý hành vi phạm tộ,
+
+    62. Sample     71 | CharErr:   2
+        File: image-000000072
+        GT:   nhận 6 văn bản dưới thời bộ trưởng Tạn PV) ", luật gia Trần Đình Triển
+        Pred: nhận b văn bản dưới thời bộ trưởng Tạn PV? ", luật gia Trần Đình Triển
+
+    63. Sample     73 | CharErr:   3
+        File: image-000000074
+        GT:   lái xe, một bác sĩ (BS), hai điều dưỡng viên (ĐDV) tức tốc lên xe.
+        Pred: lái xe, một bác sẽ (BS), hai điều lường viên (ĐDV) tức tốc lên xe.
+
+    64. Sample     74 | CharErr:   7
+        File: image-000000075
+        GT:   dâm, cùng gần 3.200 đối tượng chủ chứa, gần 1.100 môi giới mại dâm và 7.000 tiếp
+        Pred: dâm, công gần 2200 đối tượng chủ chưa, gản 1.00 môi giới mại dâm và 7.00 tiếp
+
+    65. Sample     75 | CharErr:   6
+        File: image-000000076
+        GT:   BS Hà vừa chẩn đoán bệnh vừa an ủi và động viên tinh thần. ĐDV Kim
+        Pred: Bo Hà vừa chắn đoán bệnh cừa an ủi và động vân tinh thần, ĐDV Kim
+
+    66. Sample     76 | CharErr:   2
+        File: image-000000077
+        GT:   " Hương rừng " trong thành phố! Đêm 2 - 11, chúng tôi tìm đến Vương Tửu quán
+        Pred: " Hương rừng " trong thành phố : Đêm 2 - 11, chúng tôi tìm đến Vương Tửu quán
+
+    67. Sample     77 | CharErr:   2
+        File: image-000000078
+        GT:   tử biệt sinh ly đầy những đoạn trường này nhưng vẫn buồn bã, vẫn đầy não nề thương cảm
+        Pred: tử biệt sinh ly đầy những đoan trường này nhưng vẫn buồn bã, vấn đầy não nề thương cảm
+
+    68. Sample     79 | CharErr:   7
+        File: image-000000080
+        GT:   cộng đồng và nhất là bảo vệ quyền lợi của cộng đồng người Việt tại nước sở
+        Pred: cộng đồng và nhất là bảo về quyền lợi của công đồng người viực tại nước tự
+
+    69. Sample     80 | CharErr:   1
+        File: image-000000081
+        GT:   có chiến dịch nên không dám ghi trong thực đơn... ".
+        Pred: có chiến dịch nên không dám ghi trong thực đơn... "
+
+    70. Sample     81 | CharErr:   5
+        File: image-000000082
+        GT:   87 trang nhật ký trên giấy A4 là tâm sự của 17 con người sau 206 ngày gian nan nơi xứ lạ : không
+        Pred: 87 trạng nhật ký trên giấy A4 là tâm sự của 17 con người sau 200 ngày gian nơi nơi sứ lạ : không
+
+    71. Sample     82 | CharErr:   1
+        File: image-000000083
+        GT:   diện tích trên 1 triệu km2 (gấp 3 diện tích đất liền : 1 triệu km2 / 330.000
+        Pred: diện tích trên 1 triệu km2 (gấp 3 diện tích đất liền : 1 thiệu km2 / 330.000
+
+    72. Sample     83 | CharErr:   2
+        File: image-000000084
+        GT:   lại dùng để trả nợ cho NH NN & PTNT trung ương.
+        Pred: lại dùng để trả nợ cho NH NN & PTNT tuny ương.
+
+    73. Sample     84 | CharErr:   1
+        File: image-000000085
+        GT:   Hội An, đồng thời tổ chức chợ đêm, các quán bar, cà phê, các khu vui chơi giải
+        Pred: Hội An, đồng thời tỉ chức chợ đêm, các quán bar, cà phê, các khu vui chơi giải
+
+    74. Sample     86 | CharErr:   2
+        File: image-000000087
+        GT:   Thành công là khi bố và con trai có dũng khí bước vào bếp, nấu những món ăn mẹ thích nhân
+        Pred: Thành công là khi bố và con trai có dũng khí bứớc vào bếp nấu những món ăn mẹ thích nhân
+
+    75. Sample     87 | CharErr:   1
+        File: image-000000088
+        GT:   hiện việc kê khai nhà đất và cơ sở sản xuất kinh doanh của cán bộ - công
+        Pred: hiện việc kê khai nhà đất và cơ sở sản xuất kinh doanh của cán bơ - công
+
+    76. Sample     88 | CharErr:   2
+        File: image-000000089
+        GT:   định đi kiện báo Pháp Luật TP.HCM để đòi lại danh dự cho mình.
+        Pred: định đi kiện báo Pháp Luật TP.HCM đề đời lại danh dự cho mình.
+
+    77. Sample     89 | CharErr:   7
+        File: image-000000090
+        GT:   Ba Phước tâm sự : - Chú biết đó, đất xứ này thấp, mùa nước nổi dâng lên
+        Pred: 3a Phước tâm sự : - Chú bát đó, đất xúi này thấp, mùa nước nỗi dâng lưn
+
+    78. Sample     90 | CharErr:   8
+        File: image-000000091
+        GT:   vụ Thành ủy đã triệu tập hội nghị cán bộ nghiên cứu quán triệt nghị
+        Pred: vụ Thành ũy đã niệu tập hối nghị cán bộ nghiên cứu quán một nghị
+
+    79. Sample     91 | CharErr:   2
+        File: image-000000092
+        GT:   trình đối với một số khoản chi mà Lã Thị Kim Oanh cho rằng
+        Pred: trình đối với một số khỏản chi mà Lã Thị Kim Oanh cho rằng 
+
+    80. Sample     93 | CharErr:   6
+        File: image-000000094
+        GT:   không phải tự nguyện xin về để công ty phủi bỏ mọi trách nhiệm sau đó.
+        Pred: không phải tự nguyện xin về để công ty phải bỏ trách nhiệm san đó.
+
+    81. Sample     94 | CharErr:   4
+        File: image-000000095
+        GT:   một số người bị chấn thương, nhưng tất cả họ đều bị chết ngạt. Họ đều còn
+        Pred: một số ngư ời bị chân thương, nhưng tất cải họ đều bị chết ngọt. Họ đều còn
+
+    82. Sample     96 | CharErr:   2
+        File: image-000000097
+        GT:   cáo với Tỉnh ủy về trường hợp phó viện trưởng Nguyễn thành Phương.
+        Pred: cáo với Tỉnh úý về trường hợp phó viện trưởng Nguyễn thành Phương.
+
+    83. Sample     97 | CharErr:  16
+        File: image-000000098
+        GT:   Ông Tuấn Anh nói : " Lỗi không của riêng ai, đây là rủi ro trong làm ăn công ty
+        Pred: Ông Nguyễn Tuấn Anh nói : " Sỗi không của rêng ai, đây là rủi ro trong công ty
+
+    84. Sample     98 | CharErr:   3
+        File: image-000000099
+        GT:   chiều 15 - 3 - 2004. Theo thông tin ban đầu, phía nạn nhân khai nhận với một số PV
+        Pred: chiều 15 - 3 - 2004. Theo thông tin ban đầu, phía nạn nhận khai nhận với một số u
+
+    85. Sample     99 | CharErr:   2
+        File: image-000000100
+        GT:   và thảo luận thông qua 20 hội nghị truyền hình có sự tham gia của
+        Pred: và thảo luận thông qua a10 hội nghị truyền hình có sự tham gia của
+
+    86. Sample    100 | CharErr:   6
+        File: image-000000101
+        GT:   Chúng tôi đặt vấn đề muốn mua ít thịt rừng về thành phố, nhờ chủ quán giúp
+        Pred: Chúng tôi đặt vấn đề muốn mua 17 thợt rừy và thành phố, nhờ chủ quán giúp
+
+    87. Sample    101 | CharErr:   1
+        File: image-000000102
+        GT:   Ông Võ lý giải : nếu chỉ đặt văn phòng ở cấp tỉnh, văn phòng này sẽ thực hiện luôn việc đăng ký
+        Pred: Ông Võ lý giải : nếu chỉ đặt văn phòng ở cấp tỉnh, văn phòng này sẽ thực hiện luôn việc đáng ký
+
+    88. Sample    102 | CharErr:   2
+        File: image-000000103
+        GT:   dành cho bà con Việt kiều. Thứ hai là để các bộ ngành của VN nhận
+        Pred: dành cho bà con Việt kiều. thứ han là để các bộ ngành của VN nhận
+
+    89. Sample    103 | CharErr:   6
+        File: image-000000104
+        GT:   nơi trong khu vực như Hong Kong và Campuchia ". Thanh tra Bộ Y tế cũng kiến nghị Bộ Y tế
+        Pred: nơi trong khu vực như Hay Kong và Conpuchia ". Thanh tra Bộ Y Hế cũng kiến nghị Bộ Y tế
+
+    90. Sample    105 | CharErr:   4
+        File: image-000000106
+        GT:   cơ hội nhìn xuống đường " chứ. Từ ngày trở nên thân thiết với các nhân viên của
+        Pred: cơ hội nhìn xuống đường " . Chứ. Từ ngày trở nên thân thiết với các nhân viùn của
+
+    91. Sample    106 | CharErr:   1
+        File: image-000000107
+        GT:   nghèo nhanh hơn ở qui mô lớn. Hội nghị này sẽ qui tụ khoảng 600 đại biểu cùng
+        Pred: nghèo nhanh hơn ở qui mô lớn, Hội nghị này sẽ qui tụ khoảng 600 đại biểu cùng
+
+    92. Sample    108 | CharErr:   2
+        File: image-000000109
+        GT:   Hay đó là cách nói khác của từ thành đạt, nghĩa là có được một cuộc sống giàu
+        Pred: Hay đó là cách nói khác của từ thành đạt, nghĩa là có được một cuộc sống gián
+
+    93. Sample    109 | CharErr:   7
+        File: image-000000110
+        GT:   tai có hơi lãng đôi chút nhưng ông Đỉnh vẫn chưa quên chuyện lặn. Ông nói
+        Pred: tại có hơi lãy tôi chút nhưng ông, Đình vẫn chưa quên chuyện lặn. Ông nôi
+
+    94. Sample    110 | CharErr:   2
+        File: image-000000111
+        GT:   tôi đầy nghi hoặc rồi làm bộ ngạc nhiên : " Ai giới thiệu các anh vậy? Tôi
+        Pred: tới đầy nghi hoặc rồi làm bộ ngạc nhiên : " Si giới thiệu các anh vậy? Tôi
+
+    95. Sample    112 | CharErr:   7
+        File: image-000000113
+        GT:   Đã bao giờ bạn tự hỏi thành công là gì mà bao kẻ bỏ cả cuộc đời mình theo đuổi?
+        Pred: đã bao giờ bạn tợ hỏi thành công là gì mà bao kỏ bỏ cả cuộc đời mình thu đưổi,
+
+    96. Sample    113 | CharErr:   3
+        File: image-000000114
+        GT:   thông báo trả lại tiền sử dụng 350 ha đất đã cấp sổ đỏ ở các khu dân cư mới xã
+        Pred: Ưông báo trả lại tiền sử dụng 350 ha đất đã cấp số đỏ ở các khu dân cư mới xã
+
+    97. Sample    114 | CharErr:  10
+        File: image-000000115
+        GT:   được đưa một ít tiền ăn và những lời hứa. Và ngày về Chiều 23 - 3 - 2004, trong khi những
+        Pred: được đưa một ít tiền ăn và những lời hứa. Và ngày 22 - 3 - 2004, trong khi những
+
+    98. Sample    116 | CharErr:  10
+        File: image-000000117
+        GT:   khác của từ thành đạt, nghĩa là có được một cuộc sống giàu sang, được mọi người nể phục?
+        Pred: khải của từ thành đạt, nghĩa hi có được một cuộc sống gián song, được mụi người sử phục?
+
+    99. Sample    117 | CharErr:   4
+        File: image-000000118
+        GT:   chỉ có ba đối tượng đi mua dâm? ". Đặc biệt, trong vụ án đang được xét xử
+        Pred: chỉ có ba đối tượng đi mua dâm? ". Đặo biệt, trong vụ án đang được xút xài
+
+   100. Sample    119 | CharErr:   3
+        File: image-000000120
+        GT:   2003, các hộ mua đất ở khu dân cư mới Xuân Hải đột ngột bị mời về huyện Sông
+        Pred: 2003, cáo hộ mua đất ở khu dân cư mới Xuân Hải đột ngặt bị mời về chuyện Sông
+
+   101. Sample    120 | CharErr:   3
+        File: image-000000121
+        GT:   kinh doanh, trật tự xây dựng và giải quyết khiếu nại, tố cáo.
+        Pred: tinh doanh, trật tự vây dựng và giải quyết khiếu nại, tế cáo.
+
+   102. Sample    122 | CharErr:   1
+        File: image-000000123
+        GT:   đuôi nhau chạy với tốc độ tương đối chậm, do chưa thu phí nên
+        Pred: duôi nhau chạy với tốc độ tương đối chậm, do chưa thu phí nên
+
+   103. Sample    124 | CharErr:   4
+        File: image-000000125
+        GT:   Khủng khiếp nhất là lượng đất đá này đã trôi trượt trên một đoạn dài chừng
+        Pred: Khủng khiếp nhất là lượng đất đá này đã trôi trượt trên 1 đoạn dài chứng
+
+   104. Sample    125 | CharErr:   1
+        File: image-000000126
+        GT:   tấn hàng. Thậm chí có chủ nghiệp đoàn xe còn cẩn thận lưu giữ các giấy tờ, sổ sách
+        Pred: tấn hàng. Thậm chí có chủ nghiệp đoàn xe còn cẩn thận lưu giữ các giấy tờ, số sách
+
+   105. Sample    127 | CharErr:   6
+        File: image-000000128
+        GT:   bộ gần 1,5 km men theo bìa rừng. 22 g 04, hai CSGT còn khá ít tuổi đón đầu các
+        Pred: Bộ gần 15 km men theo biàa rừng. 22 g 04, hai CSGT còn khả ít trổi đón đầu các
+
+   106. Sample    128 | CharErr:   1
+        File: image-000000129
+        GT:   Vậy thì bạn hãy dành chút thời gian để lặng mình suy ngẫm.
+        Pred: Vậy thì bạn hãy dành chút thời gian để lặng mình suy ngầm.
+
+   107. Sample    129 | CharErr:   5
+        File: image-000000130
+        GT:   hi vọng thoát hiểm. Đến trạm thu phí tạm Vấn đề không dừng lại, cũng từ
+        Pred: b vọng thoát hiển. Đến trạm tưu phí tạm Vốn đề không dừng lại, cũng từ
+
+   108. Sample    130 | CharErr:   2
+        File: image-000000131
+        GT:   công trình đường liên cảng A5, gia đình anh Trương Xuân Đại rơi vào cảnh túng quẫn gần
+        Pred: công trình đường liên cưng A5, gia đình anh Trương Xuân tại rơi vào cảnh túng quẫn gần
+
+   109. Sample    131 | CharErr:   3
+        File: image-000000132
+        GT:   đó là kết quả hoàn hảo trong công việc, sự chính xác đến từng chi tiết? Hay đó là cách nói
+        Pred: đó là kiết quả hoàn hảo trong công việc, sự chính xóc đến từng chi tiết? Hay đó bà cách nói
+
+   110. Sample    132 | CharErr:   2
+        File: image-000000133
+        GT:   hợp thành phòng tuyến bảo vệ, kiểm soát và làm chủ vùng biển.
+        Pred: hội thành phòng tuyến bảo vệ, kiểm soát và làm chủ vùng biển.
+
+   111. Sample    134 | CharErr:   2
+        File: image-000000135
+        GT:   Chưa kể để doanh nghiệp và người dân " nói chuyện " với nhau như vậy, quyền của cơ
+        Pred: Chưa kể để doanh nghiệp và người dân " nói chuyện " với nhu như vậy, quyền cưa cơ
+
+   112. Sample    135 | CharErr:   1
+        File: image-000000136
+        GT:   những điểm nào thưa ông? - Nghị quyết lần này đã nêu ra bốn nhóm giải pháp,
+        Pred: những điểm nào thưa ông? - Nghị quyết lần này đã nêu ra bốn nhóm giải pháp
+
+   113. Sample    138 | CharErr:   7
+        File: image-000000139
+        GT:   bán lại từ người khác như những món hàng. " Cả đời tôi chẳng biết đến
+        Pred: bán lại từ người khíu như những món hàng. " Cả đời tôi chẳng đến
+
+   114. Sample    139 | CharErr:  18
+        File: image-000000140
+        GT:   tham quan, tìm hiểu văn hóa truyền thống. Thủ tướng Chính phủ đã
+        Pred: them quan, tm huẩn văn mó á cở truyền khống. Rô hướng chính phi đã
+
+   115. Sample    140 | CharErr:   1
+        File: image-000000141
+        GT:   Cuộc sống sẽ chỉ cho bạn có những người đạt được thành công theo một cách giản
+        Pred: Cuộc sống sẽ chỉ cho bạn có những người đạt được thành công theo một cách giải
+
+   116. Sample    141 | CharErr:  11
+        File: image-000000142
+        GT:   quyết toán thuế. Sở Tài chính làm không nổi. Tôi nghĩ giải quyết được hết. Không ai muốn
+        Pred: quyết tán thuứế. Sở Tái Chánh dâm không nổi. Tôi nghĩ giải quyết được tiết. không ai mốn
+
+   117. Sample    142 | CharErr:   3
+        File: image-000000143
+        GT:   115 của Bệnh viện Trưng Vương. Trên bàn trực có những năm điện thoại
+        Pred: 115 của bệnh viện Trưng Vương. Trên bôm trực có những năm điện thoại
+
+   118. Sample    144 | CharErr:   6
+        File: image-000000145
+        GT:   làm lâu nay, vừa khuyến khích nhà đầu tư thỏa thuận với người sử dụng
+        Pred: lớn nay, vừa khuyến khích nhà đầu tư thỏa thuận với người sử dụng
+
+   119. Sample    145 | CharErr:   6
+        File: image-000000146
+        GT:   Công Tạn và Bộ trưởng Bộ NN & PTNT Lê Huy Ngọ sẽ được HĐXX
+        Pred: Công Tạm và Bộ trưởng Bộ NĐ 2 PTNT Lê Huny Ngọ sĩ được HiĐXX
+
+   120. Sample    146 | CharErr:   8
+        File: image-000000147
+        GT:   Gái bán dâm chủ yếu trong lứa tuổi 18 - 30, phần lớn là ít học, nghèo khó, còn lại
+        Pred: Gái bán dân chủ yếu trong lứa trổi 17 30, phần lớn là cí họi, nghèo khó, còn lại
+
+   121. Sample    147 | CharErr:   5
+        File: image-000000148
+        GT:   " Tôi không được bàn giao từ bộ trưởng cũ, những cái bộ trưởng cũ đã quyết định
+        Pred: " tôi không được bán giao từ bệ trưởng cũ nhữ ng cái bộ trưởng cũ đã quyết định
+
+   122. Sample    148 | CharErr:   4
+        File: image-000000149
+        GT:   Cái tin vợ chồng con gái bà nhiễm " ét " mà chết đã bùng lên trong xã, trong
+        Pred: Cái tin vợ chồng con gón bà nhiễm " ét " mà chết đã bùng lên trong xả, trung
+
+   123. Sample    150 | CharErr:   7
+        File: image-000000151
+        GT:   viên trong các cơ sở kinh doanh dịch vụ, khách sạn nhà hàng có biểu hiện nghi vấn
+        Pred: viên tương các cơ sở kinh doanh diện Vụ, khách sạn nhà hàng có biểu hiện nghi vốn
+
+   124. Sample    151 | CharErr:   2
+        File: image-000000152
+        GT:   buông xuống " thung lũng vàng ", mái lều vĩnh biệt của những người
+        Pred: buông xuống " thung lừng vàng ", mái liều vĩnh biệt của những người
+
+   125. Sample    152 | CharErr:   3
+        File: image-000000153
+        GT:   " định mệnh " này đã bị đẩy đi gần 200 m! Không một tiếng kêu gào, trong cơn mưa như
+        Pred: " định mệnh " này đã bị đầy đi yần 200 m! không một tiếng kêu gào, trong cơn mưa như
+
+   126. Sample    153 | CharErr:   4
+        File: image-000000154
+        GT:   đọc lệnh bắt khẩn cấp Sơn, Thịnh và di lý 12 CSGT cùng toàn bộ tang vật thu giữ về trạm tạm giam
+        Pred: đọc lệnh bắt khẩn cấp Sơn, Thịnh và đi lý 12 CSGT công toàn bộ trung vật thu giữ về trạm tạm giam
+
+   127. Sample    154 | CharErr:   5
+        File: image-000000155
+        GT:   Được biết, hiện UBND TP đang chỉ đạo các cơ quan liên quan tập trung nhiều biện pháp
+        Pred: Được biết, hiện UBND TP đang chỉ đạo cơ quan liên quan tậy trung nhiều biện pháp
+
+   128. Sample    155 | CharErr:   7
+        File: image-000000156
+        GT:   ích chính đáng của bà con. Ngoài ra, bà con sẽ được tạo điều kiện giải
+        Pred: iín chính đáng của bàc on. Ngoài ra, bà con sẽ được tụp điều kiện giải
+
+   129. Sample    156 | CharErr:   2
+        File: image-000000157
+        GT:   cho biết : " Tôi là người thuộc tốp đầu tiên bám được vào thang dây của tàu cứu hộ.
+        Pred: cho biết : " Tôi là người thuộc tốp đầu tiên bám được vào thang dây của tòa cứu hộ.
+
+   130. Sample    157 | CharErr:   1
+        File: image-000000158
+        GT:   giùm. Hai anh chủ quán bảo yên chí sẽ có ngay. Sau 15 phút đội mưa chạy ngoài
+        Pred: giảm. Hai anh chủ quán bảo yên chí sẽ có ngay. Sau 15 phút đội mưa chạy ngoài
+
+   131. Sample    158 | CharErr:   1
+        File: image-000000159
+        GT:   chuyển đi gửi tạm ở một công ty môi giới. Chúng tôi cầu cứu các nơi nhưng
+        Pred: chuyển đi gửi tạm ở một công ty môi giới. Chúng tôi cầm cứu các nơi nhưng
+
+   132. Sample    159 | CharErr:  10
+        File: image-000000160
+        GT:   lại như đan mắt lưới. Tiếng còi hụ liên hồi. Anh Nghĩa lái xe bất ngờ thắng gấp vì từ ngã
+        Pred: lại như đan mắt lưới. Thống cói hú liên hồi - Aanh Ngữĩa lái xe bất ngờ thắng gấp vi từ ngà
+
+   133. Sample    160 | CharErr:   3
+        File: image-000000161
+        GT:   mảnh giấy nhỏ. Hai phút - chiếc xe gỗ đầu tiên qua, hai phút sau xe khác lại tới.
+        Pred: mảnh giấy nhỏ. Hai phút - chiếc xe sỗ đầu tiên qua, hai phát sau xe khác lại tôi.
+
+   134. Sample    161 | CharErr:   5
+        File: image-000000162
+        GT:   Và khi bản thân hoặc người thân nhiễm HIV, vì tự cho là kết quả của liên
+        Pred: Và khi bản thân huộc người thân nhiễm HIV, vì tư cho là sốt quả của liên
+
+   135. Sample    162 | CharErr:   4
+        File: image-000000163
+        GT:   táng. Không còn cảnh phải chôn vùi dưới nước hay chở lên vùng Bảy Núi chôn
+        Pred: táng. không còn cảnh phải chôn vùi dưới nước hay chở lên vùng Bảy Núi dôi
+
+   136. Sample    163 | CharErr:   3
+        File: image-000000164
+        GT:   làm chứng trong phiên phúc thẩm xét xử bị cáo Lã Thị Kim Oanh và đồng phạm.
+        Pred: làm chứng trong phiên phục thẩm xét xử bị cáo Lã Thi Kim Oanh và đồng phạm
+
+   137. Sample    164 | CharErr:   4
+        File: image-000000165
+        GT:   Còn những người khác được bán lại qua các ông chủ nhỏ, không biết số phận ra sao. Lao
+        Pred: Còn những người khác được bán lại qua các ông chủ nhỏ, không biết số phận rơn san Lao
+
+   138. Sample    165 | CharErr:   1
+        File: image-000000166
+        GT:   " Anh Hà là người làm việc có trách nhiệm ", nhưng cụ thể trong sự việc này
+        Pred: " Anh Hà là người làm việc có trách nhiệm", nhưng cụ thể trong sự việc này
+
+   139. Sample    166 | CharErr:   1
+        File: image-000000167
+        GT:   Thành công là khi bố và con trai có dũng khí bước vào bếp, nấu những
+        Pred: Thành công là khi bố và con trai có dũng khí bước vào bếp, sấu những
+
+   140. Sample    167 | CharErr:   4
+        File: image-000000168
+        GT:   Trưng Vương. Trên bàn trực có những năm điện thoại bàn và hai bộ đàm.
+        Pred: Trưng Vương. Trên hàn trực có những năm điện thọm bàn và hai bộ đàm.
+
+   141. Sample    168 | CharErr:   2
+        File: image-000000169
+        GT:   những giải pháp không tốn tiền, chỉ cần điều chỉnh cho phù hợp. Vấn đề quan trọng
+        Pred: những giải pháp không tốn tiền, chỉ cần điều chỉnh cho phù hợp. Văn đồ quan trọng
+
+   142. Sample    169 | CharErr:   4
+        File: image-000000170
+        GT:   cung ứng, sử dụng thuốc tại cơ sở khám chữa bệnh, trách nhiệm của
+        Pred: cung ứng, sử dụng thước tại cơ số khám chữa bệnh trách nhiệm của
+
+   143. Sample    171 | CharErr:   3
+        File: image-000000172
+        GT:   gồm êkip một lái xe, một bác sĩ (BS), hai điều dưỡng viên (ĐDV)
+        Pred: gồm êkip một lái xe, một bác sứ (BS), hai điềm dưỡng viên HĐDV)
+
+   144. Sample    172 | CharErr:   3
+        File: image-000000173
+        GT:   Trong đó có 2 quần đảo Hoàng Sa, Trường Sa và 2.577 đảo lớn, nhỏ, gần và xa bờ,
+        Pred: Trong đó có 2 quần đảo Hoàng Sa Trường Sa và 2577 đảo lớn, nhỏ, gần và xe bờ,
+
+   145. Sample    174 | CharErr:   1
+        File: image-000000175
+        GT:   Đi tìm giấy tờ rơi, những trạm trung chuyển rác và các điểm thu mua phế liệu là " mối
+        Pred: Đi tìm giấy tờ rơi, nhưng trạm trung chuyển rác và các điểm thu mua phế liệu là " mối
+
+   146. Sample    175 | CharErr:   5
+        File: image-000000176
+        GT:   Thấy ổn, cùng với người nhà, CCV chuyển bệnh nhân ra băng
+        Pred: Thấy ổn, cùng với người nhà, eư chủuyên bệnh nhân ra băng
+
+   147. Sample    176 | CharErr:   1
+        File: image-000000177
+        GT:   sẽ qui tụ khoảng 600 đại biểu cùng nghiên cứu hàng loạt các trường hợp cụ thể
+        Pred: sẽ qui tụ khoảng 600 đại biểu cùng nghiên cứu hàng loạt các trường hợp cụ thê
+
+   148. Sample    177 | CharErr:   2
+        File: image-000000178
+        GT:   Mới hay tất cả chúng tôi đã được hai ông bà người Tàu mua đi bán lại từ người khác như
+        Pred: Mới hay tất cả chúng tôi đã được hai ông bà người Tàu mua đi bán tại tờ người khác như
+
+   149. Sample    178 | CharErr:   2
+        File: image-000000179
+        GT:   người, chỉ trừ đội trưởng Võ Văn Chiến ở tuổi 47, bảo vệ Hoàng Văn
+        Pred: người, chỉ trừ đội trưởng võ Văn chiến ở tuổi 47, bảo vệ Hoàng Văn
+
+   150. Sample    179 | CharErr:   3
+        File: image-000000180
+        GT:   quan tài xuống mà dưới huyệt có nước, quan tài cứ nổi lên bập
+        Pred: quan tài xúng mà dưới huyệt có nước, quan tài cứ nđi lên bập
+
+   151. Sample    180 | CharErr:   3
+        File: image-000000181
+        GT:   thấy có đầu nậu nào " (!?). Tuy nhiên, ông Trúc cho rằng ngăn chặn
+        Pred: thấy có đầu nậu nào " (1 ?). Tuy nhiên, ông Trúc cho rằng ngăn chặm
+
+   152. Sample    181 | CharErr:  22
+        File: image-000000182
+        GT:   ấy, người ta thấy những hàng quán lố nhố nhếch nhác được dựng lên,
+        Pred: ấy, người trn thấy những hàng quán tố nhề xuật thiệm nhấm nhái được rọng lớn
+
+   153. Sample    182 | CharErr:   1
+        File: image-000000183
+        GT:   Hà Nội : 98% - 100% người nghiện tái nghiện. Phát biểu tại hội nghị sơ kết
+        Pred: Hà Nội : 98% - 100% người nghiện tái nghiện. Phái biểu tại hội nghị sơ kết
+
+   154. Sample    183 | CharErr:   6
+        File: image-000000184
+        GT:   6 giờ sáng cùng ngày điện thoại cầm tay của PV đã nghe đổ chuông liên tục. Trong điện
+        Pred: 6 giờ sáng cùng ngày điện thoạn cầm tay của PV đã nghe đổ chồng liên tục. Trong địm
+
+   155. Sample    186 | CharErr:   5
+        File: image-000000187
+        GT:   Cuộc sống sẽ chỉ cho bạn có những người đạt được thành công theo một cách giản dị
+        Pred: Cuộc sống sẽ chỉ đo bạn có những người đặt được thành công theo một cách giản lự
+
+   156. Sample    187 | CharErr:  13
+        File: image-000000188
+        GT:   bị cáo Hà trình bày. Nhân chứng Lê Huy Ngọ xác nhận : " Anh Hà là người làm
+        Pred: bạ cáo Hà trình hày Nhân chứng Lê tuy nga các nhâu " anh Hù là người làm
+
+   157. Sample    188 | CharErr:   8
+        File: image-000000189
+        GT:   TP.HCM. Đây là chi hội thứ 24 trực thuộc Hội Bảo trợ bệnh nhân nghèo TP.HCM, do gia đình
+        Pred: TP.HCM. Đôny lê chỉ hội thứư 24 trực thuậc Hội Dảo trợ bệnh nhân nghèo TP.HCM, do giờ đình
+
+   158. Sample    189 | CharErr:  26
+        File: image-000000190
+        GT:   Lại một lần nữa, chính ban quản lý rừng phòng hộ đầu nguồn Sêrêpôk đã
+        Pred: lạn một tốni mồn, chính ban quản lý kmùng phòng hộ đần điện nguờn " Sê M Đôh đn
+
+   159. Sample    190 | CharErr:   5
+        File: image-000000191
+        GT:   chủ trương, chính sách ưu đãi của Nhà nước dành cho bà con Việt kiều " -
+        Pred: đủủ trương, chính sách ưi đãi của Nhà nước dành cho hà con Viện kiều " -
+
+   160. Sample    191 | CharErr:   9
+        File: image-000000192
+        GT:   Bỗng những tiếng ầm ầm từ phía bên trên trại vang lên, tôi cùng anh em
+        Pred: đồng những tiếng ầm ầm từ phần bên đản trại vang kên, tôi cùng anh cm
+
+   161. Sample    192 | CharErr:  14
+        File: image-000000193
+        GT:   hàng. " Cả đời tôi chẳng biết đến một dòng nhật ký. Ngày dài nơi xứ lạ với bao sự cố bất ngờ,
+        Pred: hùng. " Cổ đồi tôi chẳng biết đến một dòng nhất ng. Ngày dài nơi xsử lạ với kao sự số biến ngo,
+
+   162. Sample    193 | CharErr:   2
+        File: image-000000194
+        GT:   Ông quả quyết rằng nếu đây là sự thật thì ông sẽ ra làng, xã làm
+        Pred: Ông quả quyết rằng sếu đây là sự thật thì ông sẽ ra làng, sã làm
+
+   163. Sample    195 | CharErr:   3
+        File: image-000000196
+        GT:   " Tôi đi chỉ từ TP.HCM ra Đồng Nai thôi mà phải xuống chung đến bốn nhóm CSGT lưu động.
+        Pred: " Tôi đi thủ từ TP.HCM ra Đồng Nai thôi mà phải xuống chung đến bốn nhóm CSGT lưu động
+
+   164. Sample    196 | CharErr:  12
+        File: image-000000197
+        GT:   Dankia vẫn lặng lẽ " nhỡ nhàng "... Đứng trên đỉnh Lang Bian nhìn xuống, người ta mê mẩn cảnh
+        Pred: Dankia vẫn lặng lế " nhĩ nhùng "... Đứng viên đỉnh Loang kian nhìn xuống, người đi mê mẫm nảnh
+
+   165. Sample    197 | CharErr:   7
+        File: image-000000198
+        GT:   Xây dựng và phát triển đội ngũ CB - CC có chất lượng chuyên môn cao, có phẩm
+        Pred: xây đựng và phát triển đội ngủ cb - c có chất lượng chuyên môn cao, có phẩm
+
+   166. Sample    199 | CharErr:   1
+        File: image-000000200
+        GT:   Tây nguyên và Nam Bộ : Có khả năng thiếu nước trên diện
+        Pred: Tây Nguyên và Nam Bộ : Có khả năng thiếu nước trên diện
+
+   167. Sample    200 | CharErr:   2
+        File: image-000000201
+        GT:   thành công - bị - trì - hoãn mà thôi. Cuộc sống vẫn chào đón họ với NV2, NV3.
+        Pred: thành công - bị - trì - hoãn nà thôi. Cuộc sống vẫn chào đón họ với NV2, NVg.
+
+   168. Sample    201 | CharErr:   2
+        File: image-000000202
+        GT:   làm. Lận đận vì bài báo. Cũng như số phận của vợ chồng anh Đại, những
+        Pred: làm. Lận đận và bài báo. Cũống như số phận của vợ chồng anh Đại, những
+
+   169. Sample    202 | CharErr:   1
+        File: image-000000203
+        GT:   Tôi nói thiệt, DN sợ " lót đường " nên rất muốn vô thẳng Phú Hữu ".
+        Pred: Tôi nói thiệt, DN sợ " lót đường " nên rất muốn vô thẳng phú Hữu ".
+
+   170. Sample    203 | CharErr:   3
+        File: image-000000204
+        GT:   chính nhờ khu nghĩa địa Từ Thiện mà qua mấy mùa nước lũ năm 2000,
+        Pred: chính nhờ khu nghĩa địa từ Thiện mà qua mấy mùa nước lũ năm 2oa0,
+
+   171. Sample    204 | CharErr:   4
+        File: image-000000205
+        GT:   người nhà của Tám Xáng nhanh nhẩu : " Hàng mới về hồi tối, vào nhà
+        Pred: người nhà của Tám Xáng nhanh nhấu : " Hhàng mối về chồi tối, vào nhà
+
+   172. Sample    205 | CharErr:   1
+        File: image-000000206
+        GT:   phải chỉ đóng góp xây dựng nghĩa địa này mà ông còn thường xuyên góp công
+        Pred: phải chỉ đóng góp xây dựng nghĩa địa này mà ông còn thường nuyên góp công
+
+   173. Sample    206 | CharErr:   2
+        File: image-000000207
+        GT:   thể thành công trên chiến trường " bếp núc ", nhưng lại thành công khi
+        Pred: thế thành công trên chiến trường " kếp núc ", nhưng lại thành công khi
+
+   174. Sample    207 | CharErr:   1
+        File: image-000000208
+        GT:   hưởng trực tiếp đến sự nghiệp bảo vệ nền độc lập dân tộc và xây dựng chủ nghĩa
+        Pred: hưởng trực tiếp đến sự nghệp bảo vệ nền độc lập dân tộc và xây dựng chủ nghĩa
+
+   175. Sample    208 | CharErr:   3
+        File: image-000000209
+        GT:   xe phải dừng lại vì những bác xích lô chở sắt thép cứ nhơi nhơi cuống thép
+        Pred: a phải dừng lại vì những bác xích lô chở sắt thép cứ nhơi nhới cuống thép
+
+   176. Sample    209 | CharErr:   3
+        File: image-000000210
+        GT:   hoạch bố trí vốn cho dự án khu triển lãm nông nghiệp, công văn bảo lãnh do lãnh đạo Bộ NN
+        Pred: hoạch bố thí vốn cho dự án khu triển lâm nông nghiệp, công văn bảo lãnh do lãnh đạo Bộ KN
+
+   177. Sample    210 | CharErr:   3
+        File: image-000000211
+        GT:   Giám đốc Lại Văn Quyền mắt đỏ, mặt phờ phạc vì thiếu ngủ và lo lắng
+        Pred: Giám đóc Lại Văn Quyền mất đả, mặt phờ phạc vì thiếu ngủ và lo lắng
+
+   178. Sample    211 | CharErr:   9
+        File: image-000000212
+        GT:   Có vị trí chiến lược quan trọng : nối liền Thái Bình Dương với Ấn Độ Dương, châu Á với châu Âu,
+        Pred: Có sị tră chiến lược quan trọng : nối kiền Thái Bình Dương với tốí độ Dương, châu A với châu Ân,
+
+   179. Sample    212 | CharErr:   5
+        File: image-000000213
+        GT:   cất, nhất là không bao giờ còn cảnh" xóc chéo " giữa đồng nước nổi nữa... Riêng
+        Pred: sất, nhất là không bao giờ còn cảnh " xóc chéo " giữa đồng nước nỗi nuữa... Riông
+
+   180. Sample    214 | CharErr:   4
+        File: image-000000215
+        GT:   được năm sáu trăm ngàn cũng quí lắm... ", lời của " cậu bé " Chu Văn Minh, 18 tuổi,
+        Pred: được năm sáu thăm ngàn cũng quí lắm... ", lời của " cậu bé " Chu Văn Minh, 18 tưổng
+
+   181. Sample    215 | CharErr:   3
+        File: image-000000216
+        GT:   chỉnh đốn Đảng theo tinh thần nghị quyết trung ương 6 (lần 2). Theo đó, tiếp tục thực
+        Pred: chỉnh đốn Đảng theo tinh thầu Nghị quyết trung ương ó (lần 2). Theo đó, tiếp tục thực
+
+   182. Sample    216 | CharErr:   4
+        File: image-000000217
+        GT:   nghiệp & phát triển nông thôn) dự báo khu vực Tây Nguyên và Nam bộ có khả năng sẽ
+        Pred: nghiệp và phát triển nông thơn) dựi báo khu vực Tây Nguyên và Nam bộ có khả năng sẽ
+
+   183. Sample    217 | CharErr:   1
+        File: image-000000218
+        GT:   lồng lộng cái gió nam của tháng bảy, cái rực vàng của những
+        Pred: lòng lộng cái gió nam của tháng bảy, cái rực vàng của những
+
+   184. Sample    218 | CharErr:  13
+        File: image-000000219
+        GT:   Nhưng đó đây vẫn còn những người chú tâm nhìn về Dankia, vẫn hi vọng... Và mới
+        Pred: Nhưng đó đây vẫn còn những người chni trm nhìmn về " Dan Kia, vẫn hi vụng.. và mcớu
+
+   185. Sample    219 | CharErr:   2
+        File: image-000000220
+        GT:   " Nếu không có xác nhận của bộ chủ quản đối với dự án, NH sẽ không cho vay vì
+        Pred: " Nếu không có xác nhựn của bộ chủ quản đối với dự án. NH sẽ không cho vay vì
+
+   186. Sample    221 | CharErr:   3
+        File: image-000000222
+        GT:   và quyết tâm, đã chiến thắng hoàn cảnh để theo đuổi ước mơ từ ngày thơ bé.
+        Pred: và quyết tâm, đã chiến thắng hoàn cảnh để theo đuổi ước mơ từ ngày thổ héc
+
+   187. Sample    222 | CharErr:   2
+        File: image-000000223
+        GT:   gà chỉ còn cách nằm bẹp gí trên sới hoặc về " chầu giời " sớm. Chơi đá gà đã khiến không
+        Pred: gà chỉ còn cách nằm bẹp gí trên sới hoặc về " chần giới " sớm. Chơi đá gà đã khiến không
+
+   188. Sample    223 | CharErr:   5
+        File: image-000000224
+        GT:   cùng một số nghệ sĩ (,,) cá nhân (,,) doanh nhân giàu lòng nhân ái tự nguyện tham
+        Pred: cũng một số nghệ sĩ (,) có nhân c.,) doanh nhân giàu lòng nhân ái tự nguyện tham
+
+   189. Sample    224 | CharErr:   3
+        File: image-000000225
+        GT:   ra Đồng Nai thôi mà phải xuống chung đến bốn nhóm CSGT lưu động. Vừa đến cầu Đồng Nai chung
+        Pred: ra Đồng Nai thôi mà phải xuống chung đến bốn chóm CSGT lưu động. Vừa đốn cầu Đồng Nai chúng
+
+   190. Sample    225 | CharErr:   2
+        File: image-000000226
+        GT:   tình trạng vận chuyển, buôn bán hổ và xương hổ trái phép vẫn đang diễn ra tại VN và đặc
+        Pred: tình trạng vận chuyển, buôn bán hổ và xương hồ trái phép văn đang diễn ra tại VN và đặc
+
+   191. Sample    226 | CharErr:   7
+        File: image-000000227
+        GT:   Trước đây, việc bảo hộ NVƠNN với tư cách là công dân (đối với những người mang
+        Pred: Trước đây, việc sản hộ VƠNDN với sự cách là công dân (đi với những người mang
+
+   192. Sample    227 | CharErr:   1
+        File: image-000000228
+        GT:   tiếp dự án cung cấp nước sạch khác để TP sẽ có thêm 300.000 m3
+        Pred: tiếp dự án cong cấp nước sạch khác để TP sẽ có thêm 300.000 m3
+
+   193. Sample    228 | CharErr:   1
+        File: image-000000229
+        GT:   chúng ta là sẽ tiến hành thương thảo với từng địa bàn để bảo vệ lợi
+        Pred: chúng ta là sẽ tiến hành thương thảo vưới từng địa bàn để bảo vệ lợi
+
+   194. Sample    229 | CharErr:   3
+        File: image-000000230
+        GT:   (tiền chính thức cho công ty là 1.150 USD và 1 triệu đồng). Chúng tôi muốn
+        Pred: (hồn chính thức cho công ty là 1.150 USD và 1 triệu đồng). Chúng tôi muốn
+
+   195. Sample    230 | CharErr:   2
+        File: image-000000231
+        GT:   đến việc giúp những gia đình nghèo sống trong cảnh nhà dột cột xiêu bằng
+        Pred: đến việc giúp những gia đình nghèo sống 7rong cảnh nhà dột cột xiên bằng
+
+   196. Sample    231 | CharErr:   2
+        File: image-000000232
+        GT:   báo chí là do Hải đuổi bắt " lâm tặc " bị tấn công trọng thương, nhưng sau
+        Pred: báo chí là do Hai đuổi bắt " lâm tặc " bị tần công trọng thương, nhưng sau
+
+   197. Sample    232 | CharErr:   1
+        File: image-000000233
+        GT:   Sự việc nói trên đã gây bất bình cho hàng trăm hộ dân có đất ở mua tại
+        Pred: Sự việc nói trên đã gây bất hình cho hàng trăm hộ dân có đất ở mua tại
+
+   198. Sample    233 | CharErr:   2
+        File: image-000000234
+        GT:   thì lại ngả sang màu... đen cháy. Nhưng nhìn mâm cơm, mẹ vẫn cười. Bởi vì
+        Pred: thì lại ngả sang màu... đen cháy. Nhưng nhìn nâm cơm, mẹ vẫn cưồi. Bởi vì
+
+   199. Sample    234 | CharErr:  15
+        File: image-000000235
+        GT:   tổng lượng mưa tại các tỉnh trong khu vực sẽ thiếu hụt so với trung bình nhiều năm
+        Pred: đẳng rượng mưi tại các tình trong nưu việc số thiếu họn so vớic Brang bình nhiều năm
+
+   200. Sample    237 | CharErr:   4
+        File: image-000000238
+        GT:   Còn những người khác được bán lại qua các ông chủ nhỏ, không biết số phận ra sao. Lao
+        Pred: Còn những người khác được bán lại qua các ông chủ nhỏ, không biết Số phậm ra sao, lao
+
+   201. Sample    238 | CharErr:   4
+        File: image-000000239
+        GT:   rừng mò cua bắt cá, kiếm rau, xin đu đủ... ăn cho khỏi chết đói.
+        Pred: rừng mò cua bắt cá, kiểm rau, xuin địu đủ... ăn cho khỏi chết đối.
+
+   202. Sample    239 | CharErr:  11
+        File: image-000000240
+        GT:   bới hết công trình lên để kiểm tra từng cây cừ, từng mét sắt được.
+        Pred: Lở hết công trình lên để kiểu tra từng cân cơ, từng mét tắ đax.
+
+   203. Sample    240 | CharErr:  10
+        File: image-000000241
+        GT:   Tôi đã mấy lần nhặt được giấy tờ, bóp, túi xách. Theo địa chỉ mang đến nhà họ
+        Pred: Tôi đã mấy lần Nhặt được giấy tờ, báp, tú xách. theo địa dễ mang về nhà họ
+
+   204. Sample    241 | CharErr:   8
+        File: image-000000243
+        GT:   trả vốn gốc và lãi là ngày 31 - 12 - 2004, Công ty Cấp nước TP được ủy
+        Pred: trả vốn gốc và Lãi là 31 - 12 - 2004, Công ty Cấp nước TP được auy
+
+   205. Sample    242 | CharErr:   8
+        File: image-000000244
+        GT:   điện tử Quê Hương, tờ báo dành cho bà con kiều bào, dự kiến sẽ được
+        Pred: điịn tử Quê tương, tờ báo dành cho các bà con kiều bào, dhị kiến sẽ được
+
+   206. Sample    243 | CharErr:   1
+        File: image-000000245
+        GT:   lại. Tài xế nhanh nhẹn, nhoáng xuống đưa và biến vào trong bóng đêm với
+        Pred: lại. Tài xế nhanh nhẹn, nhoáng xuống đưa và biến vào trong bóng đâm với
+
+   207. Sample    244 | CharErr:   1
+        File: image-000000246
+        GT:   nhiên khi đến nhận lại một cặp hồ sơ : " Tôi đã bị mất nó khi công tác ở Bạc Liêu
+        Pred: nhiên khi đến nhận lại một cặp hồ sơ : " Tôi đã bị một nó khi công tác ở Bạc Liêu
+
+   208. Sample    245 | CharErr:   1
+        File: image-000000247
+        GT:   chúng tôi làm việc trực tiếp với đại diện Công ty Bitocimex. Giám đốc là ông
+        Pred: chúng tôi làm việc trực tiếp với đại diện công ty Bitocimex. Giám đốc là ông
+
+   209. Sample    247 | CharErr:   3
+        File: image-000000249
+        GT:   nghèo vùng lũ... Cái mất, cái còn. Ông Ba Phước vóc người
+        Pred: nghèo vùng lũ... Các mất, các còn. Ông Ba Phước vòc người
+
+   210. Sample    248 | CharErr:   1
+        File: image-000000250
+        GT:   ảnh hưởng trực tiếp đến sự nghiệp bảo vệ nền độc lập dân tộc và xây
+        Pred: ảnh hưởng trực tiếp đến sự nghiệp bảo vệ mền độc lập dân tộc và xây
+
+   211. Sample    249 | CharErr:   7
+        File: image-000000251
+        GT:   Vợ bác sĩ Dung quyết toán : xương hổ 12,5 kg - 125 triệu đồng, xương gấu 8 kg - 4 triệu,
+        Pred: vợ bác sĩ dung quyết toán : xương hổ 12,5 kg - 1 25 triệu đồng, xương gấu 8kg - 4riêu,
+
+   212. Sample    250 | CharErr:   1
+        File: image-000000252
+        GT:   công bố nội dung đối chất giữa ông với nhân chứng Nguyễn Công Tạn (nguyên
+        Pred: công bố nội dung đối chất giữa ông với nhân chứng Nguyễn công Tạn (nguyên
+
+   213. Sample    251 | CharErr:   3
+        File: image-000000253
+        GT:   Hai người bạn đồng hành này cũng cất nhà tình thương cho người
+        Pred: Hai người bạn đồng hành này cũng cất nhà tình - phương cho người
+
+   214. Sample    252 | CharErr:   6
+        File: image-000000254
+        GT:   chí ở huyện phát biểu thì lại bảo phải đẩy mạnh cho huyện vì chỗ chúng tôi mới
+        Pred: chí ở huyện phát biển chữ lại brản phải đẩy minh cho huyện vì chỗ chúng tôi mới
+
+   215. Sample    253 | CharErr:   3
+        File: image-000000255
+        GT:   Y tá Liêu Văn Trường trực điện thoại, có tiếng chuông reo vang, Trường
+        Pred: Y tá Liên Văn Trường trực điện thoại, có tiếng chuơng sreo vang, Trường
+
+   216. Sample    254 | CharErr:   5
+        File: image-000000256
+        GT:   đưa về Bệnh viện Chợ Rẫy, quận 5. Cụ già rên hừ hừ. ĐDV Huê an ủi và lấy y cụ bó thật
+        Pred: đưa về Bịnh vận chợ Mẫy, quận 5. Cụ già rên hừ hừ. ĐDV Huê an ủi và lấy y cụ bó thật
+
+   217. Sample    255 | CharErr:   2
+        File: image-000000257
+        GT:   ở đường liên cảng A5 10 triệu đồng. Đừng để người dân đặt cược cho niềm tin!
+        Pred: ở đường liên cảng A510 triệu đồng. Đừng để người dân đặt cược cho niền tin!
+
+   218. Sample    256 | CharErr:   2
+        File: image-000000258
+        GT:   Có vị trí chiến lược quan trọng : nối liền Thái Bình Dương với Ấn Độ Dương, châu Á
+        Pred: Có vị trí chiến lược quan trọng : nối liền Thái Bình Dương với Án Độ Dương, chău Á
+
+   219. Sample    257 | CharErr:   7
+        File: image-000000259
+        GT:   đầu tư mà cả người dân cũng chịu thiệt... và việc tổ chức thu phí cầu Bình Triệu 2
+        Pred: đầu tư mà cả người dân cũng chịa thuật... và việc tổ chức thu phí cầu Bình trvcm 2
+
+   220. Sample    258 | CharErr:   1
+        File: image-000000261
+        GT:   Trong đó có 2 quần đảo Hoàng Sa, Trường Sa và 2.577 đảo lớn, nhỏ, gần và xa bờ, hợp
+        Pred: Trong đó có 2 quồn đảo Hoàng Sa, Trường Sa và 2.577 đảo lớn, nhỏ, gần và xa bờ, hợp
+
+   221. Sample    260 | CharErr:   1
+        File: image-000000263
+        GT:   Cũng chính vì quân số ít mà suốt từ đầu vụ, hạt kiểm lâm
+        Pred: Cũng chính vì quân số ít mà suốt từ đầu vụ, Hạt kiểm lâm
+
+   222. Sample    261 | CharErr:   3
+        File: image-000000264
+        GT:   lặng lẽ, âm u... " Thấy người ta chết thảm thiết rứa, làm răng ai có thể làm ngơ được ".
+        Pred: lặng lẽ, âm u... " Thấy người ta chết thảm thiết xửa, làm răng ai có thể làm ngơ được .
+
+   223. Sample    262 | CharErr:   3
+        File: image-000000265
+        GT:   về bằng đường bộ, vượt qua các cửa khẩu Thái Lan, Campuchia, trở về
+        Pred: về bằng đường bộ, vượt qua các cửa khẩu Thái San, Eampuchiu, trở về
+
+   224. Sample    265 | CharErr:   1
+        File: image-000000268
+        GT:   được thông báo trả lại tiền sử dụng 350 ha đất đã cấp sổ đỏ ở các khu
+        Pred: được thông báo trả lại tiền sử dụng 350 ha đất đã cấp sổ dỏ ở các khu
+
+   225. Sample    266 | CharErr:  10
+        File: image-000000269
+        GT:   Việc tốt mà... ", các nhân viên của Khai Minh nói như vậy. Phi
+        Pred: việc tốt mà. cỉ ", các nhân viên của của Khai Minh nói như vậy, hi
+
+   226. Sample    267 | CharErr:   3
+        File: image-000000270
+        GT:   bếp núc, nhưng lại thành công khi tặng mẹ " đoá hồng " của tình yêu. Một
+        Pred: bếp múc, nhưng lại thành công khi tặng mẹ " đóá hồng " của đình yêu. Một
+
+   227. Sample    268 | CharErr:   8
+        File: image-000000271
+        GT:   cơ chế " khuyến khích nhà đầu tư thỏa thuận với người sử dụng đất để nhận
+        Pred: có chế " Khuyến khích nhà đầu tư thỏa thuận với người sử đất để nhậu
+
+   228. Sample    269 | CharErr:   8
+        File: image-000000272
+        GT:   là đoạn gần giao lộ đường xe lửa và đường bộ, không được để ách tắc, ảnh hưởng đến an
+        Pred: là đoạn gần giao lộ đhường xe lứa đường Lệ, không được để ách tắc, ảnh hưởng đếu an
+
+   229. Sample    270 | CharErr:   1
+        File: image-000000273
+        GT:   túc hơn nhân dân trong nước, do vậy thường chỉ nghĩ tới nghĩa vụ đóng góp
+        Pred: tác hơn nhân dân trong nước, do vậy thường chỉ nghĩ tới nghĩa vụ đóng góp
+
+   230. Sample    271 | CharErr:   3
+        File: image-000000274
+        GT:   thì có 1 km bờ biển (trung bình của thế giới là 600 km2 đất liền / 1 km bờ biển).
+        Pred: thì có 1 km bờ biển (trung kình của thế giới là 500 km2 đất hiền / 1 km bờ biển).
+
+   231. Sample    272 | CharErr:   1
+        File: image-000000275
+        GT:   hàng trên nên chưa thể công bố số lượng chính thức. Ông Nguyễn Thế Khanh, chi
+        Pred: hàng trên nên chưa thể công bố số lượng chính thức. Ông Nguyễn Thế Thanh, chi
+
+   232. Sample    273 | CharErr:   2
+        File: image-000000276
+        GT:   Phải là một câu chuyện đàng hoàng! Nhóm công nhân dũng cảm ấy gồm 20 người
+        Pred: phải là một câu chuyện đàng hoàng! Nhâm công nhân dũng cảm ấy gồm 20 người
+
+   233. Sample    274 | CharErr:   3
+        File: image-000000277
+        GT:   " nổi tiếng " về chặn xe tại khu vực km 95 quốc lộ 20, địa bàn La Ngà,
+        Pred: ơ nổi tiếng " về chặn xe tại khu vực kem 95 quốc lộ 20 địa bàn La Ngà,
+
+   234. Sample    275 | CharErr:   1
+        File: image-000000278
+        GT:   rồi cuối cùng mới là tùy theo điều kiện và khả năng của mỗi người mà góp
+        Pred: rồi cuối cùng mới là túy theo điều kiện và khả năng của mỗi người mà góp
+
+   235. Sample    276 | CharErr:  11
+        File: image-000000279
+        GT:   Gần hai ngày đêm rồi chứ ít đâu... " - một thợ liệm khác nói khi anh đang
+        Pred: Gần lưc ngày đần vồi chứ ít đều... " - một thọ Liệm khúc nói khi ánh đang
+
+   236. Sample    277 | CharErr:   1
+        File: image-000000280
+        GT:   Thành công còn là hình ảnh một cậu bé bị dị tật ở chân, không bao giờ đi lại bình
+        Pred: Thành công còn là hình ảnh một cậu bé vị dị tật ở chân, không bao giờ đi lại bình
+
+   237. Sample    278 | CharErr:   2
+        File: image-000000281
+        GT:   phân nó phải đen, da nó phải đỏ, thần khí nó phải linh hoạt... Vài năm trước
+        Pred: phân nó phải đen, du nó phải đỏ, thần khí nó phải linh hoạc... Vài năm trước
+
+   238. Sample    279 | CharErr:  11
+        File: image-000000282
+        GT:   chức năng đã thừa nhận ngày đầu tiên việc tuyên truyền về HIV đã bị gắn
+        Pred: chíc này đã thờa nhộn ngày đầu tiên việc tuyên rouyền về " HIV đã bị gắá
+
+   239. Sample    280 | CharErr:   3
+        File: image-000000283
+        GT:   Phải mấy lần như thế tôi mới may mắn bám được vào thang ". Và hầu như ai cũng
+        Pred: Phải mấy lần như thế tôi mới may mắn bám được vào tháng. Và hầu như ai cũng
+
+   240. Sample    281 | CharErr:   1
+        File: image-000000284
+        GT:   đó là kết quả hoàn hảo trong công việc, sự chính xác đến từng chi tiết? Hay đó
+        Pred: đó là kết quả hoàn hảo trong công việc, sự chính xác đến từng chi tiếc? Hay đó
+
+   241. Sample    282 | CharErr:   3
+        File: image-000000285
+        GT:   Khải là " vô cảm " của cán bộ quản lý nhà nước trước người dân. Bộ trưởng
+        Pred: phải là " vơ cảm " của cán bộ quản lý nhà nước trước người dân. Bộ Trưởng
+
+   242. Sample    283 | CharErr:   1
+        File: image-000000286
+        GT:   mất tích nhưng may mắn trở thành người sau cùng được vớt lên. Trường
+        Pred: mất tích nhưng may mắn trở thành người sau cùng được cớt lên. Trường
+
+   243. Sample    284 | CharErr:  18
+        File: image-000000287
+        GT:   cứu. Buổi sáng 10 - 11 - 2003 tôi ngồi ở phòng cấp cứu 115 của Bệnh viện Trưng Vương. Trên
+        Pred: cứa. Buổi sáng 10 - 11 - 013 tôi ngồi ở văn phòng cấp cứu H5 của Lịnh viện Gảng thương. Trim
+
+   244. Sample    285 | CharErr:   6
+        File: image-000000288
+        GT:   hạng trên thế giới, trải ra trên diện tích rộng tới 5.000 ha,với hệ thống villa hàng
+        Pred: hạng, trên thế giới, trải ta trên diện tích rộng tới 5000 ha, với hệ thống văla hàng
+
+   245. Sample    287 | CharErr:   1
+        File: image-000000290
+        GT:   giám đốc công ty) cùng người phụ trách mảng lao động trực tiếp xử lý việc này.
+        Pred: giám đối công ty) cùng người phụ trách mảng lao động trực tiếp xử lý việc này.
+
+   246. Sample    288 | CharErr:   3
+        File: image-000000291
+        GT:   Không đồng tình, bị cáo Luân nại rằng với công văn 999 một mặt " bộ xác nhận
+        Pred: không đồng tỉnh, bị cáo Luân rại rằng với công văn 999 một mặt " bộ xác nhận
+
+   247. Sample    289 | CharErr:   2
+        File: image-000000292
+        GT:   có hành vi sai trái và những người bao che. Thực hiện tốt các quy định
+        Pred: có hành vi sai trác và những người bao che. Thực hiện tốt các qui định
+
+   248. Sample    290 | CharErr:  10
+        File: image-000000293
+        GT:   nâng giá thuốc; lập ngân hàng dữ liệu giá thuốc (giá thuốc cùng loại ở nước
+        Pred: nảng giá thuốc; lập ngân hàng dữ lện giá thức (giá thức cùng bạn ở nước
+
+   249. Sample    291 | CharErr:   4
+        File: image-000000294
+        GT:   Một thanh niên mặc đồ dân phòng chờ sẵn nơi đầu hẻm đón chúng tôi. Xe dừng,
+        Pred: Một thanh niên mặc đồ đân phòng chờ sẵn nơi đầu hãm đón chúng tôi. Xe cũng,
+
+   250. Sample    292 | CharErr:   2
+        File: image-000000295
+        GT:   kiến ". Thấy khách chưa chọn được món, anh nhanh nhảu giới thiệu : " Hay là
+        Pred: kiến ". Thấy khách chưa chọn được món, anh nhanh nhảu giới thiệu : Hay là
+
+   251. Sample    293 | CharErr:   6
+        File: image-000000296
+        GT:   vụ " tách ra điều tra " của cơ quan điều tra? Quan điểm của tôi nếu
+        Pred: vụ " tách ra điều trả của các cơ quan điều tra? Quan điểm của tôi nếu
+
+   252. Sample    294 | CharErr:   2
+        File: image-000000297
+        GT:   cách cất cho họ căn nhà che nắng che mưa. Ông nói : " Người nghèo cho họ
+        Pred: cách cất cho họ căn nhà che nắng che mưa. ông nói : " Người nghèc cho họ
+
+   253. Sample    295 | CharErr:   1
+        File: image-000000298
+        GT:   xây dựng chủ nghĩa xã hội, có liên quan trực tiếp đến sự phồn
+        Pred: xây dựng chủ nghĩa xã hội, có liên quan trực tiếp đến csự phồn
+
+   254. Sample    296 | CharErr:   2
+        File: image-000000299
+        GT:   từ bên trái qua, nếu đi vào làn kiểm soát thứ tư tài xế phải đánh
+        Pred: tứ bên trái qua, nếu đi vào làn kiểm soát thứ tư tài xã phải đánh
+
+   255. Sample    297 | CharErr:  21
+        File: image-000000300
+        GT:   ở Đồng Hới và dì ruột ở Hà Nội, Nguyễn Kỳ Sơn viết thêm : Là những người kháng chiến cũ,
+        Pred: ó Đồng Hói và dễ luộc ở Hà Nội, Nguyễn Kỳ Sơm viết thâu i: thòi nhữy ngừn kháng chiền các,
+
+   256. Sample    298 | CharErr:   3
+        File: image-000000301
+        GT:   Thôn Tân Tiến, Xã Quảng Sơn, Huyện Đắk Glong, Đắk Nông
+        Pred: Thôn Tân Tiến, Xã Quảng Sơn, Huyện Đáh Glong, Đặk Nông
+
+   257. Sample    299 | CharErr:   2
+        File: image-000000302
+        GT:   Số 27 ngõ 1 Đường Hà Huy Tập, Huyện Gia Lâm, Hà Nội
+        Pred: Số 27 ngỏ 1, Đường Hà Huy Tập, Huyện Gia Lâm, Hà Nội
+
+   258. Sample    300 | CharErr:   4
+        File: image-000000303
+        GT:   06 Phan Kế Bính, Phường Đa Kao, Quận 1, TP Hồ Chí Minh
+        Pred: 06 Phon Kê Bình, Phương Đa Kao, Quận 1, TP Hồ Chí Minh
+
+   259. Sample    301 | CharErr:   1
+        File: image-000000304
+        GT:   Số 156, đường Phạm Văn Đồng, Phường Mai Dịch, Quận Cầu Giấy, Hà Nội
+        Pred: Số 156, đường Phạm Văn Đồng, Phường Mai Dịch, Quận Cần Giấy, Hà Nội
+
+   260. Sample    303 | CharErr:   1
+        File: image-000000306
+        GT:   190B Trần Quang Khải, Phường Tân Định, Quận 1, TP Hồ Chí Minh
+        Pred: 190B Trần Quang Khải, Phường Tần Định, Quận 1, TP Hồ Chí Minh
+
+   261. Sample    304 | CharErr:   2
+        File: image-000000307
+        GT:   Số 324, ấp 4, Xã Vị Bình, Huyện Vị Thủy, Hậu Giang
+        Pred: Số 324, ấp 4, Xã Vị Bình, Huyện Vị Thuỷ, Hậu Giang
+
+   262. Sample    306 | CharErr:   8
+        File: image-000000309
+        GT:   Thôn Tiến Bình, Xã Tiến Thành, Thành phố Phan Thiết, Bình Thuận
+        Pred: Thận Tiến Bình, Xã Tiến Thành, Thành Phối PhaNa, Thiết, Bình Thậnh
+
+   263. Sample    307 | CharErr:   1
+        File: image-000000310
+        GT:   Số 18 Lê Đại Hành, Phường Tây Lộc, Thành Phố Huế, Thừa Thiên - Huế
+        Pred: Số 18 Lê Đại Hành, Phường Tây Lộc, Thành Phố Huế, Thừa Thiện - Huế
+
+   264. Sample    311 | CharErr:   1
+        File: image-000000314
+        GT:   164/2B, Quốc lộ 1A, Phường Lê Bình, Quận Cái Răng, Cần Thơ
+        Pred: 164/2B, Quốc lộ 1A, Phường Lê Bình, Quận Cái Ráng, Cần Thơ
+
+   265. Sample    312 | CharErr:   1
+        File: image-000000315
+        GT:   169 đường Trung Trắc, Phường Trưng Trắc, Thị Xã Phúc Yên, Vĩnh Phúc
+        Pred: 169 đường Trung Trắc, phường Trưng Trắc, Thị Xã Phúc Yên, Vĩnh Phúc
+
+   266. Sample    313 | CharErr:   5
+        File: image-000000316
+        GT:   Số 62-64, đường Lý Bôn, khóm 5, Phường 2, Thành phố Cà Mau, Cà Mau
+        Pred: Số 62-64, đường Lý Bàn, Khóm 5, Phường 2, Thánh phố Cà Hau, Cà Man
+
+   267. Sample    314 | CharErr:   3
+        File: image-000000317
+        GT:   P.203B #2 12 Mạc Đĩnh Chi, Quận 1, TP Hồ Chí Minh
+        Pred: P.203B#2/2 Mạc Đĩnh Chi, Quận 1, TP Hồ Chí Minh
+
+   268. Sample    315 | CharErr:   6
+        File: image-000000318
+        GT:   Ngõ 51 - phố Trì Chính, Thị trấn Phát Diệm, Huyện Kim Sơn, Ninh Bình
+        Pred: Ngõ 51, Phố Trì Chính, Thị trấn Phát Diện, Huyện Kim Sơn, Ninh Bin h
+
+   269. Sample    316 | CharErr:   2
+        File: image-000000319
+        GT:   25-27 Lê Đại Hành, Phường Lê Đại Hành, Quận Hai Bà Trưng, Hà Nội
+        Pred: 25-27 dê Đại Hành, Phường Lê Đại Hành, Quận Hai Bà Trung, Hà Nội
+
+   270. Sample    317 | CharErr:   4
+        File: image-000000320
+        GT:   A2- 14NC Khu đô thị Bàu Bàng, Xã Lai Uyên, Huyện Bàu Bàng, Bình Dương
+        Pred: H2-14NH khu đô thị Bàu Bàng, Xã Lai Uyên, Huyện Bàu Bàng, Bình Dương
+
+   271. Sample    318 | CharErr:   2
+        File: image-000000321
+        GT:   Số 16/282/33, đường Kim Giang, Phường Đại Kim, Quận Hoàng Mai, Hà Nội
+        Pred: Số 16/282/53, đường Kim Guang, Phường Đại Kim, Quận Hoàng Mai, Hà Nội
+
+   272. Sample    319 | CharErr:   1
+        File: image-000000322
+        GT:   Số 2C Vạn Phúc, Phường Ngọc Khánh, Quận Ba Đình, Hà Nội
+        Pred: Số 2C Vạn Phúc, Phường Ngọ Khánh, Quận Ba Đình, Hà Nội
+
+   273. Sample    320 | CharErr:   2
+        File: image-000000323
+        GT:   126-128-130 Vĩnh Viễn, Phường 09, Quận 10, TP Hồ Chí Minh
+        Pred: 126- 128-130 Vĩnh Viến, Phường 09, Quận 10, TP Hồ Chí Minh
+
+   274. Sample    321 | CharErr:   1
+        File: image-000000324
+        GT:   36/15A Đường Tăng Bạt Hổ, Phường 11, Quận Bình Thạnh, TP Hồ Chí Minh
+        Pred: 31/15A Đường Tăng Bạt Hổ, Phường 11, Quận Bình Thạnh, TP Hồ Chí Minh
+
+   275. Sample    322 | CharErr:   4
+        File: image-000000325
+        GT:   Số 25, Nguyễn Bỉnh Khiêm, Phường 8, Thành phố Cà Mau, Cà Mau
+        Pred: Số 25, Nguyễn Bỉnh Khiên, Phường 8, Thành Phố Cà Man, Cà Mưu
+
+   276. Sample    327 | CharErr:   1
+        File: image-000000330
+        GT:   869 Trường Sa, Phường 09, Quận 3, TP Hồ Chí Minh
+        Pred: 869 Trường Sa, Phường 03, Quận 3, TP Hồ Chí Minh
+
+   277. Sample    329 | CharErr:   4
+        File: image-000000332
+        GT:   Số 427/16, khu phố 1, Phường Tân Định, Thị Xã Bến Cát, Bình Dương
+        Pred: Số 427/16, Khu phố 1, Phường Tân Định, Thị Xã Bến Cát, Bình Dnn
+
+   278. Sample    330 | CharErr:   1
+        File: image-000000333
+        GT:   158 Đoàn Văn Bơ, phường 09, Quận 4, TP Hồ Chí Minh
+        Pred: 158 Đoàn Văn Bơ, Phường 09, Quận 4, TP Hồ Chí Minh
+
+   279. Sample    331 | CharErr:   1
+        File: image-000000334
+        GT:   Thôn Lương Phước, Xã Hòa Phú, Huyện Tây Hoà, Phú Yên
+        Pred: Thôn Lương Phước, Xã Hòa Phú, Huyện Tây Hoá, Phú Yên
+
+   280. Sample    332 | CharErr:   1
+        File: image-000000335
+        GT:   54 Nguyễn Ngọc Nhựt, Phường Tân Quý, Quận Tân phú, TP Hồ Chí Minh
+        Pred: 54 Nguyễn Ngọc Nhật, Phường Tân Quý, Quận Tân phú, TP Hồ Chí Minh
+
+   281. Sample    333 | CharErr:   1
+        File: image-000000336
+        GT:   30 ngõ 310 đường Nghi Tàm, Phường Yên Phụ, Quận Tây Hồ, Hà Nội
+        Pred: 30 ngõ 310 đường Nghi Tâm, Phường Yên Phụ, Quận Tây Hồ, Hà Nội
+
+   282. Sample    334 | CharErr:   3
+        File: image-000000337
+        GT:   ấp Phước Thới, Xã Phước Lại, Huyện Cần Giuộc, Long An
+        Pred: ấp Phước Thái, Xã Phước Lai, Huyện Cần Guộc, Long An
+
+   283. Sample    335 | CharErr:   1
+        File: image-000000338
+        GT:   87/1 Đường Tây Sơn, Phường Tân Quý, Quận Tân phú, TP Hồ Chí Minh
+        Pred: 87/1 Đường Tây Sơn, Phường Tán Quý, Quận Tân phú, TP Hồ Chí Minh
+
+   284. Sample    337 | CharErr:   2
+        File: image-000000340
+        GT:   Phố Phong Lạc, TT Nho Quan, Huyện Nho Quan, Ninh Bình
+        Pred: Phố Phong Lạc, TT Nho Quan, Huyện Nho Quuan, Nhinh Bình
+
+   285. Sample    338 | CharErr:   4
+        File: image-000000341
+        GT:   13/6 Đường số 1, Phường An Lạc A, Quận Bình Tân, TP Hồ Chí Minh
+        Pred: 36 Đờng Số 1, Phường An Lạc A, Quận Bình Tân, TP Hồ Chí Minh
+
+   286. Sample    339 | CharErr:   1
+        File: image-000000342
+        GT:   95/34, Nguyễn Thông, Phường An Thới, Quận Bình Thuỷ, Cần Thơ
+        Pred: 95/34, Nguyễn Thông, Phường An Thới, Quận Bình Thuy, Cần Thơ
+
+   287. Sample    341 | CharErr:   2
+        File: image-000000344
+        GT:   Số 85, Thành phố Kon Tum, Kon Tum
+        Pred: Số 85, Thành phố Kon Tum, Kim Tum
+
+   288. Sample    342 | CharErr:   5
+        File: image-000000345
+        GT:   Số 57 Đường 3643A Phạm Thế Hiển, Phường 7, Quận 8, TP Hồ Chí Minh
+        Pred: Số 57 Đường 3643A Phạn Thế Hản, Phường 2, Quận 1, TP Hồ Chí Minh
+
+   289. Sample    343 | CharErr:   1
+        File: image-000000346
+        GT:   tổ dân phố Mỹ Trạch, Phường Ninh Hà, Thị xã Ninh Hoà, Khánh Hòa
+        Pred: tổ dân phố Mỹ Trạch, Phường Ninh Hà, Thị xãã Ninh Hoà, Khánh Hòa
+
+   290. Sample    345 | CharErr:   2
+        File: image-000000348
+        GT:   Tổ 141, Phường Hoà Minh, Quận Liên Chiểu, Đà Nẵng
+        Pred: Tổ 141, Phường Hòa Minh, Quận Liên Chiểu, Đà Nẵng
+
+   291. Sample    346 | CharErr:   2
+        File: image-000000349
+        GT:   Thửa đất 3a, Khu Bala, Phường Phú La, Quận Hà Đông, Hà Nội
+        Pred: Thửa đốt 3a, Khu Bala, Phường Phá La, Quận Hà Đông, Hà Nội
+
+   292. Sample    347 | CharErr:   3
+        File: image-000000350
+        GT:   319B5 Lý Thường Kiệt, Phường 15, Quận 11, TP Hồ Chí Minh
+        Pred: 319B5 Lý Thường Kinh, Phường 15, Quận U1, TP Hồ Chí Minh
+
+   293. Sample    349 | CharErr:   7
+        File: image-000000352
+        GT:   ấp Bình Tiền 2, Xã Đức Hòa Hạ, Huyện Đức Hoà, Long An
+        Pred: ấp Bình Tiền 2 Xã Đức Hạ Huyện Đức Hoà Long An
+
+   294. Sample    350 | CharErr:   1
+        File: image-000000353
+        GT:   Thị trấn Chư Sê, Huyện Chư Sê, Gia Lai
+        Pred: Thị trấn Chư Sê, Huyện Chư Sê, Giả Lai
+
+   295. Sample    352 | CharErr:   2
+        File: image-000000355
+        GT:   Âp Bình Tây Xã Mỹ Bình, Huyện Tân Trụ, Long An
+        Pred: Ấp Bình Tây Xã Mỹ Bình, Huyện Tân Tụ, Long An
+
+   296. Sample    353 | CharErr:  15
+        File: image-000000356
+        GT:   137/48 Gò Dầu P.Tân Quý, Phường Tân Quý, Quận Tân phú, TP Hồ Chí Minh
+        Pred: 137/48 Gò Dầu, P. Tân Quý, Quận Tân phú, TP Hồ Chí Minh
+
+   297. Sample    354 | CharErr:   2
+        File: image-000000357
+        GT:   145/5B Nguyễn Thái Sơn, Phường 4, Quận Gò Vấp, TP Hồ Chí Minh
+        Pred: 145/58 Nguyễn Thái Sơn, Phường 4, Quận Gồ Vấp, TP Hồ Chí Minh
+
+   298. Sample    355 | CharErr:   6
+        File: image-000000358
+        GT:   ấp Vĩnh Quới, xã Vĩnh An, Huyện Châu Thành, An Giang
+        Pred: ấp Lĩnh Quới xã Vĩnh An Huyện Châu Thanh Ano Giang
+
+   299. Sample    356 | CharErr:   7
+        File: image-000000359
+        GT:   379C, khu phố 3, Thị trấn Đức Hòa, Huyện Đức Hoà, Long An
+        Pred: 379C Khu phố 3, Thị trấn ĐĐức Hoà Huyện Đức Hoà Long An
+
+   300. Sample    357 | CharErr:   1
+        File: image-000000360
+        GT:   Số 113, Ngõ Quỳnh, Phường Thanh Nhàn, Quận Hai Bà Trưng, Hà Nội
+        Pred: Số 113, Ngõ Quỳnh, Phường Thanh Nhân, Quận Hai Bà Trưng, Hà Nội
+
+   301. Sample    360 | CharErr:   2
+        File: image-000000363
+        GT:   số 3 ngõ 122 phố Vĩnh Tuy, Phường Vĩnh Tuy, Quận Hai Bà Trưng, Hà Nội
+        Pred: số 3 Ngõ 122 phố Vĩnh Tuy, Phường Vĩnh Tuy, Quận Hai Đà Trưng, Hà Nội
+
+   302. Sample    361 | CharErr:   1
+        File: image-000000364
+        GT:   116, ấp Thới Thuận A, Thị Trấn Thới Lai, Huyện Thới Lai, Cần Thơ
+        Pred: 116, ấp Thới Thuận A, Thị Trấn Thới Lai, Huyện Thới Lai, Cần Th
+
+   303. Sample    362 | CharErr:   2
+        File: image-000000365
+        GT:   Tổ DP An Kỳ, Thị trấn Sơn Dương, Huyện Sơn Dương, Tuyên Quang
+        Pred: Tổ DP An Ký, Thị trấn Sơn Dương, Huyện Sơn Dương, Tuyện Quang
+
+   304. Sample    364 | CharErr:   1
+        File: image-000000367
+        GT:   Tổ 13, ấp Tam Hạp, Xã Thái Bình, Huyện Châu Thành, Tây Ninh
+        Pred: Tổ 13, ấp Tâm Hạp, Xã Thái Bình, Huyện Châu Thành, Tây Ninh
+
+   305. Sample    365 | CharErr:   2
+        File: image-000000368
+        GT:   264 Núi Thành, Phường Hoà Cường Bắc, Quận Hải Châu, Đà Nẵng
+        Pred: 264 Múi Thành, Phường Hoà Cường Bắc, Quận Hải Châu, Đò Nẵng
+
+   306. Sample    368 | CharErr:   2
+        File: image-000000371
+        GT:   Số 14 phố Nguyễn Phong Sắc, Phường Dịch Vọng, Quận Cầu Giấy, Hà Nội
+        Pred: Số 14 phố Nguyễn Phang Sắc, Phường Dịch Vọng, Quận Cần Giấy, Hà Nội
+
+   307. Sample    369 | CharErr:   1
+        File: image-000000372
+        GT:   Xóm 8, Xã Hưng Thi, Huyện Lạc Thuỷ, Hòa Bình
+        Pred: Xóm P, Xã Hưng Thi, Huyện Lạc Thuỷ, Hòa Bình
+
+   308. Sample    370 | CharErr:   1
+        File: image-000000373
+        GT:   Lô A4 Cụm làng nghề Xã Bát Tràng, Xã Bát Tràng, Huyện Gia Lâm, Hà Nội
+        Pred: Lô A4 Cụm làng nghề Xã Bát Tràng, Xã Bất Tràng, Huyện Gia Lâm, Hà Nội
+
+   309. Sample    371 | CharErr:   2
+        File: image-000000374
+        GT:   94C Cao Thắng, Phường 04, Quận 3, TP Hồ Chí Minh
+        Pred: 94C Cao Thẳng, phường 04, Quận 3, TP Hồ Chí Minh
+
+   310. Sample    373 | CharErr:   1
+        File: image-000000376
+        GT:   133 Kỳ Đồng, Phường Thanh Khê Đông, Quận Thanh Khê, Đà Nẵng
+        Pred: 133 Kỳ Đồng, Phường Thanh Khê Đông, Quận Thanh Khê, Đã Nẵng
+
+   311. Sample    375 | CharErr:   1
+        File: image-000000378
+        GT:   Số 79 Đường Láng, Phường Ngã Tư Sở, Quận Đống đa, Hà Nội
+        Pred: Số 79 Đường Láng, Phường Ngã Tư Sở, Quận Đống Đa, Hà Nội
+
+   312. Sample    377 | CharErr:   2
+        File: image-000000380
+        GT:   Số 54 khu dãn dân Mỗ Lao, Phường Mộ Lao, Quận Hà Đông, Hà Nội
+        Pred: Số 54 Khu dân dân Mỗ Lao, Phường Mộ Lao, Quận Hà Đông, Hà Nội
+
+   313. Sample    379 | CharErr:   4
+        File: image-000000382
+        GT:   SN 96 Tô Vĩnh Diện, Phường Điện Biên, Thành phố Thanh Hoá, Thanh Hoá
+        Pred: SN 96 Tô Vĩnh Diện, Phường Điện Biên, Thành phố Thanh Hóa, Thanh Xoán
+
+   314. Sample    382 | CharErr:   1
+        File: image-000000385
+        GT:   Khóm 1, Thị trấn Long Hồ, Huyện Long Hồ, Vĩnh Long
+        Pred: Khóm 1, Thị trấn Long Hỗ, Huyện Long Hồ, Vĩnh Long
+
+   315. Sample    384 | CharErr:   2
+        File: image-000000387
+        GT:   Tổ 4, ấp Xóm Mới 1, Xã Trí Bình, Huyện Châu Thành, Tây Ninh
+        Pred: Tổ 4, ấp Xóm Mới 1, Xã Trí Bình, Huyện Châu, Thành, Tây Dinh
+
+   316. Sample    385 | CharErr:   1
+        File: image-000000388
+        GT:   Tầng 1, chung cư Tràng An, Thành phố Vinh, Nghệ An
+        Pred: Tầng 1, Chung cư Tràng An, Thành phố Vinh, Nghệ An
+
+   317. Sample    386 | CharErr:   1
+        File: image-000000389
+        GT:   362/6C Ung Văn Khiêm, Phường 25, Quận Bình Thạnh, TP Hồ Chí Minh
+        Pred: 362/6C Ung Văn Khiêm, Phường 25, Quận Bình Thạnh, TP Hồ Chí Mĩnh
+
+   318. Sample    388 | CharErr:   2
+        File: image-000000391
+        GT:   Tổ 12, Phường Tân Phong, Thành Phố Lai Châu, Lai Châu
+        Pred: Tổ 12, phường Tân Phong, Thành phố Lai Châu, Lai Châu
+
+   319. Sample    390 | CharErr:   1
+        File: image-000000393
+        GT:   323 Lê Hồng Phong, Phường 02, Quận 10, TP Hồ Chí Minh
+        Pred: 323 Lê Hồn Phong, Phường 02, Quận 10, TP Hồ Chí Minh
+
+   320. Sample    392 | CharErr:   2
+        File: image-000000395
+        GT:   Xóm 1, Thôn Cam 1, Xã Cổ Bi, Huyện Gia Lâm, Hà Nội
+        Pred: Xóm 1, Thôm Cam 1, Xã Cổ Bì, Huyện Gia Lâm, Hà Nội
+
+   321. Sample    393 | CharErr:   1
+        File: image-000000396
+        GT:   Tổ 8A, Phường Đức Xuân, Thành Phố Bắc Kạn, Bắc Kạn
+        Pred: Tổ 8A, Phường Đức Xuân, Thành phố Bắc Kạn, Bắc Kạn
+
+   322. Sample    395 | CharErr:   1
+        File: image-000000398
+        GT:   14 Đường Số 1, Phường An Phú, Quận 2, TP Hồ Chí Minh
+        Pred: 14 Đường Số 1, Phường An Phú, Quận 2, TPHồ Chí Minh
+
+   323. Sample    397 | CharErr:   2
+        File: image-000000400
+        GT:   29/1 đường Gò Công, Phường 13, Quận 5, TP Hồ Chí Minh
+        Pred: 24/1 đương Gò Công, Phường 13, Quận 5, TP Hồ Chí Minh
+
+   324. Sample    399 | CharErr:   1
+        File: image-000000402
+        GT:   ấp 2, xã Thường phước 2, Huyện Hồng Ngự, Đồng Tháp
+        Pred: ấp 2i xã Thường phước 2, Huyện Hồng Ngự, Đồng Tháp
+
+   325. Sample    400 | CharErr:   1
+        File: image-000000403
+        GT:   232/17 Võ Thị Sáu, Phường 07, Quận 3, TP Hồ Chí Minh
+        Pred: 232/17 Võ Thị Sáúu, Phường 07, Quận 3, TP Hồ Chí Minh
+
+   326. Sample    402 | CharErr:   3
+        File: image-000000405
+        GT:   899/9A Bình Giã, Phường 10, Thành Phố Vũng Tàu, Bà Rịa - Vũng Tàu
+        Pred: 839/9A Bình Giả, Phường 10, Thành phố Vũng Tàu, Bà Rịa - Vũng Tàu
+
+   327. Sample    403 | CharErr:   1
+        File: image-000000406
+        GT:   48 Cao Thắng, Phuờng 05, Quận 3, TP Hồ Chí Minh
+        Pred: 48 Cao Thắng, Phường 05, Quận 3, TP Hồ Chí Minh
+
+   328. Sample    405 | CharErr:   3
+        File: image-000000408
+        GT:   375-377 Nguyễn Thái Bình, Phường 12, Quận Tân Bình, TP Hồ Chí Minh
+        Pred: 375-377 Nguyễn Thái Bình, Phưng P, Quận Tân Bình, TP Hồ Chí Minh
+
+   329. Sample    408 | CharErr:   2
+        File: image-000000411
+        GT:   Số 5 Trần Tuấn Khải, Xã Mỹ Xá, Thành phố Nam Định, Nam Định
+        Pred: Số 5 Trần Tuấn Khải, Xã Mỹ xá, Thành Phố Nam Định, Nam Định
+
+   330. Sample    409 | CharErr:   2
+        File: image-000000412
+        GT:   200 Nguyễn Tri Phương, Phường 04, Quận 10, TP Hồ Chí Minh
+        Pred: 250 Nguyễn Trì Phương, Phường 04, Quận 10, TP Hồ Chí Minh
+
+   331. Sample    410 | CharErr:   6
+        File: image-000000413
+        GT:   ấp Cái Cỏ, Xã Long Vĩnh, Huyện Duyên Hải, Trà Vinh
+        Pred: ấp Cái Cổ, xá Long Vinh, Huyện Duyền Hải Trà Vinh
+
+   332. Sample    413 | CharErr:   8
+        File: image-000000416
+        GT:   Số 10 ngõ 2 Vạn Phúc, Phường Kim Mã, Quận Ba Đình, Hà Nội
+        Pred: Số 20, Nãỗ ĐVan Phúc, Phường Kim Mã, Quận Ba Đình, Hà Nội
+
+   333. Sample    416 | CharErr:   3
+        File: image-000000419
+        GT:   770/2 Bình Giã, Phường 10, Thành Phố Vũng Tàu, Bà Rịa - Vũng Tàu
+        Pred: 776/2 Bình Giã, Phường 10, Thành Phố Vũng Tàu, Bà Rịa, Vũng Tàu
+
+   334. Sample    417 | CharErr:   2
+        File: image-000000420
+        GT:   Số 65 Nguyễn Trãi, Phường Máy Tơ, Quận Ngô Quyền, Hải Phòng
+        Pred: Số 65 Nguyễn Trõi, Phường Máy Tơ, Quan Ngô Quyền, Hải Phòng
+
+   335. Sample    418 | CharErr:   2
+        File: image-000000421
+        GT:   Thôn Bản Khoai, Huyện Lộc Bình, Lạng Sơn
+        Pred: Thôn Bản Khaai, Huyện Lợc Bình, Lạng Sơn
+
+   336. Sample    422 | CharErr:   5
+        File: image-000000425
+        GT:   Số 299 Trần Hưng Đạo, Phường Đại Phúc, Thành phố Bắc Ninh, Bắc Ninh
+        Pred: số 299 Trần thủng Đạo, Phường Đại phúc, Thành phố Bắc Ninh, Bắc Ninh
+
+   337. Sample    424 | CharErr:   2
+        File: image-000000427
+        GT:   367/16 Đinh Bộ Lĩnh, Phường 26, Quận Bình Thạnh, TP Hồ Chí Minh
+        Pred: 367/16 Định Bộ Lĩnh, Phường 26, Quận Bình Thạnh, IP Hồ Chí Minh
+
+   338. Sample    428 | CharErr:   1
+        File: image-000000431
+        GT:   Xuân Giang, Huyện Nghi Xuân, Hà Tĩnh
+        Pred: Xuân Giang, Huyện Nghi Xuân, Há Tĩnh
+
+   339. Sample    429 | CharErr:   1
+        File: image-000000432
+        GT:   315 Nguyễn Tri Phương, Phường Hoà Thuận Đông, Quận Hải Châu, Đà Nẵng
+        Pred: 315 Nguyễn Tri Phương, Phường Hoà Thuận Đông, Quận Hải Châu Đà Nẵng
+
+   340. Sample    430 | CharErr:   3
+        File: image-000000433
+        GT:   Thôn Thái Hòa, Xã Bình Phú, Huyện Thạch Thất, Hà Nội
+        Pred: Thôn Thái Hoà, Xã Bình Phú, Huyện Thạch Thát, Hà Nội
+
+   341. Sample    431 | CharErr:   1
+        File: image-000000434
+        GT:   Số 254 Đường Nguyễn Hoàng, Phường An Phú, Quận 2, TP Hồ Chí Minh
+        Pred: Số 254 Đường Nguyễn Hàng, Phường An Phú, Quận 2, TP Hồ Chí Minh
+
+   342. Sample    433 | CharErr:   1
+        File: image-000000436
+        GT:   ấp Suối Son 1, xã Phú Vinh, Huyện Định Quán, Đồng Nai
+        Pred: ấp Suối Sơn 1, xã Phú Vinh, Huyện Định Quán, Đồng Nai
+
+   343. Sample    434 | CharErr:   1
+        File: image-000000437
+        GT:   54 Chu Văn An, Phường Tân An, TP.Buôn Ma Thuột, Đắc Lắc
+        Pred: 54 Chu Văn An, Phường Tân An, TP.Buôn Ma Thuội, Đắc Lắc
+
+   344. Sample    435 | CharErr:   5
+        File: image-000000438
+        GT:   51B Phan Đình Phùng, Phường Quán Thánh, Quận Ba Đình, Hà Nội
+        Pred: 518 Pham Đình Phúng, Phường Quận Thánh, Quận Ba Đìnhg, Hà Nội
+
+   345. Sample    440 | CharErr:   1
+        File: image-000000443
+        GT:   Số 851 Tôn Đức Thắng, Phường Sở Dầu, Quận Hồng Bàng, Hải Phòng
+        Pred: Số 851 Tôn Đức Thắng, Phường Sở Dầu, Quận Hồng Bòng, Hải Phòng
+
+   346. Sample    441 | CharErr:   3
+        File: image-000000444
+        GT:   Số 79 Đường số 37, Khu phố 2, Phường 10, Quận 6, TP Hồ Chí Minh
+        Pred: Số 79, Đường số 37, Khu phố 2, Phường 10, Quận 6, TP Hồ Chí Minhbi
+
+   347. Sample    442 | CharErr:   5
+        File: image-000000445
+        GT:   65 đường Trưng Nhị, Phường I, Tp Vị Thanh, Hậu Giang
+        Pred: 65 đtường Trưng Như, Phường T, Tp Vị Thanh, Hơn Giang
+
+   348. Sample    443 | CharErr:   3
+        File: image-000000446
+        GT:   Đội 6, thôn Phương Tân, Xã Kim Khê, Huyện Kim Thành, Hải Dương
+        Pred: Đội 6, thôn Phương Tân, Xã Kin Khê, Huyện Kinh Thành, Hải Dương
+
+   349. Sample    445 | CharErr:   8
+        File: image-000000448
+        GT:   Nhà 7 ngách 28/49 khu 28B phố Điện Biên Phủ, Quận Ba Đình, Hà Nội
+        Pred: Nhà 7 ngính 28/49 Khu 28 ,3 phố Điện Biên Phú. Quận Ba Đình, Hà Nội
+
+   350. Sample    446 | CharErr:   1
+        File: image-000000449
+        GT:   Đội 385 Nông trường Sao Vàng, Huyện Thọ Xuân, Thanh Hoá
+        Pred: Đội 385 Nông Trường Sao Vàng, Huyện Thọ Xuân, Thanh Hoá
+
+   351. Sample    447 | CharErr:   2
+        File: image-000000450
+        GT:   Số 199 đường Quan Hoa, Phường Quan Hoa, Quận Cầu Giấy, Hà Nội
+        Pred: Số 199, đường Quan Hoa, Phường Quan Hoa, Quận Cầu Giấy Hà Nội
+
+   352. Sample    448 | CharErr:   1
+        File: image-000000451
+        GT:   172A/29 Lạc Long Quân, Phường 10, Quận 11, TP Hồ Chí Minh
+        Pred: 172A/29 Lạc Long Quận, Phường 10, Quận 11, TP Hồ Chí Minh
+
+   353. Sample    449 | CharErr:   3
+        File: image-000000452
+        GT:   7A28/1 ấp 7, Xã Phạm Văn Hai, Huyện Bình Chánh, TP Hồ Chí Minh
+        Pred: 7A28/1 ấp 7, rã Thạm Văn Hải, Huyện Bình Chánh, TP Hồ Chí Minh
+
+   354. Sample    451 | CharErr:   1
+        File: image-000000454
+        GT:   Số 7 ngõ 165 phố Thái Hà, Phường Láng Hạ, Quận Đống đa, Hà Nội
+        Pred: Số 7 ngõ 165 phố Thái Hà, Phường Láng Hạ, Quận Đống Đa, Hà Nội
+
+   355. Sample    453 | CharErr:   2
+        File: image-000000456
+        GT:   Khu 18, Xã Phú Hộ, Thị xã Phú Thọ, Phú Thọ
+        Pred: Khu 18, Xã Phú Hô, Thị Xã Phú Thọ, Phú Thọ
+
+   356. Sample    454 | CharErr:   3
+        File: image-000000457
+        GT:   Thôn Agrồng, Xã A Tiêng, Huyện Tây Giang, Quảng Nam
+        Pred: Thôn Hgiồng, Xã A Tiệng, Huyện Tây Giang, Quảng Nam
+
+   357. Sample    455 | CharErr:   1
+        File: image-000000458
+        GT:   Số 21, phố Hồng Phúc, P. Nguyễn Trung Trực, Quận Ba Đình, Hà Nội
+        Pred: Số 21, phố Hồng Phúc, P.Nguyễn Trung Trực, Quận Ba Đình, Hà Nội
+
+   358. Sample    456 | CharErr:   2
+        File: image-000000459
+        GT:   151 Nguyễn Văn Linh P2, Thành phố Sóc Trăng, Sóc Trăng
+        Pred: 154 Nguyễn Văn Linh P2, Thành phố Sóc Trăng, Sóc trăng
+
+   359. Sample    457 | CharErr:   2
+        File: image-000000460
+        GT:   Xã Tân Lập,, Xã Tân Lập, Huyện Đan Phượng, Hà Nội
+        Pred: Xã Tân Lập, Xã Tân Lận, Huyện Đan Phượng, Hà Nội
+
+   360. Sample    461 | CharErr:   2
+        File: image-000000464
+        GT:   Tổ 11 Khóm Tân Phú, Phường Mỹ Quý, Thành phố Long Xuyên, An Giang
+        Pred: Tổ 11 Khóm Tân Phú, Phường Mỹ Quý, Thành phố Long Xuyên, Aro Giang
+
+   361. Sample    462 | CharErr:   2
+        File: image-000000465
+        GT:   Xã: Nậm Lành, Xã Nậm Lành, Huyện Văn Chấn, Yên Bái
+        Pred: Xã : Nậm Lành, Xã Nậm Lành, Huyện Văn Chẩn, Yên Bái
+
+   362. Sample    464 | CharErr:   1
+        File: image-000000467
+        GT:   Số 7, ngõ 189, phố Hồ, Thị trấn Hồ, Huyện Thuận Thành, Bắc Ninh
+        Pred: Số 7, ngõ 183, phố Hồ, Thị trấn Hồ, Huyện Thuận Thành, Bắc Ninh
+
+   363. Sample    465 | CharErr:   1
+        File: image-000000468
+        GT:   Thôn Ngọc Sơn 3, Xã Phú Sơn, Huyện Lâm Hà, Lâm Đồng
+        Pred: Thôn Ngọa Sơn 3, Xã Phú Sơn, Huyện Lâm Hà, Lâm Đồng
+
+   364. Sample    466 | CharErr:   1
+        File: image-000000469
+        GT:   Số 254, Quốc Bảo, Thị trấn Văn Điển, Huyện Thanh Trì, Hà Nội
+        Pred: Số 254, Quốc Bảo, Thị Trấn Văn Điển, Huyện Thanh Trì, Hà Nội
+
+   365. Sample    468 | CharErr:   3
+        File: image-000000471
+        GT:   Số 97, ấp Thạnh Xuân, Xã Thạnh Hưng, Huyện Giồng Riềng, Kiên Giang
+        Pred: Số 97, ấp Thạnh Xuân, Xã Thạnh Hủng, Huyện Giờng Riềng Kiên Giang
+
+   366. Sample    469 | CharErr:   1
+        File: image-000000472
+        GT:   9 Thống Nhất, Phường 11, Quận Gò Vấp, TP Hồ Chí Minh
+        Pred: 9 Thống Nhất, Phường 11, Quận Gò Vấp, TP. Hồ Chí Minh
+
+   367. Sample    470 | CharErr:   2
+        File: image-000000473
+        GT:   Nhà A3 - X3 Tổ 20, Phường Cầu Diễn, Quận Nam Từ Liêm, Hà Nội
+        Pred: Nhà A3-X3 Tổ 20, Phường Cầu Diễn, Quận Nam Từ Liêm, Hà Nội
+
+   368. Sample    471 | CharErr:   1
+        File: image-000000474
+        GT:   11/64 Đường 45, Phường Tân Quy, Quận 7, TP Hồ Chí Minh
+        Pred: 11/64 Đường 45, Phường Tân Quy, Quận A, TP Hồ Chí Minh
+
+   369. Sample    472 | CharErr:   1
+        File: image-000000475
+        GT:   1/34 đường số 1, Phường 10, Quận Gò Vấp, TP Hồ Chí Minh
+        Pred: 1/34 đường số 1, Phường 10, Quận Gòò Vấp, TP Hồ Chí Minh
+
+   370. Sample    473 | CharErr:   6
+        File: image-000000476
+        GT:   Tầng 3, số 404 Đê La Thành, Phường ô Chợ Dừa, Quận Đống đa, Hà Nội
+        Pred: Tầng 3, Số 404 Đê La Thành, Phường 8 Chộ Đừa, quận Đống xa, Hà Nội
+
+   371. Sample    475 | CharErr:  10
+        File: image-000000478
+        GT:   Văn Tràng 1, Huyện An Lão, Hải Phòng
+        Pred: Nómi Trùng 4, Huyện An Lá, Hải Phúngg
+
+   372. Sample    476 | CharErr:   3
+        File: image-000000479
+        GT:   Số 16 đường 21/8, Phường Phủ Hà, TP. Phan Rang-Tháp Chàm, Ninh Thuận
+        Pred: Số 16 đường 21/8, Phường Phủ Hà, TP. Phan Rang- Tháp Châm, Ninh Thuôn
+
+   373. Sample    478 | CharErr:   2
+        File: image-000000481
+        GT:   Số nhà 21, đường An Cư, tổ 5, Phường Trần Phú, TP Hà Giang, Hà Giang
+        Pred: Số nhà 21, đường An Cư tở 5, Phường Trần Phú, TP Hà Giang, Hà Giang
+
+   374. Sample    479 | CharErr:   4
+        File: image-000000482
+        GT:   269 Trương Vĩnh Ký, Phường Tân Thành, Quận Tân phú, TP Hồ Chí Minh
+        Pred: 269 Trương Vỉnh Ký Phường Tân Thành Quận Tân phú TP Hồ Chí Minh
+
+   375. Sample    480 | CharErr:   2
+        File: image-000000483
+        GT:   497/24/7 Phan Văn Trị, Phường 5, Quận Gò Vấp, TP Hồ Chí Minh
+        Pred: 447/24/7 Phan Văn Trị, Phường õ, Quận Gò Vấp, TP Hồ Chí Minh
+
+   376. Sample    481 | CharErr:   1
+        File: image-000000484
+        GT:   860/26/10 Huỳnh Tấn Phát, Phường Tân Phú, Quận 7, TP Hồ Chí Minh
+        Pred: 860/26/10 Huỳnh Tấn Phát, Phường Tân Phú, Quận 7, TP Hồ Chô Minh
+
+   377. Sample    482 | CharErr:   1
+        File: image-000000485
+        GT:   268 Trần Hưng Đạo B, Phường 11, Quận 5, TP Hồ Chí Minh
+        Pred: 268 Trần Hưng Đạc B, Phường 11, Quận 5, TP Hồ Chí Minh
+
+   378. Sample    484 | CharErr:   2
+        File: image-000000487
+        GT:   Huyện Kiên Lương, Huyện Kiên Lương, Kiên Giang
+        Pred: Huyện Kiến Lương, Huyện Kiến Lương, Kiên Giang
+
+   379. Sample    485 | CharErr:   1
+        File: image-000000488
+        GT:   Khối 10-Thị trấn Thạch Hà, Huyện Thạch Hà, Hà Tĩnh
+        Pred: Khối 10- Thị trấn Thạch Hà, Huyện Thạch Hà, Hà Tĩnh
+
+   380. Sample    487 | CharErr:   1
+        File: image-000000490
+        GT:   632 Lã Xuân Oai, Phường Long Trường, Quận 9, TP Hồ Chí Minh
+        Pred: 632 Lã Xuân Oai, Phường Long Trưởng, Quận 9, TP Hồ Chí Minh
+
+   381. Sample    488 | CharErr:   1
+        File: image-000000491
+        GT:   Số 52, phố Trúc Khê, Phường Láng Hạ, Quận Đống đa, Hà Nội
+        Pred: Số 52, phố Trúc Khê, Phường Láng Hạ, Quận Đống Đa, Hà Nội
+
+   382. Sample    489 | CharErr:   1
+        File: image-000000492
+        GT:   35 Đường 43, Phường 10, Quận 6, TP Hồ Chí Minh
+        Pred: 35 Đường 43, Phường 10, Quận 6, TP Hồ Chú Minh
+
+   383. Sample    492 | CharErr:   3
+        File: image-000000495
+        GT:   QL 19 thôn Hòa Sơn, Xã Bình Tường, Huyện Tây Sơn, Bình Định
+        Pred: Q2 19 thôn Hòa Sơn, Xã Bình Tưởng, Huyện Tây S ơn, Bình Định
+
+   384. Sample    493 | CharErr:   6
+        File: image-000000496
+        GT:   Số 70 đường Nguyễn Xí, Phường 26, Quận Bình Thạnh, TP Hồ Chí Minh
+        Pred: Số 70, đường Nguyễn Xí, Phường 26, Quận Bình Thịnh, HP K C hí Minh
+
+   385. Sample    494 | CharErr:   5
+        File: image-000000497
+        GT:   01 Ngô Quyền, Phường Tân An, Quận Ninh Kiều, Cần Thơ
+        Pred: Đ1 Ngộ Quyền, Phường Tân An, Quận Kinh Viều, Cầm Thơ
+
+   386. Sample    495 | CharErr:   3
+        File: image-000000498
+        GT:   Số 120/2 Y Ngông, Phường Tân Tiến, TP.Buôn Ma Thuột, Đắc Lắc
+        Pred: Số 120/2 Y Ngông, Phường Tân Tiến, TP Buôn Ma Thưột, Đắc Lắc.
+
+   387. Sample    496 | CharErr:   3
+        File: image-000000499
+        GT:   Tổ 4, ấp Cây Thông Ngoài, Xã Cửa Dương, Huyện Phú Quốc, Kiên Giang
+        Pred: Tổ 4, ấp Cây Thông Ngoài, Xã Cửa Dương, Huyện Phưn uốc, Kiên Giang
+
+   388. Sample    497 | CharErr:   1
+        File: image-000000500
+        GT:   Số 171A, Đường Điện Biên, Phường Lê Lợi, Thành phố Hưng yên, Hưng Yên
+        Pred: Số 171A, Đường Điện Biên, Phường Lê Lợi, Thành phố Hưng Yên, Hưng Yên
+
+   389. Sample    499 | CharErr:   7
+        File: image-000000502
+        GT:   Có lịch sử khai phá lâu đời
+        Pred: Có Lịch Sứ Khai phá LẦu đới
+
+   390. Sample    502 | CharErr:   3
+        File: image-000000505
+        GT:   CÓ LỊCH SỬ THÀNH VĂN TRONG BA NGHÌN NĂM
+        Pred: CÓ LỊCH SỬ THẢNH VẢN TRONG BA NGHỈN NĂM
+
+   391. Sample    512 | CharErr:   1
+        File: image-000000515
+        GT:   có liên quan đến khoảng cách từ giếng
+        Pred: có liên quan đến khoảng cách từ giêng
+
+   392. Sample    517 | CharErr:   1
+        File: image-000000520
+        GT:   có liên quan trong quá trình ve vãn
+        Pred: có liên quan trong quá trình ve văn
+
+   393. Sample    536 | CharErr:   1
+        File: image-000000539
+        GT:   cỏ linh lăng cần nhiều kali;
+        Pred: cỏ linh lẳng cần nhiều kali;
+
+   394. Sample    538 | CharErr:   1
+        File: image-000000541
+        GT:   cỏ linh lăng được thu hoạch từ 3-4 lần trong năm
+        Pred: cỏ linh lãng được thu hoạch từ 3-4 lần trong năm
+
+   395. Sample    540 | CharErr:   2
+        File: image-000000543
+        GT:   Cỏ Linh Lăng Là Thực Vật Lâu Năm
+        Pred: Có Linh Lãng Là Thực Vật Lâu Năm
+
+   396. Sample    556 | CharErr:   1
+        File: image-000000559
+        GT:   coll
+        Pred: colI
+
+   397. Sample    561 | CharErr:   1
+        File: image-000000564
+        GT:   Collapse of an Empire: Lessons for Modern Russia (bang tieng Nga)
+        Pred: Collapse of an Empire: Lessons for Modern Aussia (bang tieng Nga)
+
+   398. Sample    566 | CharErr:   4
+        File: image-000000570
+        GT:   Collected Works of Mao Zedong at the Maoist Internationalist Movement
+        Pred: Collected Worksof Mao Zodong at the Maoist Internalionalist Movoment
+
+   399. Sample    618 | CharErr:   1
+        File: image-000000623
+        GT:   COLLINES (TỪ BẮC ZOU)
+        Pred: COLLINES (TƯ BẮC ZOU)
+
+   400. Sample    621 | CharErr:   3
+        File: image-000000626
+        GT:   Collins;
+        Pred: COLlinS;
+
+   401. Sample    633 | CharErr:   5
+        File: image-000000639
+        GT:   có lò 15 tấn mỗi ngày luyện được 3 tấn
+        Pred: có là 45 tán mối ngày luyện được 3 tán
+
+   402. Sample    667 | CharErr:   1
+        File: image-000000673
+        GT:   COLOGNE NĂM 1933
+        Pred: COLOGNE XĂM 1933
+
+   403. Sample    673 | CharErr:   1
+        File: image-000000680
+        GT:   CÓ LỢI CHO PHÁT TRIỂN KINH TẾ
+        Pred: CÓ LợI CHO PHÁT TRIỂN KINH TẾ
+
+   404. Sample    687 | CharErr:   2
+        File: image-000000694
+        GT:   colombella
+        Pred: colombEllA
+
+   405. Sample    699 | CharErr:   1
+        File: image-000000706
+        GT:   Colombia indígena
+        Pred: Colombia indigena
+
+   406. Sample    701 | CharErr:   2
+        File: image-000000708
+        GT:   Colombia là một nước lớn và đa dạng
+        Pred: Colombia là một nước lạn và đa dựng
+
+   407. Sample    702 | CharErr:   2
+        File: image-000000709
+        GT:   CÁC ĐẶC ĐIỂM CHỐNG GIẢ MẠO
+        Pred: CÁC ĐẠC ĐIỂM CHỐNG GIA MẠO
+
+   408. Sample    707 | CharErr:   1
+        File: image-000000714
+        GT:   Colombia nổi tiếng về các sản phẩm đồ lót nữ
+        Pred: Colombia nối tiếng về các sản phẩm đồ lót nữ
+
+   409. Sample    720 | CharErr:   1
+        File: image-000000727
+        GT:   Colombia về phía tây và biển Caribbean về phía bắc
+        Pred: Colombia về phía tây và biển Cartbbean về phía bắc
+
+   410. Sample    741 | CharErr:   1
+        File: image-000000748
+        GT:   CÁC ĐẶC ĐIỂM CỦA CÁC THỂ CHẾ CỘNG HÒA
+        Pred: CÁC ĐẶC ĐIỂM CỦA CÁC THẾ CHẾ CỘNG HÒA
+
+   411. Sample    772 | CharErr:   1
+        File: image-000000781
+        GT:   colorado qua salt lake city
+        Pred: colorado qua salf lake city
+
+   412. Sample    784 | CharErr:   5
+        File: image-000000793
+        GT:   "CÓ ""LORD LIEUTENANT"" CỦA MÌNH"
+        Pred: CÓ LORD LIEUTENANT CỦA MÌNH"
+
+   413. Sample    803 | CharErr:   1
+        File: image-000000813
+        GT:   Colt M1911/A1 (U.S Lend Lease)
+        Pred: Colt M1911 A1 (U.S Lend Lease)
+
+   414. Sample    811 | CharErr:   7
+        File: image-000000821
+        GT:   COLUBOCCORO
+        Pred: colUBoccoRO
+
+   415. Sample    834 | CharErr:   2
+        File: image-000000845
+        GT:   CÓ LÚC NƠI ĐÂY KIÊM LUÔN LÀM RẪY
+        Pred: CÓ LÚC NƠI ĐÂY KIỂM LUÔN LÀM RÂY
+
+   416. Sample    853 | CharErr:   1
+        File: image-000000865
+        GT:   COLUMBIA LÀ TÊN CẢM HỨNG ĐƯỢC ĐẶT CHO NHIỀU NGƯỜI
+        Pred: COLUMBIA LÀ TÊN GẢM HỨNG ĐƯỢC ĐẶT CHO NHIỀU NGƯỜI
+
+   417. Sample    865 | CharErr:   2
+        File: image-000000878
+        GT:   Column archives at Project Syndicate
+        Pred: Columu archives at Project byndicate
+
+   418. Sample    900 | CharErr:   1
+        File: image-000000914
+        GT:   CỐM (AN CHÂU)
+        Pred: CỔM (AN CHÂU)
+
+   419. Sample    907 | CharErr:   1
+        File: image-000000921
+        GT:   có màng kiểu chân vịt và có thùy
+        Pred: có màng kiểu chân vịt và có thủy
+
+   420. Sample    913 | CharErr:   1
+        File: image-000000927
+        GT:   Có Mạn Tàu Phía Trên Thấp Nhằm Hỗ Trợ Cho Việc Đổ Bộ Lên Đất Liền
+        Pred: Có Mạn Tàu Phía Trên Thấp Nhắm Hỗ Trợ Cho Việc Đổ Bộ Lên Đất Liền
+
+   421. Sample    922 | CharErr:   1
+        File: image-000000936
+        GT:   "co mat danh la ""Kingman"" hay ""W-47"""
+        Pred: "co mat danh la ""Kingman"" hay ""W-47""
+
+   422. Sample    927 | CharErr:   2
+        File: image-000000944
+        GT:   Có Mặt Ở 140 Quốc Gia Và Có Số Thuê Bao Lên Tới Gần 1 Tỷ
+        Pred: Có Mặt Ở 140 Quốc Gia Và Có Số Thuê Bao Lên Tôi Gần I Tỷ
+
+   423. Sample    933 | CharErr:   2
+        File: image-000000951
+        GT:   CÓ MẶT TẠI 11 TRÊN TỔNG SỐ 63 TỈNH
+        Pred: CÓ MẶT TẠI 11 TRÊN TỐNG SỐ 63 TÍNH
+
+   424. Sample    937 | CharErr:   1
+        File: image-000000955
+        GT:   CÓ MẶT TẠI 22 TRÊN TỔNG SỐ 63 TỈNH
+        Pred: CÓ MẶT TẠI 22 TRÊN TỔNG SỐ 63 TÍNH
+
+   425. Sample    942 | CharErr:   1
+        File: image-000000960
+        GT:   có mặt tại 41 trên tổng số 63 tỉnh
+        Pred: có mạt tại 41 trên tổng số 63 tỉnh
+
+   426. Sample    955 | CharErr:   2
+        File: image-000000973
+        GT:   CÓ MẶT VÀO LÚC ẤY
+        Pred: CÓ MẬT VÀO LÚC AY
+
+   427. Sample    965 | CharErr:   1
+        File: image-000000983
+        GT:   CÓ MÀU Ở CÁC SẮC ĐỎ DO CÁC SẮC TỐ CAROTENOID
+        Pred: CÓ MÀU Ở CÁC SẮC ĐỎ DO CÁC SẮC TỐ CAROTENDID
+
+   428. Sample    971 | CharErr:   1
+        File: image-000000989
+        GT:   có màu từ xanh nước biển ngả sang xanh lá cây
+        Pred: có màu từ xanh nước biển ngà sang xanh lá cây
+
+   429. Sample    981 | CharErr:   1
+        File: image-000000999
+        GT:   CÓ MÁY ẢNH VỚI THIẾT KẾ HAI MẶT
+        Pred: CÓ MÁY ẢNH VỚI THIẾT KỂ HAI MẶT
+
+   430. Sample   1010 | CharErr:   2
+        File: image-000001028
+        GT:   CƠM CHIÊN DƯƠNG CHÂU
+        Pred: CƠM CHIẾN DƯƠNG CHÂu
+
+   431. Sample   1039 | CharErr:   1
+        File: image-000001057
+        GT:   "COMEDY"" (CÁC CHỦ ĐỀ NGẮN"
+        Pred: "COMEDY"" (CÁC CHỦ ĐỀ NGĂN"
+
+   432. Sample   1072 | CharErr:   1
+        File: image-000001092
+        GT:   Comey Bổ Nhiệm Luật Sư Hoa Kỳ Ở Chicago
+        Pred: Comey Bồ Nhiệm Luật Sư Hoa Kỳ Ở Chicago
+
+   433. Sample   1102 | CharErr:   2
+        File: image-000001124
+        GT:   Comite du tourisme de Mayotte Official tourism website (tieng Phap)
+        Pred: Comite du tonrisme de Mayotte Official tonrism website (tieng Phap)
+
+   434. Sample   1121 | CharErr:   1
+        File: image-000001143
+        GT:   cơm mẻ bổ dưỡng
+        Pred: cơm mẻ bố dưỡng
+
+   435. Sample   1122 | CharErr:   3
+        File: image-000001144
+        GT:   CƠM MẺ ĐƯỢC LẤY RA KHỎI HŨ ĐỰNG
+        Pred: CƠM MÉ ĐƯỢC LẤY RA KHÓI HÚ ĐỰNG
+
+   436. Sample   1147 | CharErr:   1
+        File: image-000001169
+        GT:   commelina mascarenica
+        Pred: commelina Mascarenica
+
+   437. Sample   1165 | CharErr:   2
+        File: image-000001187
+        GT:   CƠM MẺ NẾU KHÔNG BỊ HỎNG DO NHIỄM KHUẨN
+        Pred: CƠM MẺ NỀU KHÔNG BỊ HỎNG DO NHIÊM KHUẨN
+
+   438. Sample   1183 | CharErr:   1
+        File: image-000001205
+        GT:   COMMITTEE ON FOREIGN RELATIONS
+        Pred: COMMITTEE ON TOREIGN RELATIONS
+
+   439. Sample   1198 | CharErr:   1
+        File: image-000001220
+        GT:   commons:category:north america
+        Pred: commons: category:north america
+
+   440. Sample   1214 | CharErr:   1
+        File: image-000001237
+        GT:   các đặc trưng của cách mạng đó ra sao
+        Pred: các đặc trưng của cách mạng đó ra say
+
+   441. Sample   1219 | CharErr:   1
+        File: image-000001242
+        GT:   cơm nấu từ các loại hạt
+        Pred: com nấu từ các loại hạt
+
+   442. Sample   1221 | CharErr:   7
+        File: image-000001244
+        GT:   CỐM NON VÀ CỐM GỐC
+        Pred: CỐM NOn vÀ cốM gốc
+
+   443. Sample   1222 | CharErr:   1
+        File: image-000001245
+        GT:   co mo
+        Pred: co m0
+
+   444. Sample   1223 | CharErr:   1
+        File: image-000001246
+        GT:   CỎ MỌC KHẮP NƠI
+        Pred: CÓ MỌC KHẮP NƠI
+
+   445. Sample   1227 | CharErr:   1
+        File: image-000001250
+        GT:   co moi lien he voi hoang gia
+        Pred: co moi lien be voi hoang gia
+
+   446. Sample   1233 | CharErr:   1
+        File: image-000001256
+        GT:   CÓ MỞ MÀN
+        Pred: CÓ MỞ MAN
+
+   447. Sample   1255 | CharErr:   4
+        File: image-000001278
+        GT:   có một bà lão bệnh cùi đến làng để xin ăn
+        Pred: có một bà lão bệnh cùi đến LÀng để Xin Ăn
+
+   448. Sample   1259 | CharErr:   1
+        File: image-000001282
+        GT:   "co mot ban la ""Long Do'"
+        Pred: "co mot ban la ""Long Do""
+
+   449. Sample   1260 | CharErr:   1
+        File: image-000001283
+        GT:   Có Một Bệnh Vlện Lớn Ở Belize City
+        Pred: Có Một Bệnh Ulện Lớn Ở Belize City
+
+   450. Sample   1262 | CharErr:   1
+        File: image-000001285
+        GT:   CÓ MỘT BỘ PHẬN THUỘC ĐẠI CHỦNG Á
+        Pred: CÓ MỘT BỘ PHẬN THUỘC ĐẠI CHÚNG Á
+
+   451. Sample   1278 | CharErr:   1
+        File: image-000001301
+        GT:   CÓ MỘT CÕI CÁCH BIỆT VỚI LỤC ĐỘ
+        Pred: CÓ MỘT CỐI CÁCH BIỆT VỚI LỤC ĐỘ
+
+   452. Sample   1284 | CharErr:   2
+        File: image-000001307
+        GT:   CÓ MỘT CỘNG ĐỒNG HỒI GIÁO NHỎ
+        Pred: CỎ MỘT CỘNG ĐỒNG HỒI GIẢO NHỎ
+
+   453. Sample   1288 | CharErr:   1
+        File: image-000001311
+        GT:   CÓ MỘT CỘNG ĐỒNG NHỎ CỦA NGƯỜI HINDU VÀ BAHÁ'ÍS
+        Pred: CÓ MỘT CỘNG ĐỒNG NHỎ CỦA NGƯỜI HINDU VÀ BAHÁ ÍS
+
+   454. Sample   1309 | CharErr:   1
+        File: image-000001333
+        GT:   Có một điều đặc biệt cần chú ý là ngay từ buổi đầu
+        Pred: Có một điều đặc biệt cần chú ý là ngay từ buối đầu
+
+   455. Sample   1322 | CharErr:   1
+        File: image-000001346
+        GT:   co mot electron don doc
+        Pred: co mot electron don doe
+
+   456. Sample   1325 | CharErr:   1
+        File: image-000001349
+        GT:   có một giải đấu chuyên nghiệp
+        Pred: có một Giải đấu chuyên nghiệp
+
+   457. Sample   1330 | CharErr:   1
+        File: image-000001354
+        GT:   Có Một Hai Bạn Tốt Thì Chưa Đủ
+        Pred: Có Một Hai Bạn Tốt Thì Chưa Đú
+
+   458. Sample   1343 | CharErr:   2
+        File: image-000001367
+        GT:   "CÓ MỘT KHUNG THÀNH HÌNH CHỮ H CAO TỪ 3,5 - 6,1 M"
+        Pred: "CÓ MỘT KHUNG THÀNH HÌNH CHỨ HCAO TỪ 3,5 - 6,1 M"
+
+   459. Sample   1357 | CharErr:   1
+        File: image-000001381
+        GT:   có một loạt chữ bảo lại viết theo lối giản thể
+        Pred: có một loạt chữ bảo lại viết theo lối giàn thể
+
+   460. Sample   1372 | CharErr:   1
+        File: image-000001397
+        GT:   CÓ MỘT MÙA KHÔ TỪ THÁNG 11 TỚI THÁNG 4
+        Pred: CÓ MỘT MÙA KHÔ TỪ THÁNG 11 TỚI THẢNG 4
+
+   461. Sample   1388 | CharErr:   1
+        File: image-000001413
+        GT:   CÓ MỘT NHÃN QUAN CHÍNH TRỊ HẾT SỨC MINH MẪN
+        Pred: CÓ MỘT NHÂN QUAN CHÍNH TRỊ HẾT SỨC MINH MẪN
+
+   462. Sample   1403 | CharErr:   1
+        File: image-000001428
+        GT:   Có một phà nối giữa Dover và Calais
+        Pred: Có một phá nối giữa Dover và Calais
+
+   463. Sample   1406 | CharErr:   1
+        File: image-000001431
+        GT:   Có một phi đạo không sửa chữa và không rải nhựa dài 2.000 mét
+        Pred: Có một phi đạo không sửa chữu và không rải nhựa dài 2.000 mét
+
+   464. Sample   1417 | CharErr:   3
+        File: image-000001442
+        GT:   có một số bản đồ liên quan đến {{{1}}}
+        Pred: có một số bản đổ liên quan đến Íí{1}}}
+
+   465. Sample   1421 | CharErr:   1
+        File: image-000001446
+        GT:   có một số bản đồ liên quan đến Anguilla
+        Pred: có một sô bản đồ liên quan đến Anguilla
+
+   466. Sample   1435 | CharErr:   1
+        File: image-000001460
+        GT:   có một số bản đồ liên quan đến kenya
+        Pred: có một số bản đó liên quan đến kenya
+
+   467. Sample   1458 | CharErr:   1
+        File: image-000001483
+        GT:   CÓ MỘT SỐ BẢN ĐỒ LIÊN QUAN ĐẾN TURKEY
+        Pred: CÓ MỘT SỐ BẢN ĐỔ LIÊN QUAN ĐẾN TURKEY
+
+   468. Sample   1474 | CharErr:  15
+        File: image-000001499
+        GT:   Có Một Số Dân Nhỏ Người Do Thái
+        Pred: có MỘT SỐ DẢN NhÓ NG ƯỜI D0 ThÁI
+
+   469. Sample   1480 | CharErr:   2
+        File: image-000001505
+        GT:   chính nhằm đáp ứng nhu cầu phát triển của nền kinh
+        Pred: Chính nhấm đáp ứng nhu cầu phát triển của nền kinh
+
+   470. Sample   1487 | CharErr:   1
+        File: image-000001512
+        GT:   dưới hình thức giá trị
+        Pred: dưới hình thức giả trị
+
+   471. Sample   1488 | CharErr:   4
+        File: image-000001513
+        GT:   Khi đó, tài chính được sử dụng với tư cách một
+        Pred: Khi đó, tái chính được sử dụng với tự cách mọi
+
+   472. Sample   1491 | CharErr:   1
+        File: image-000001516
+        GT:   nhờ đó, các nguồn tài lực đại diện cho những bộ
+        Pred: nhớ đó, các nguồn tài lực đại diện cho những bộ
+
+   473. Sample   1492 | CharErr:   2
+        File: image-000001517
+        GT:   phận của cải xã hội được đưa vào các quỹ tiền tệ
+        Pred: phận của cái xã hội được đưa vào các quỹ tiền tự
+
+   474. Sample   1494 | CharErr:   1
+        File: image-000001519
+        GT:   nhau, đảm bảo những nhu cầu, những lợi ích khác
+        Pred: nhau, đảm bảo những như cầu, những lợi ích khác
+
+   475. Sample   1502 | CharErr:   1
+        File: image-000001527
+        GT:   phân phối lần đầu (là việc phân phối tại các khâu
+        Pred: phân phối lần đầu (là việc phân phối tại, các khâu
+
+   476. Sample   1504 | CharErr:   1
+        File: image-000001529
+        GT:   hoạt hoạt động sản xuất) và phân phối lại (là phân
+        Pred: hoạt hoạt động sản xuất) và phân phối lại (là phần
+
+   477. Sample   1505 | CharErr:   1
+        File: image-000001530
+        GT:   phối cho các khâu không tham gia trực tiếp trong
+        Pred: phối cho các khâu không tham gia trực tiếp trọng
+
+   478. Sample   1509 | CharErr:   1
+        File: image-000001534
+        GT:   Phân phối có hoàn lại có thời hạn
+        Pred: Phần phối có hoàn lại có thời hạn
+
+   479. Sample   1511 | CharErr:   1
+        File: image-000001536
+        GT:   Phân phối không hoàn lại
+        Pred: Phần phối không hoàn lại
+
+   480. Sample   1516 | CharErr:   1
+        File: image-000001541
+        GT:   thức giá trị, là tổng thể các nguồn tài chính có
+        Pred: thức giá trị, là tổng thể "các nguồn tài chính có
+
+   481. Sample   1522 | CharErr:   1
+        File: image-000001547
+        GT:   Bộ phận của cải xã hội còn lại từ kỳ trước - Phần
+        Pred: Bộ phản của cải xã hội còn lại từ kỳ trước - Phần
+
+   482. Sample   1523 | CharErr:   1
+        File: image-000001548
+        GT:   tích lũy quá khứ của xã hội và dân cư
+        Pred: tích lũy quá khử của xã hội và dân cư
+
+   483. Sample   1526 | CharErr:   2
+        File: image-000001551
+        GT:   Bộ phận tài sản, tài nguyên quốc gia có thể cho
+        Pred: Bộ phận táài sản, tài nguyên quốc giả có thể cho
+
+   484. Sample   1527 | CharErr:   1
+        File: image-000001552
+        GT:   thuê, nhượng bán có thời hạn
+        Pred: thuở, nhượng bán có thời hạn
+
+   485. Sample   1528 | CharErr:   3
+        File: image-000001553
+        GT:   Xét về mặt hình thức tồn tại, nguồn tài chính tồn
+        Pred: Xất về mặt hình thức tổn tại, nguồn tài chính tốn
+
+   486. Sample   1535 | CharErr:   1
+        File: image-000001560
+        GT:   Kết quả phân phối của tài chính là sự hình thành
+        Pred: Kết quả phân phối của tái chính là sự hình thành
+
+   487. Sample   1536 | CharErr:   1
+        File: image-000001561
+        GT:   hoặc sử dụng các quỹ tiền tệ nhất định cho các mục
+        Pred: hoặc sử dụng các quỹ tiền tệ nhất định cho sác mục
+
+   488. Sample   1542 | CharErr:   1
+        File: image-000001567
+        GT:   thành và sử dụng các quỹ tiền tệ nhất định
+        Pred: thành và sử dụng các quý tiền tệ nhất định
+
+   489. Sample   1556 | CharErr:   1
+        File: image-000001581
+        GT:   phối lần đầu ra phạm vi toàn xã hội để đáp ứng
+        Pred: phối lần đầu ra phạm vi toán xã hội để đáp ứng
+
+   490. Sample   1562 | CharErr:   2
+        File: image-000001587
+        GT:   Thông qua chức năng này để kiểm tra và điều chỉnh
+        Pred: Thống qua chức năng này để kiểm tra và điều chính
+
+   491. Sample   1564 | CharErr:   1
+        File: image-000001589
+        GT:   hình thức giá trị, phù hợp với yêu cầu phát triển
+        Pred: hình thức giá trị phù hợp với yêu cầu phát triển
+
+   492. Sample   1565 | CharErr:   3
+        File: image-000001590
+        GT:   kinh tế-xã hội của mỗi thời kỳ, kiểm tra các chế
+        Pred: kinh tế xã hỏi của mỗi thời kỳ, kiểm tra các chó
+
+   493. Sample   1567 | CharErr:   1
+        File: image-000001592
+        GT:   Hệ thống tài chính là tổng thể các hoạt động tài
+        Pred: Hệ thống tài chính là tổng thể các hoạt động tái
+
+   494. Sample   1578 | CharErr:   1
+        File: image-000001603
+        GT:   Tài chính hộ gia đình, cá nhân
+        Pred: Tái chính hộ gia đình, cá nhân
+
+   495. Sample   1580 | CharErr:   1
+        File: image-000001605
+        GT:   Tài chính trung gian (bao gồm tín dụng, bảo hiểm)
+        Pred: Tài chính trung gian (bao gồm tín dụng, bảo hiếm)
+
+   496. Sample   1581 | CharErr:   1
+        File: image-000001606
+        GT:   Các thành phần này có quan hệ mật thiết với nhau,
+        Pred: Các thành phần này có quan hệ mật thiết với nhưu,
+
+   497. Sample   1582 | CharErr:   1
+        File: image-000001607
+        GT:   hỗ trợ và thúc đẩy sự phát triển của tài chính
+        Pred: hồ trợ và thúc đẩy sự phát triển của tài chính
+
+   498. Sample   1583 | CharErr:   1
+        File: image-000001608
+        GT:   Nguyễn Hoài, Thị trường tài chính Việt Nam chủ yếu
+        Pred: Nguyễn Hoài, Thị trường tái chính Việt Nam chủ yếu
+
+   499. Sample   1587 | CharErr:   1
+        File: image-000001612
+        GT:   tiếp thị) là tập hợp các hoạt động quảng bá,
+        Pred: tiếp thị) là tập hợp các hoạt động quảng bà,
+
+   500. Sample   1597 | CharErr:   1
+        File: image-000001622
+        GT:   Association, AMA) cho định nghĩa sau
+        Pred: Asnociation, AMA) cho định nghĩa sau
+
+   501. Sample   1602 | CharErr:   1
+        File: image-000001627
+        GT:   Có thể xem như marketing là quá trình mà những cá
+        Pred: Có thể xem như marketing là quá trình mà những cả
+
+   502. Sample   1604 | CharErr:   3
+        File: image-000001629
+        GT:   thông qua việc tạo lập, cống hiến, và trao đổi tự
+        Pred: thống qua việc tạo lập, cổng hiển, và trao đổi tự
+
+   503. Sample   1609 | CharErr:   1
+        File: image-000001634
+        GT:   khá ngạc nhiên rằng, yếu tố quan trọng nhất của
+        Pred: khả ngạc nhiên rằng, yếu tố quan trọng nhất của
+
+   504. Sample   1616 | CharErr:   3
+        File: image-000001641
+        GT:   Lý tưởng nhất, Marketing nên là kết quả từ sự sẵn
+        Pred: Lý tưởng nhất, Marketing nền là Kết quả từ sự sản
+
+   505. Sample   1617 | CharErr:   1
+        File: image-000001642
+        GT:   sàng mua sắm
+        Pred: sáng mua sắm
+
+   506. Sample   1628 | CharErr:   1
+        File: image-000001653
+        GT:   Theo một số tài liệu thì thuật ngữ Marketing xuất
+        Pred: Theo một số tại liệu thì thuật ngữ Marketing xuất
+
+   507. Sample   1632 | CharErr:   3
+        File: image-000001657
+        GT:   "market" có nghĩa là "cái chợ" hay "thị trường" và
+        Pred: "market" có nghĩa là "cái chở" hay " thị trưởng" và
+
+   508. Sample   1633 | CharErr:   2
+        File: image-000001658
+        GT:   hậu tố "ing" diễn đạt sự vận động và quá trình
+        Pred: hậu tố"ing diễn đạt sự vận động và quá trình
+
+   509. Sample   1634 | CharErr:   1
+        File: image-000001659
+        GT:   đang diễn ra của thị trường
+        Pred: dang diễn ra của thị trường
+
+   510. Sample   1638 | CharErr:   1
+        File: image-000001663
+        GT:   Marketing với nghĩa rộng là "thị trường" là nơi
+        Pred: Marketing với nghĩa rộng là thị trường" là nơi
+
+   511. Sample   1641 | CharErr:   1
+        File: image-000001666
+        GT:   thông và tiêu dùng), là nơi diễn ra hoạt động mua
+        Pred: thông và tiêu dùung), là nơi diễn ra hoạt động mua
+
+   512. Sample   1643 | CharErr:   1
+        File: image-000001668
+        GT:   Hậu tố "ing" vốn dùng để chỉ các sự vật đang hoạt
+        Pred: Hậu tố "ing" vốn dùng để chỉ các sự vật đảng hoạt
+
+   513. Sample   1647 | CharErr:   2
+        File: image-000001672
+        GT:   sẽ còn tiếp tục
+        Pred: sẽ con tiếp tụl
+
+   514. Sample   1649 | CharErr:   2
+        File: image-000001674
+        GT:   nhưng không có kết thúc
+        Pred: những không có kết thức
+
+   515. Sample   1653 | CharErr:   2
+        File: image-000001678
+        GT:   Không có kết thúc, vì marketing không dừng lại
+        Pred: Không có kết, thức, vì marketing không dừng lại
+
+   516. Sample   1657 | CharErr:   1
+        File: image-000001682
+        GT:   Tại Việt Nam, một số tài liệu thường hay dịch từ
+        Pred: Tại Việt Nam, một số tài liệu thường hay dích từ
+
+   517. Sample   1659 | CharErr:   1
+        File: image-000001684
+        GT:   Tuy nhiên, từ "tiếp thị" không thể bao hàm hết
+        Pred: Tuy nhiên, từ "tiếp thị" không thể bao hàm hét
+
+   518. Sample   1660 | CharErr:   2
+        File: image-000001685
+        GT:   được ý nghĩa của marketing, nó chỉ là phạm vi hẹp
+        Pred: được ý nghĩa của markiting, nó chỉ là phạm vn hẹp
+
+   519. Sample   1665 | CharErr:   1
+        File: image-000001690
+        GT:   dịch vụ, như là đi săn, đánh bắt cá, hoặc thu lượm
+        Pred: dịch vụ, như là đi sản, đánh bắt cá, hoặc thu lượm
+
+   520. Sample   1667 | CharErr:   1
+        File: image-000001692
+        GT:   Hoặc dùng vũ lực để có được sản phẩm, như là cắp
+        Pred: Hoặc dùng vũ lực để có được sản phẩm, như là cấp
+
+   521. Sample   1669 | CharErr:   3
+        File: image-000001694
+        GT:   Hoặc xin, như những gì xảy ra đối với những người
+        Pred: Hoặc xin, như những gì cảy ra đói với những người,
+
+   522. Sample   1670 | CharErr:   3
+        File: image-000001695
+        GT:   không nhà xin tiền, hoặc thức ăn
+        Pred: Không nhà xin tiến, hoặc thức án
+
+   523. Sample   1672 | CharErr:   1
+        File: image-000001697
+        GT:   để trao đổi cho thứ mà họ mong muốn
+        Pred: để trao đổi chợ thứ mà họ mong muốn
+
+   524. Sample   1675 | CharErr:   1
+        File: image-000001700
+        GT:   một người nào đó thông qua việc đưa ra một vật gì
+        Pred: một người nào đó thông qua việc đưa ra một vật gí
+
+   525. Sample   1682 | CharErr:   2
+        File: image-000001707
+        GT:   Mỗi bên đều có khả năng trao đổi và truyền tải
+        Pred: Mãi biên đều có khả năng trao đổi và truyền tải
+
+   526. Sample   1688 | CharErr:   1
+        File: image-000001713
+        GT:   họ có thể thương thuyết với nhau - cố đạt được
+        Pred: họ có thể thương thuyết với nhau - cổ đạt được
+
+   527. Sample   1694 | CharErr:   1
+        File: image-000001719
+        GT:   bên A đưa X cho bên B và nhận về Y
+        Pred: bên A đưa X cho bên B và nhận về Ý
+
+   528. Sample   1700 | CharErr:   1
+        File: image-000001725
+        GT:   Một giao dịch vẫn có thể bao gồm trao đổi hàng hóa
+        Pred: Một giao dịck vẫn có thể bao gồm trao đổi hàng hóa
+
+   529. Sample   1704 | CharErr:   1
+        File: image-000001729
+        GT:   tra sức khỏe cho ông Jones
+        Pred: tra sức khỏe cho ông Iones
+
+   530. Sample   1713 | CharErr:   1
+        File: image-000001738
+        GT:   Quà tặng, cống phẩm, từ thiện là chuyển khoản
+        Pred: Quả tặng, cống phẩm, từ thiện là chuyển khoản
+
+   531. Sample   1716 | CharErr:   1
+        File: image-000001741
+        GT:   Thông thường, người chuyển khoản trông mong sẽ
+        Pred: Thông thường, người chuyển khoản trồng mong sẽ
+
+   532. Sample   1717 | CharErr:   4
+        File: image-000001742
+        GT:   nhận được một thứ gì đó cho quà tặng của họ, tỉ dụ
+        Pred: nhận được một thủ gì đó cho qua tặng của họ, tí dự
+
+   533. Sample   1721 | CharErr:   1
+        File: image-000001746
+        GT:   ơn đến báo chí, thiệp mời dự một chương trình
+        Pred: ơn đến báo chí, thiệp mới dự một chương trình
+
+   534. Sample   1730 | CharErr:   1
+        File: image-000001755
+        GT:   nghiệm vốn có của họ
+        Pred: nghiệm vốn tó của họ
+
+   535. Sample   1731 | CharErr:   1
+        File: image-000001756
+        GT:   Thế giới Vương quốc màu nhiệm Walt Disney giới
+        Pred: Thế giới Vương quốc màu nhiệm Walt Diêney giới
+
+   536. Sample   1736 | CharErr:   3
+        File: image-000001761
+        GT:   Công nghệ lăng xê người là một ngành kinh doanh
+        Pred: Công nghệ lãng về người là một ngành kinh doanh
+
+   537. Sample   1737 | CharErr:   1
+        File: image-000001762
+        GT:   Nơi chốn
+        Pred: Nơi chín
+
+   538. Sample   1738 | CharErr:   1
+        File: image-000001763
+        GT:   Thành phố, tiểu bang, vùng hay một quốc gia cạnh
+        Pred: Thành phố, tiểu bang, vùng hay một quốc gia canh
+
+   539. Sample   1739 | CharErr:   1
+        File: image-000001764
+        GT:   tranh sôi nổi để khuyến dụ du khách, đầu tư, nhà
+        Pred: tranh sôi nổi để khuyến dự du khách, đầu tư, nhà
+
+   540. Sample   1744 | CharErr:   1
+        File: image-000001769
+        GT:   đáo đối với đối tượng chiến lược
+        Pred: đảo đối với đối tượng chiến lược
+
+   541. Sample   1745 | CharErr:   2
+        File: image-000001770
+        GT:   Công ty chi trả tiền bạc cho các quảng cáo xây
+        Pred: Công ty chỉì trả tiền bạc cho các quảng cáo xây
+
+   542. Sample   1746 | CharErr:   1
+        File: image-000001771
+        GT:   dựng hình ảnh công ty
+        Pred: dựng hình ánh công ty
+
+   543. Sample   1749 | CharErr:   1
+        File: image-000001774
+        GT:   better" (hãy cùng làm cuộc sống tốt đẹp hơn)
+        Pred: better" hãy cùng làm cuộc sống tốt đẹp hơn)
+
+   544. Sample   1750 | CharErr:   5
+        File: image-000001775
+        GT:   Ở Anh, chương trình "Every little bit helps" của
+        Pred: Ở Anh, chương trình {very litil bit-helps" của
+
+   545. Sample   1760 | CharErr:   1
+        File: image-000001785
+        GT:   từ điển, báo chí
+        Pred: từ điển, báo chỉ
+
+   546. Sample   1764 | CharErr:   1
+        File: image-000001789
+        GT:   "Trong nhà máy, chúng tôi làm ra mỹ phẩm
+        Pred: "Trong nhà máy, chúng tới làm ra mỹ phẩm
+
+   547. Sample   1765 | CharErr:   1
+        File: image-000001790
+        GT:   trong cửa hiệu, chúng tôi bán sự hy vọng"
+        Pred: trong của hiệu, chúng tôi bán sự hy vọng"
+
+   548. Sample   1770 | CharErr:   8
+        File: image-000001795
+        GT:   "Bạn đừng để bạn lái xe say xỉn" (Friends don't
+        Pred: Bạn đừng để bạn lái xe say xin"- KFrionds đon(
+
+   549. Sample   1771 | CharErr:   6
+        File: image-000001796
+        GT:   let friends drive drunk) hay như "Một trí óc là
+        Pred: letfriends drive drunk) hay như " Một tri trơ là
+
+   550. Sample   1772 | CharErr:   1
+        File: image-000001797
+        GT:   một sản phẩm tồi tệ khi bị bỏ phí"
+        Pred: một sản phẩm tồi tệ khi bị bi phí"
+
+   551. Sample   1773 | CharErr:   3
+        File: image-000001798
+        GT:   Marketing hiện đại chú trọng vào việc thỏa mãn nhu
+        Pred: Markiting hiện đại chú trong vào việc thỏa mãn như
+
+   552. Sample   1777 | CharErr:   2
+        File: image-000001802
+        GT:   của các khách hàng tiềm năng sau đó mới đi vào sản
+        Pred: của các khách hàng tiềm nặng sau đó mới đó vào sản
+
+   553. Sample   1778 | CharErr:   2
+        File: image-000001803
+        GT:   xuất ra sản phẩm hàng hóa hoặc tạo ra dịch vụ
+        Pred: xuất ra sản phẩm hằng hóa hoặc tạo ra dịh vụ
+
+   554. Sample   1780 | CharErr:   4
+        File: image-000001805
+        GT:   lập dựa trên cơ sở khách hàng dùng một sản phẩm
+        Pred: lập dựa trên có số khách hàng đứng một sản phẩm
+
+   555. Sample   1781 | CharErr:  14
+        File: image-000001806
+        GT:   hay một dịch vụ nào đó chỉ khi họ có một nhu cầu
+        Pred: huy một dịch ra nào để khí khu sự sí một như vần
+
+   556. Sample   1786 | CharErr:   8
+        File: image-000001811
+        GT:   Các phương pháp marketing được hấp thụ bởi nhiều
+        Pred: Các phương phép mack tông đượn kấp thự bởi nhiền
+
+   557. Sample   1787 | CharErr:   1
+        File: image-000001812
+        GT:   ngành khoa học xã hội khác nhau
+        Pred: ngành khoa học xá hội khác nhau
+
+   558. Sample   1791 | CharErr:   1
+        File: image-000001816
+        GT:   Nghiên cứu thị trường tạo cơ sở vững chắc cho các
+        Pred: Nghiên cứu thị trường tạo cơ sở rững chắc cho các
+
+   559. Sample   1796 | CharErr:   4
+        File: image-000001821
+        GT:   Một kế hoạch marketing để đạt được thành công đòi
+        Pred: Một ké hoạch merkoting để đạt được thành công đói
+
+   560. Sample   1797 | CharErr:   1
+        File: image-000001822
+        GT:   hỏi sự kết hợp chiến lược và hiệu quả của 4 chữ P
+        Pred: hỏi sự kết hợp chiếu lược và hiệu quả của 4 chữ P
+
+   561. Sample   1798 | CharErr:  14
+        File: image-000001823
+        GT:   (Product, Place, Price, Promotion) - Sản phẩm,
+        Pred: Prodact, Puiên, Prifh {romoaon) + Sản phẩm
+
+   562. Sample   1800 | CharErr:   2
+        File: image-000001825
+        GT:   Quản lý marketing là một ngành ứng dụng của tiến
+        Pred: Quản lý marheting là một ngành ứng dụng của tiền
+
+   563. Sample   1802 | CharErr:   1
+        File: image-000001827
+        GT:   của nhiều hoạt động kinh tế, nhưng nói một cách cơ
+        Pred: của nhiều hoạt động kinh tế, nhưng nói một cách có
+
+   564. Sample   1804 | CharErr:   1
+        File: image-000001829
+        GT:   bán đúng sản phẩm đến đúng thị trường đang cần nó,
+        Pred: bán đúng sảu phẩm đến đúng thị trường đang cần nó,
+
+   565. Sample   1807 | CharErr:  12
+        File: image-000001832
+        GT:   Marketing được hiểu như là các khuyến mãi trong
+        Pred: Marh tioy đóa hiểu như là vếu khuy ến mặi trong
+
+   566. Sample   1811 | CharErr:   1
+        File: image-000001836
+        GT:   khách hàng làm trọng tâm
+        Pred: khách hàng làm trong tâm
+
+   567. Sample   1812 | CharErr:   3
+        File: image-000001837
+        GT:   Các sản phẩm hàng hóa sẽ được phát triển để đáp
+        Pred: các sản phẩm hãng hóa sẽ được phát triển để đạp
+
+   568. Sample   1813 | CharErr:   3
+        File: image-000001838
+        GT:   ứng với mong mỏi của các nhóm khách hàng khác
+        Pred: vng với vong mới của các nhóm khách hàng khác
+
+   569. Sample   1814 | CharErr:   1
+        File: image-000001839
+        GT:   nhau, và ngay cả trong một vài trường hợp, chỉ một
+        Pred: nhau, và ngay cả trong một vài trường hợp, chà một
+
+   570. Sample   1819 | CharErr:   1
+        File: image-000001844
+        GT:   Sản phẩm gồm những thứ hữu hình có thể sờ mó được
+        Pred: Sản phẩm gồm những thứ hữu hình có thể sở mó được
+
+   571. Sample   1820 | CharErr:   5
+        File: image-000001845
+        GT:   (tangible) như là đèn, quạt, cửa
+        Pred: Elangibli) như là đến, quạt cửa
+
+   572. Sample   1821 | CharErr:   1
+        File: image-000001846
+        GT:   hoặc vô hình không sờ được (intangible) như là
+        Pred: hoặc vô hình không sở được (intangible) như là
+
+   573. Sample   1822 | CharErr:   1
+        File: image-000001847
+        GT:   dịch vụ
+        Pred: địch vụ
+
+   574. Sample   1823 | CharErr:   1
+        File: image-000001848
+        GT:   Diện mạo của sản phẩm marketing bao gồm các chi
+        Pred: Diện mạo của sản phẩm marketing bao gồm các chí
+
+   575. Sample   1825 | CharErr:   1
+        File: image-000001850
+        GT:   vụ chuyên biệt và làm cách nào nó có liên quan đến
+        Pred: vụ chuyên biệt và làm cách nào nổ có liên quan đến
+
+   576. Sample   1840 | CharErr:   1
+        File: image-000001865
+        GT:   mua hàng hay không, vị trí sản phẩm có thuận tiện
+        Pred: mua hàng hay không, vị trí sản phám có thuận tiện
+
+   577. Sample   1848 | CharErr:   1
+        File: image-000001873
+        GT:   Promotion (Chiêu thị)
+        Pred: Promotion (Chiêu thị),
+
+   578. Sample   1849 | CharErr:   3
+        File: image-000001874
+        GT:   Bao gồm cả quảng cáo, bán giá khuyến khích, làm
+        Pred: Bao gồm cả quảng cáo, bản gia khuyển khích, làm
+
+   579. Sample   1854 | CharErr:   1
+        File: image-000001879
+        GT:   Tất cả 4P trên đều phục vụ cho con người, people
+        Pred: Tất cả P trên đều phục vụ cho con người, people
+
+   580. Sample   1858 | CharErr:   1
+        File: image-000001883
+        GT:   gây dựng nên một kế hoạch marketing hoàn chỉnh
+        Pred: gây dựng nên một kế hoạch Marketing hoàn chỉnh
+
+   581. Sample   1859 | CharErr:   3
+        File: image-000001884
+        GT:   Mẫu 4Ps này có ứng dụng hiệu quả nhất khi
+        Pred: mẫu 4ps này có ứng dụng hiệu qua nhất khi
+
+   582. Sample   1860 | CharErr:   3
+        File: image-000001885
+        GT:   marketing cho các giá trị tiêu thụ hàng hóa thấp
+        Pred: Marketing cho các giá trị tiêu thụ hàng Hoa thấp
+
+   583. Sample   1864 | CharErr:   1
+        File: image-000001889
+        GT:   Bởi vì mỗi môi trường marketing khác nhau, có các
+        Pred: Bởi vì mồi môi trường marketing khác nhau, có các
+
+   584. Sample   1869 | CharErr:   1
+        File: image-000001894
+        GT:   có bản hợp đồng dài hạn mà cần rất nhiều yếu tố kỹ
+        Pred: có bản hợp đồng dài hạn mà cần rất nhiều yếu tố kỷ
+
+   585. Sample   1876 | CharErr:   5
+        File: image-000001901
+        GT:   (Joessey-Bass, 1988), Morgan đã chỉ ra những điểm
+        Pred: Jonssey -Bass, 1988), Mongan đã chỉ ra, những điểm
+
+   586. Sample   1889 | CharErr:   1
+        File: image-000001914
+        GT:   tâm đến các mối quan hệ lâu dài nhiều hơn là những
+        Pred: tầm đến các mối quan hệ lâu dài nhiều hơn là những
+
+   587. Sample   1890 | CharErr:   1
+        File: image-000001915
+        GT:   giao dịch đơn lẻ
+        Pred: giao dịch đơn lệ
+
+   588. Sample   1891 | CharErr:   1
+        File: image-000001916
+        GT:   Tiếp thị trong dịch vụ cần xem xét đến bản chất
+        Pred: Tiếp thị trọng dịch vụ cần xem xét đến bản chất
+
+   589. Sample   1893 | CharErr:   3
+        File: image-000001918
+        GT:   Một số các tác gia đề cấp đến 7 Ps (Seven Ps) cho
+        Pred: Một số các tác giả đe cấp đến 7 PS (Seven Ps) cho
+
+   590. Sample   1894 | CharErr:   1
+        File: image-000001919
+        GT:   tiếp thị trong dịch vụ
+        Pred: tiếp thị trong dịch vị
+
+   591. Sample   1895 | CharErr:   2
+        File: image-000001920
+        GT:   7 Ps liệt kê các yếu tố sau ngoài 4 yếu tố chính
+        Pred: 2 Pê liệt kê các yếu tố sau ngoài 4 yếu tố chính
+
+   592. Sample   1896 | CharErr:   1
+        File: image-000001921
+        GT:   trong 4P, các yếu tố bao gồm quy trình (process),
+        Pred: trong P, các yếu tố bao gồm quy trình (process),
+
+   593. Sample   1897 | CharErr:   1
+        File: image-000001922
+        GT:   bằng chứng hữu hình (physical evidence), và con
+        Pred: bằng chứng hữu hình (physical cvidence), và con
+
+   594. Sample   1905 | CharErr:   2
+        File: image-000001930
+        GT:   trò cực kỳ quan trọngthậm chí nhiều khi còn quan
+        Pred: trò cực kỳ quân trọngthậm chí nhiều khi còn quân
+
+   595. Sample   1906 | CharErr:   1
+        File: image-000001931
+        GT:   trọng hơn cả chính sản phẩm bên trong bao bì
+        Pred: trọng hơn cả chính sản phẩm bên trong bao bà
+
+   596. Sample   1908 | CharErr:   2
+        File: image-000001933
+        GT:   Tiếp thị liên kết (Affiliate Marketing)
+        Pred: Tiếp thị liên kết (A}fliate Marketing)
+
+   597. Sample   1910 | CharErr:   2
+        File: image-000001935
+        GT:   Tiếp thị mối quan hệ (Relationship marketing)
+        Pred: Tiếp thị mối quan hệ (RSationship marketing)
+
+   598. Sample   1913 | CharErr:   1
+        File: image-000001938
+        GT:   Kotler, Philip (2006)
+        Pred: Kitler, Philip (2006)
+
+   599. Sample   1918 | CharErr:   1
+        File: image-000001943
+        GT:   Điện ảnh Hoa Kỳ ra đời ngay từ cuối thế kỷ 19 và
+        Pred: Điện ánh Hoa Kỳ ra đời ngay từ cuối thế kỷ 19 và
+
+   600. Sample   1922 | CharErr:   1
+        File: image-000001947
+        GT:   Đôi khi người ta thường gọi điện ảnh Hoa Kỳ đơn
+        Pred: Đôi khí người ta thường gọi điện ảnh Hoa Kỳ đơn
+
+   601. Sample   1923 | CharErr:   2
+        File: image-000001948
+        GT:   giản là Hollywood (gọi theo địa danh Hollywood,
+        Pred: giản là Hollywood (gọi theo địa danh Hollyword
+
+   602. Sample   1928 | CharErr:   2
+        File: image-000001953
+        GT:   ngữ khái quát là phim Mỹ và thường được gọi gắn
+        Pred: ngữ khác quát là phim Mỹ và thường được gọi gần
+
+   603. Sample   1930 | CharErr:   3
+        File: image-000001955
+        GT:   phim hành động Mỹ, phim biệt kích Mỹ, phim kinh dị
+        Pred: phim hành động Mỹ, phim biết kích Mỹ, phin kinh dệ
+
+   604. Sample   1932 | CharErr:   3
+        File: image-000001957
+        GT:   Kỹ thuật điện ảnh ra đời
+        Pred: Kỹ thuật vhiện ảnh rụ đời
+
+   605. Sample   1934 | CharErr:   1
+        File: image-000001959
+        GT:   của kỹ thuật điện ảnh Mỹ là loạt hình chụp ngựa
+        Pred: của kỹ thuật điện ảnh Mỹ là loạt hình chạp ngựa
+
+   606. Sample   1935 | CharErr:   8
+        File: image-000001960
+        GT:   đang phi nước đại của Eadweard Muybridge thực hiện
+        Pred: đang phí nước đại của Euclwvard Muytri dge thực hiệu
+
+   607. Sample   1937 | CharErr:   1
+        File: image-000001962
+        GT:   ảnh thường chụp liên tục để tạo nên một chuỗi hình
+        Pred: Anh thường chụp liên tục để tạo nên một chuỗi hình
+
+   608. Sample   1942 | CharErr:   8
+        File: image-000001967
+        GT:   kể tới phát minh kinetoscope của Thomas Alva
+        Pred: kkể tới phát mich kinetsuope của homax Ara
+
+   609. Sample   1944 | CharErr:   1
+        File: image-000001969
+        GT:   trọng của phát minh này mà Edison đã để rơi vị trí
+        Pred: trọng của phát minh này mà Edisen đã để rơi vị trí
+
+   610. Sample   1949 | CharErr:   1
+        File: image-000001974
+        GT:   chương trình tạp kĩ trong các hội chợ ở Mỹ
+        Pred: chương trình tạp kĩ trong các hội chọ ở Mỹ
+
+   611. Sample   1951 | CharErr:   1
+        File: image-000001976
+        GT:   đầu tìm cách làm các bộ "phim" này trở nên đặc sắc
+        Pred: đầu tìm cách làm các bộ"phim" này trở nên đặc sắc
+
+   612. Sample   1957 | CharErr:   1
+        File: image-000001982
+        GT:   Porter
+        Pred: Portev
+
+   613. Sample   1961 | CharErr:   3
+        File: image-000001986
+        GT:   biển miền Tây nước Mỹ cùng với đội ngũ diễn viên
+        Pred: biến miền Tây nước Mỹ cũng với đội ngủ diễn viên
+
+   614. Sample   1962 | CharErr:   2
+        File: image-000001987
+        GT:   nổi tiếng của ông như Blanche Sweet, Lillian Gish,
+        Pred: nổi tiếng của ông như Blanche Sweet, Lillim Gish,
+
+   615. Sample   1963 | CharErr:   3
+        File: image-000001988
+        GT:   Mary Pickford và Lionel Barrymore với nhiệm vụ xây
+        Pred: Mary Piskford và Lionol Barymore với nhiệm vụ xây
+
+   616. Sample   1965 | CharErr:   2
+        File: image-000001990
+        GT:   Họ bắt đầu thực hiện các bộ phim ở một khu đất
+        Pred: Họ bắt đầu thực hiện các hộ phimở một khu đất
+
+   617. Sample   1966 | CharErr:   2
+        File: image-000001991
+        GT:   trống gần phố Georgia Street thuộc Los Angeles
+        Pred: Trống gần phổ Georgia Street thuộc Los Angeles
+
+   618. Sample   1968 | CharErr:   3
+        File: image-000001993
+        GT:   chuyển về một làng nhỏ cách Los Angeles vài dặm về
+        Pred: chuyển về một lăng nhỏ cách Lợs Angeles vài dảm về
+
+   619. Sample   1969 | CharErr:   2
+        File: image-000001994
+        GT:   phía Bắc, họ gọi khu đất mới này bằng cái tên
+        Pred: phía Bắc, họ gọi khủ đất mới này bang cái tên
+
+   620. Sample   1972 | CharErr:   1
+        File: image-000001997
+        GT:   Hollywood, In Old California, đã được đạo diễn
+        Pred: Hollywood In Old California, đã được đạo diễn
+
+   621. Sample   1973 | CharErr:   1
+        File: image-000001998
+        GT:   Griffith thực hiện
+        Pred: Guiffith thực hiện
+
+   622. Sample   1974 | CharErr:   1
+        File: image-000001999
+        GT:   Đến năm 1913, sau khi được nghe về vùng đất mới
+        Pred: Đến năm 1913, sau khi được nghề về vùng đất mới
+
+   623. Sample   1975 | CharErr:   1
+        File: image-000002000
+        GT:   tuyệt vời này, rất nhiều nhà làm phim đã rời bờ
+        Pred: tuyệt với này, rất nhiều nhà làm phim đã rời bờ
+
+   624. Sample   1976 | CharErr:   5
+        File: image-000002001
+        GT:   biển phía Đông đến đây để tránh phải trả khoản phí
+        Pred: biên phía Đông đến dây để tranh phải tra khoản phi
+
+   625. Sample   1978 | CharErr:   3
+        File: image-000002003
+        GT:   nắm giữ hầu hết các bằng phát minh quan trọng của
+        Pred: năm giữ hầu hết các bang phát mình quan trọng của
+
+   626. Sample   1979 | CharErr:   1
+        File: image-000002004
+        GT:   kỹ thuật điện ảnh lúc này
+        Pred: kỳ thuật điện ảnh lúc này
+
+   627. Sample   1981 | CharErr:   2
+        File: image-000002006
+        GT:   một vài thành phố có các xưởng phim nhưng vùng
+        Pred: một vải thành phố có các xưởng phím nhưng vùng
+
+   628. Sample   1983 | CharErr:   3
+        File: image-000002008
+        GT:   với nhiều cảnh đẹp, khí hậu ôn hòa, nhiều nắng
+        Pred: với nhiều cánh đẹp, khí hậu ổn hòa, nhiều nống
+
+   629. Sample   1987 | CharErr:   4
+        File: image-000002012
+        GT:   đầu đàn của điện ảnh Mỹ với bộ phim nổi tiếng
+        Pred: đầu đản của diện ánh Mỹ với bộ phim nói tiếng
+
+   630. Sample   1989 | CharErr:   1
+        File: image-000002014
+        GT:   Sự hình thành và phát triển của Hollywood gắn liền
+        Pred: Sự hình thành và phát triển của Hollywvod gắn liền
+
+   631. Sample   1990 | CharErr:   4
+        File: image-000002015
+        GT:   với những nhà kinh doanh và điện ảnh gốc Do Thái
+        Pred: với những nhà kính đoánh và điện ánh gốc Do Thái
+
+   632. Sample   1993 | CharErr:   2
+        File: image-000002018
+        GT:   rạp chuyên dụng để chiếu phim, các "nickelodeon"
+        Pred: rop chuyên dụng để chiếu phim, các "nickelodwon"
+
+   633. Sample   1994 | CharErr:   1
+        File: image-000002019
+        GT:   (lấy theo từ nickel - 5 xu, tiền vé thông dụng
+        Pred: (lấy theo từ nickel - 5 xe, tiền vé thông dụng
+
+   634. Sample   1995 | CharErr:   1
+        File: image-000002020
+        GT:   thời đó)
+        Pred: thời Đó)
+
+   635. Sample   1996 | CharErr:   1
+        File: image-000002021
+        GT:   Chính những người gốc Do Thái này đã thành lập các
+        Pred: Chính những người gốc D, Thái này đã thành lập các
+
+   636. Sample   1998 | CharErr:   1
+        File: image-000002023
+        GT:   Goldwyn và Louis B
+        Pred: Goldwyn và Louis (
+
+   637. Sample   2000 | CharErr:   3
+        File: image-000002025
+        GT:   Metro-Goldwyn-Mayer), Carl Laemmle (một trong
+        Pred: Metro-Goldvyn-Mazer), Cart Laemmle (một trong
+
+   638. Sample   2002 | CharErr:   3
+        File: image-000002027
+        GT:   Adolph Zukor (đồng sáng lập Paramount Pictures),
+        Pred: Adolph Zykor (đông sáng lập Paramount Picbures),
+
+   639. Sample   2003 | CharErr:   1
+        File: image-000002028
+        GT:   và Anh em Warner (Harry, Albert, Samuel và Jack,
+        Pred: và Anh em Warner (Harry, Albert, Samvel và Jack,
+
+   640. Sample   2005 | CharErr:   2
+        File: image-000002030
+        GT:   Cũng chính vì được thành lập bởi những người Do
+        Pred: Cùng chính vì được thành lập bởi những người D,
+
+   641. Sample   2009 | CharErr:   1
+        File: image-000002034
+        GT:   nước ngoài như ngôi sao điện ảnh người Thụy Điển
+        Pred: nước ngoài như ngôi sao điện ảnh người Thụy Điến
+
+   642. Sample   2011 | CharErr:   3
+        File: image-000002036
+        GT:   thời kì đầu hay nữ diễn viên đoạt giải Oscar người
+        Pred: thời kì đầu hay nữ diễn viên, đoạt giải Oscau /gười
+
+   643. Sample   2013 | CharErr:   2
+        File: image-000002038
+        GT:   Cuarón ở thời điểm hiện tại
+        Pred: Luaron ở thời điểm hiện tại
+
+   644. Sample   2014 | CharErr:   1
+        File: image-000002039
+        GT:   Đây chính là một trong các điểm mạnh nhất của
+        Pred: Đãy chính là một trong các điểm mạnh nhất của
+
+   645. Sample   2015 | CharErr:   6
+        File: image-000002040
+        GT:   Hollywood khi tính quốc tế cao tạo cho các bộ phim
+        Pred: Hutywoand khi tính quốc tế cao tạo cho các bộ phím
+
+   646. Sample   2020 | CharErr:   1
+        File: image-000002045
+        GT:   Thời kì phát triển và có ảnh hưởng đến xã hội nhất
+        Pred: Thời kê phát triển và có ảnh hưởng đến xã hội nhất
+
+   647. Sample   2021 | CharErr:   1
+        File: image-000002046
+        GT:   của Hollywood là từ cuối thập niên 1920 đến cuối
+        Pred: của Hollywood là từ cuối thập niên 1980 đến cuối
+
+   648. Sample   2026 | CharErr:   5
+        File: image-000002051
+        GT:   hút ngày càng nhiều khán giả và thực sự trở thành
+        Pred: hát ngày cùng nhiều khản giá và thực sự trợ thành
+
+   649. Sample   2030 | CharErr:   1
+        File: image-000002055
+        GT:   hoạt hình vốn là những đề tài ưa thích của dân Mỹ
+        Pred: hoạt hình vốn là những đồ tài ưa thích của dân Mỹ
+
+   650. Sample   2031 | CharErr:   1
+        File: image-000002056
+        GT:   Để đáp ứng nhu cầu của công chúng, hàng loạt rạp
+        Pred: Để đáp ứng nhu cầu của công chúng hàng loạt rạp
+
+   651. Sample   2033 | CharErr:   1
+        File: image-000002058
+        GT:   Để cạnh tranh nhau, các hãng phim lớn thường tạo
+        Pred: Để cạnh tranh nhau, các hàng phim lớn thường tạo
+
+   652. Sample   2035 | CharErr:   1
+        File: image-000002060
+        GT:   (điều không còn thấy rõ trong thời điểm hiện tại)
+        Pred: (điều không còn thấy rô trong thời điểm hiện tại)
+
+   653. Sample   2036 | CharErr:   2
+        File: image-000002061
+        GT:   với các đạo diễn và các ngôi sao được ký hợp đồng
+        Pred: với các đạo diễn và các ngôi sao được kỷ hợg đồng
+
+   654. Sample   2039 | CharErr:   3
+        File: image-000002064
+        GT:   việc cho Metro-Goldwyn-Mayer (MGM), nhà soạn nhạc
+        Pred: việc cho Metro GoldwynMayer (MGIM), nhà soạn nhạc
+
+   655. Sample   2042 | CharErr:   2
+        File: image-000002067
+        GT:   De Mille luôn được thực hiện tại Paramount
+        Pred: de Mille luôn được thực hiện tại PAramount
+
+   656. Sample   2045 | CharErr:   4
+        File: image-000002070
+        GT:   ký hợp đồng độc quyền với hãng còn "nhiều hơn cả
+        Pred: ký hợp đồng đối quyền với hàng còn"nhiều hơn cả
+
+   657. Sample   2047 | CharErr:   4
+        File: image-000002072
+        GT:   Nhiều nhà lịch sử điện ảnh cho rằng đây là thời kì
+        Pred: nhiều nha lịch sử điện Anh cho rằng đây là thời Kì
+
+   658. Sample   2048 | CharErr:   1
+        File: image-000002073
+        GT:   hoàng kim về chất lượng nghệ thuật của Hollywood
+        Pred: hoàng kim về chất lượng nghệ thuật của Hollywovd
+
+   659. Sample   2049 | CharErr:   1
+        File: image-000002074
+        GT:   khi rất nhiều bộ phim kinh điển được ra đời, rất
+        Pred: khi vất nhiều bộ phim kinh điển được ra đời, rất
+
+   660. Sample   2051 | CharErr:   1
+        File: image-000002076
+        GT:   sản xuất nên đôi khi các hãng phim cho phép các bộ
+        Pred: sản xuất nên đồi khi các hãng phim cho phép các bộ
+
+   661. Sample   2056 | CharErr:   1
+        File: image-000002081
+        GT:   tuổi Orson Welles thực hiện bộ phim đầu tiên của
+        Pred: tuổi Ouson Welles thực hiện bộ phim đầu tiên của
+
+   662. Sample   2058 | CharErr:   4
+        File: image-000002083
+        GT:   không đạt doanh thu cao, không giành nhiều Giải
+        Pred: không đạt đonnh thứ cáo, không giành nhiều Giải
+
+   663. Sample   2059 | CharErr:   3
+        File: image-000002084
+        GT:   Oscar nhưng sau này được coi là một trong những bộ
+        Pred: Ovar nhưng sau này được coi là một trong những bị
+
+   664. Sample   2060 | CharErr:   2
+        File: image-000002085
+        GT:   phim xuất sắc nhất trong lịch sử điện ảnh Hoa Kỳ
+        Pred: nhìm xuất sắc nhất trong lịch sử điện ảnh Hoa Kỳ
+
+   665. Sample   2061 | CharErr:   4
+        File: image-000002086
+        GT:   Chỉ trong một năm 1939, hàng loạt bộ phim sau này
+        Pred: Chỉ trong một năm 1974, hàng loạt bộ phím sợu này
+
+   666. Sample   2063 | CharErr:   3
+        File: image-000002088
+        GT:   of Oz, Cuốn theo chiều gió (Gone with the Wind),
+        Pred: of 03, Cuốn theo chiều gió (Gone, with the Wind),
+
+   667. Sample   2065 | CharErr:   1
+        File: image-000002090
+        GT:   Heights) và Ninotchka
+        Pred: Hoights) và Ninotchka
+
+   668. Sample   2067 | CharErr:   1
+        File: image-000002092
+        GT:   này có thể kể tới Casablanca (1941), It's a
+        Pred: này có thể kể tới Casablanea (1941), It's a
+
+   669. Sample   2068 | CharErr:   1
+        File: image-000002093
+        GT:   Wonderful Life (1946) hay bộ phim hoạt hình xuất
+        Pred: Wondenful Life (1946) hay bộ phim hoạt hình xuất
+
+   670. Sample   2069 | CharErr:   4
+        File: image-000002094
+        GT:   sắc Nàng Bạch Tuyết và bảy chú lùn (Snow White and
+        Pred: các Nùng Bạch Tuyết và bảy chủ lùn (Snow White and
+
+   671. Sample   2071 | CharErr:   1
+        File: image-000002096
+        GT:   Vì vậy thời kì hoàng kim của Hollywood còn có cái
+        Pred: Vì vậy thời kì hoàng kim của Hallywood còn có cái
+
+   672. Sample   2072 | CharErr:   1
+        File: image-000002097
+        GT:   tên khác là thời kì Hollywood kinh điển (Classical
+        Pred: tên khác là thời ki Hollywood kinh điển (Classical
+
+   673. Sample   2075 | CharErr:   1
+        File: image-000002100
+        GT:   đoạn Chiến tranh thế giới thứ hai, Hollywood đón
+        Pred: đoạn Chiến tranh thế giới thứ hai, Hollywood đôn
+
+   674. Sample   2076 | CharErr:   1
+        File: image-000002101
+        GT:   nhận một làn sóng các nhà điện ảnh tài năng của
+        Pred: nhận một làn sóng các nhà điện ánh tài năng của
+
+   675. Sample   2077 | CharErr:   3
+        File: image-000002102
+        GT:   châu Âu đến định cư và làm việc ở Mỹ để tránh
+        Pred: châu Âu đến định cự va làm viện ở Mỹ để tránh
+
+   676. Sample   2080 | CharErr:   3
+        File: image-000002105
+        GT:   Trong số này phải kể tới các đạo diễn Đức nổi
+        Pred: Trong số này phải kề tới các đạo điễn Đức nối
+
+   677. Sample   2086 | CharErr:   1
+        File: image-000002111
+        GT:   Ronald Colman, Charles Boyer, họ cùng các diễn
+        Pred: Ronald Colman, Charles Boyer, họ cũng các diễn
+
+   678. Sample   2087 | CharErr:   1
+        File: image-000002112
+        GT:   viên kịch nổi tiếng ở thành phố New York bị thu
+        Pred: viễn kịch nổi tiếng ở thành phố New York bị thu
+
+   679. Sample   2097 | CharErr:   1
+        File: image-000002122
+        GT:   là vụ kiện chống độc quyền đối với hãng Paramount
+        Pred: là vụ kiện chồng độc quyền đối với hãng Paramount
+
+   680. Sample   2099 | CharErr:   1
+        File: image-000002124
+        GT:   phép sở hữu các rạp chiếu bóng hoặc ký hợp đồng
+        Pred: phép sở hữu các rạp chiếu bóng hoặc kỳ hợp đồng
+
+   681. Sample   2100 | CharErr:   1
+        File: image-000002125
+        GT:   độc quyền với các ngôi sao điện ảnh hay các thành
+        Pred: độc quyền với các ngôi sao điện ánh hay các thành
+
+   682. Sample   2106 | CharErr:   1
+        File: image-000002131
+        GT:   bản sắc riêng của các hãng lớn như MGM, Paramount,
+        Pred: bản sắc riêng của các hàng lớn như MGM, Paramount,
+
+   683. Sample   2109 | CharErr:   1
+        File: image-000002134
+        GT:   cách giải trí rẻ tiền và tiện lợi hơn nhiều, đó là
+        Pred: cách giải trí rễ tiền và tiện lợi hơn nhiều, đó là
+
+   684. Sample   2110 | CharErr:   2
+        File: image-000002135
+        GT:   ngồi nhà xem truyền hình, hệ quả tất yếu là số
+        Pred: Ngôi nhà xem truyền hình, hệ quả tất yếu là số
+
+   685. Sample   2113 | CharErr:   1
+        File: image-000002138
+        GT:   Để đối phó với suy thoái, các hãng phim buộc phải
+        Pred: Để đối phó với suy thoái, các hàng phim buộc phải
+
+   686. Sample   2114 | CharErr:   1
+        File: image-000002139
+        GT:   thay đổi phong cách thực hiện các tác phẩm của
+        Pred: thay đối phong cách thực hiện các tác phẩm của
+
+   687. Sample   2117 | CharErr:   1
+        File: image-000002142
+        GT:   phát triển các bộ phim màu và các bộ phim khổ
+        Pred: phát triển các bộ phim màu và các bộ phim khó
+
+   688. Sample   2127 | CharErr:   1
+        File: image-000002152
+        GT:   đạo diễn Mỹ thuộc thế hệ Hollywood mới (New
+        Pred: đạo diễn Mỹ thuộc thế hệ Hollywond mới (New
+
+   689. Sample   2136 | CharErr:   4
+        File: image-000002161
+        GT:   Coppola cho ra đời Bố già (The Godfather, 1972)
+        Pred: Coppola cho ra đời Bổ giá (The Godfather, 172}
+
+   690. Sample   2138 | CharErr:   7
+        File: image-000002163
+        GT:   lịch sử Hollywood, Spielberg có Hàm cá mập (Jaws,
+        Pred: lịch sự Hollgvood, Spielberg có Hàm cá mạp Iaus,
+
+   691. Sample   2140 | CharErr:   3
+        File: image-000002165
+        GT:   tấn vào mùa hè, còn Lucas tung ra loạt phim Chiến
+        Pred: tấn vào mùa hề, củn Lucxs tung ra loạt phim Chiến
+
+   692. Sample   2143 | CharErr:   2
+        File: image-000002168
+        GT:   Bắt đầu từ thập niên 1970, các bộ phim Hollywood
+        Pred: Bất đầu từ thập niên 1970, các bộ phim Hollywoon
+
+   693. Sample   2144 | CharErr:   2
+        File: image-000002169
+        GT:   được phân chia thành hai hướng khá riêng biệt
+        Pred: được phân chia thành hai hưởng khả riêng biệt
+
+   694. Sample   2146 | CharErr:   2
+        File: image-000002171
+        GT:   lớn với dàn diễn viên nhiều sao, phim nhiều đại
+        Pred: lớn với dần diễn viễn nhiều sao, phim nhiều đại
+
+   695. Sample   2149 | CharErr:   3
+        File: image-000002174
+        GT:   Các bộ phim bom tấn đôi khi là những canh bạc của
+        Pred: Các bộ phim bom tần đồi khi là những cạnh bạc của
+
+   696. Sample   2151 | CharErr:   5
+        File: image-000002176
+        GT:   nhưng đôi khi cũng lại thất bại trong việc thu hút
+        Pred: nhưng đội khu cũng lại thất bai trong việc thu bệt
+
+   697. Sample   2156 | CharErr:   3
+        File: image-000002181
+        GT:   nghệ thuật như đạo diễn, diễn xuất và tỉ lệ rủi ro
+        Pred: nghệ thuật như đạo diễn, diễn xuất và tỉ lệ rúi nơ
+
+   698. Sample   2157 | CharErr:   1
+        File: image-000002182
+        GT:   cũng thấp hơn các bộ phim bom tấn vì ngân sách đầu
+        Pred: cũng thấp hơn các bộ phim bom tần vì ngân sách đầu
+
+   699. Sample   2160 | CharErr:   1
+        File: image-000002185
+        GT:   Thập niên 1980 và 1990 chứng kiến sự ra đời ồ ạt
+        Pred: Thập niên 1980 và 1990 chứng kiến sự ra đời ồ ụt
+
+   700. Sample   2161 | CharErr:   1
+        File: image-000002186
+        GT:   của các kĩ thuật lưu trữ thông tin như băng từ
+        Pred: của các kĩ thuật lưu trữ thông tin như bằng từ
+
+   701. Sample   2163 | CharErr:   4
+        File: image-000002188
+        GT:   Với các kĩ thuật mới này, người ta có thể mua hoặc
+        Pred: Sội các hẽ thuật mới này, người ta có thể mua hoặc
+
+   702. Sample   2166 | CharErr:   2
+        File: image-000002191
+        GT:   Vì thế thị trường phim tại nhà đang ngày càng được
+        Pred: Vì thế thị trường phina tại nhà đang ngày càng được
+
+   703. Sample   2168 | CharErr:   2
+        File: image-000002193
+        GT:   nhuận lớn không kém gì lợi nhuận đem lại của các
+        Pred: nhuận lớn không kém gì lợi nhuận đem lại căn các
+
+   704. Sample   2171 | CharErr:   1
+        File: image-000002196
+        GT:   AMRO thì chỉ có 26% thu nhập của các hãng phim
+        Pred: AMRO thì chỉ có 26% thu nhập của các hàng phim
+
+   705. Sample   2172 | CharErr:   6
+        File: image-000002197
+        GT:   Hollywood đến từ tiền bán vé, 46% đến từ việc bán
+        Pred: Holywood đến từ tiền bắn về, 19% đến từ việc bản
+
+   706. Sample   2173 | CharErr:   1
+        File: image-000002198
+        GT:   và cho thuê băng đĩa và 28% đến từ truyền hình
+        Pred: và cho thuê băng địa và 28% đến từ truyền hình
+
+   707. Sample   2175 | CharErr:   2
+        File: image-000002200
+        GT:   Những bộ phim được sản xuất bởi những hãng phim
+        Pred: Những bộ phim được sản xuất bởl những hàng phim
+
+   708. Sample   2176 | CharErr:   3
+        File: image-000002201
+        GT:   nhỏ không nằm trong hệ thống studio của Hollywood
+        Pred: nhỏ không nằm trong hệ thống stuấo của Hollymood
+
+   709. Sample   2177 | CharErr:   2
+        File: image-000002202
+        GT:   mà đứng đầu là 5 hãng phim lớn nhất hiện thời (Big
+        Pred: mà đứng đầu là 5 hàng phim lớn nhất hiện thơi (Big
+
+   710. Sample   2179 | CharErr:   2
+        File: image-000002204
+        GT:   Pictures, Columbia Pictures, Paramount Pictures
+        Pred: picTures, Columbia Pictures, Paramount Pictures
+
+   711. Sample   2181 | CharErr:   1
+        File: image-000002206
+        GT:   nhiều bộ phim độc lập được thực hiện bởi các hãng
+        Pred: nhiều bộ phim độc lập được thực hiện bởi các hàng
+
+   712. Sample   2182 | CharErr:   3
+        File: image-000002207
+        GT:   phim nhỏ hơn với kinh phí nhỏ và thường không có
+        Pred: phim nhớ hơn với kính phi nhỏ và thường không có
+
+   713. Sample   2183 | CharErr:   1
+        File: image-000002208
+        GT:   các ngôi sao điện ảnh hàng đầu
+        Pred: các ngôi sao điện ánh hàng đầu
+
+   714. Sample   2186 | CharErr:   1
+        File: image-000002211
+        GT:   thường có những sáng tạo đột phát về sản xuất
+        Pred: Thường có những sáng tạo đột phát về sản xuất
+
+   715. Sample   2187 | CharErr:   1
+        File: image-000002212
+        GT:   Các bộ phim độc lập bắt đầu phổ biến vào cuối thập
+        Pred: các bộ phim độc lập bắt đầu phổ biến vào cuối thập
+
+   716. Sample   2188 | CharErr:   3
+        File: image-000002213
+        GT:   niên 1980 và đầu thập niên 1990 bên cạnh xu hướng
+        Pred: niện 1980 và đầu thập viên 1990 bản cạnh xu hướng
+
+   717. Sample   2191 | CharErr:   3
+        File: image-000002216
+        GT:   nổi lên với những tên tuổi như Spike Lee, Steven
+        Pred: nổi lớn với những tên tuối như Spike Lre, Steven
+
+   718. Sample   2194 | CharErr:   5
+        File: image-000002219
+        GT:   Thing, sex, lies, and videotape, Clerks
+        Pred: Thing, sex)lios, and oideotape, Clorks
+
+   719. Sample   2195 | CharErr:   1
+        File: image-000002220
+        GT:   và Reservoir Dogs được đánh giá rất cao vì đã có
+        Pred: và Reservoir Doys được đánh giá rất cao vì đã có
+
+   720. Sample   2197 | CharErr:   4
+        File: image-000002222
+        GT:   thường trong thực hiện của các bộ phim Hollywood
+        Pred: thường trong thực hiện cứa các bộ phảm Hellywoad
+
+   721. Sample   2199 | CharErr:   3
+        File: image-000002224
+        GT:   trên cũng tương đối thành công về thương mại và đã
+        Pred: tvên cũng tương đối thành công vì thường mại và đã
+
+   722. Sample   2202 | CharErr:   3
+        File: image-000002227
+        GT:   Hiện nay các hãng phim độc lập đang ngày càng có
+        Pred: Hiện này các hàng phim độc lập đẳng ngày càng có
+
+   723. Sample   2205 | CharErr:   1
+        File: image-000002230
+        GT:   lập các hãng phim độc lập để phát triển các bộ
+        Pred: lập các hãng phim độc lập đổ phát triển các bộ
+
+   724. Sample   2208 | CharErr:   2
+        File: image-000002233
+        GT:   Century Fox
+        Pred: Centuriy ox
+
+   725. Sample   2211 | CharErr:   3
+        File: image-000002236
+        GT:   phim nước ngoài vào thị trường Mỹ như Ngọa hổ tàng
+        Pred: phim nước ngoài vào thị trường Mỹ như Ngoa hồ tảng
+
+   726. Sample   2218 | CharErr:   7
+        File: image-000002243
+        GT:   Arnold Schwarenegger,Jet Li,Chuck Norris,Dolph
+        Pred: Arnold Schwarenegger Jet Luhuck NorvisOolph
+
+   727. Sample   2219 | CharErr:   3
+        File: image-000002244
+        GT:   Lungend,Jackie Chan,Cho Yun Fat,Donnie Yen,Lee
+        Pred: Lungend, Jackie Chan, Cho Yun Fat,Donnie Yen, Lee
+
+   728. Sample   2221 | CharErr:   4
+        File: image-000002246
+        GT:   Van Damme,Atonio Banderas,Chris Hemworth,Sean
+        Pred: Van Dawme Atonio Banderas, Chris Hemworth, Sean
+
+   729. Sample   2224 | CharErr:   3
+        File: image-000002249
+        GT:   Danh sách phim ăn khách nhất của điện ảnh Hoa Kỳ
+        Pred: Dánh sách phim ăn khách nhất của diện anh Hoa Kỳ
+
+   730. Sample   2225 | CharErr:   1
+        File: image-000002250
+        GT:   Danh sách phim đắt giá nhất của điện ảnh Hoa Kỳ
+        Pred: Danh sách phim đất giá nhất của điện ảnh Hoa Kỳ
+
+   731. Sample   2228 | CharErr:   1
+        File: image-000002253
+        GT:   Sự suy sụp của hệ thống hãng phim trong điện ảnh
+        Pred: Sự suy sụp của hệ thống hãng phim trong điện ánh
+
+   732. Sample   2230 | CharErr:   1
+        File: image-000002255
+        GT:   26 tháng 3 năm 2008
+        Pred: 26 tháng 3 năm 2018
+
+   733. Sample   2232 | CharErr:   1
+        File: image-000002257
+        GT:   Anime, [a
+        Pred: Anime, a
+
+   734. Sample   2233 | CharErr:   2
+        File: image-000002258
+        GT:   me] ) là thuật ngữ tiếng Nhật mô tả các loại hoạt
+        Pred: mef) là thuật ngữ tiếng Nhật mô tả các loại hoạt
+
+   735. Sample   2235 | CharErr:   1
+        File: image-000002260
+        GT:   hoặc có sự gắn kết mật thiết với Nhật Bản
+        Pred: hoặc có sự gắn kết mặt thiết với Nhật Bản
+
+   736. Sample   2240 | CharErr:   1
+        File: image-000002265
+        GT:   đồ họa tràn đầy màu sắc, các nhân vật sống động và
+        Pred: đồ họa tràn đầy màu sắc, các nhận vật sống động và
+
+   737. Sample   2241 | CharErr:   1
+        File: image-000002266
+        GT:   những chủ đề tuyệt vời
+        Pred: những chủ đề tuyệt với
+
+   738. Sample   2244 | CharErr:   3
+        File: image-000002269
+        GT:   Bản kể từ đó vẫn tiếp tục tăng đều đặn
+        Pred: Bản kể từ đó vẫn tiếp tục tông, đều đận
+
+   739. Sample   2246 | CharErr:   4
+        File: image-000002271
+        GT:   trong những năm 1960 với các tác phẩm của Tezuka
+        Pred: trong những năm 1960 với các tác phẩm của Trsnha
+
+   740. Sample   2249 | CharErr:   3
+        File: image-000002274
+        GT:   thành một lượng lớn khán giả người Nhật và quốc tế
+        Pred: thành một lượng lớn khảu giá người Nhật và quốc tế
+
+   741. Sample   2253 | CharErr:   1
+        File: image-000002278
+        GT:   Nó được phân loại thành nhiều thể loại hướng đến
+        Pred: Nó được phân loại thành nhiều thế loại hướng đến
+
+   742. Sample   2256 | CharErr:   1
+        File: image-000002281
+        GT:   Anime là một phương tiện đa dạng kết hợp kết hợp
+        Pred: Auime là một phương tiện đa dạng kết hợp kết hợp
+
+   743. Sample   2257 | CharErr:   1
+        File: image-000002282
+        GT:   phương pháp sản xuất đặc biệt thích ứng cùng công
+        Pred: phương pháp sản xuất đặc biệt thích ứng cũng công
+
+   744. Sample   2260 | CharErr:   1
+        File: image-000002285
+        GT:   thức mô tả nhân vật, kỹ thuật dựng phim, trí tưởng
+        Pred: thức mô tả nhân vật, kỹ thuật dựng phim, trí tương
+
+   745. Sample   2262 | CharErr:   1
+        File: image-000002287
+        GT:   So với hoạt hình phương tây, sản xuất anime thường
+        Pred: 8o với hoạt hình phương tây, sản xuất anime thường
+
+   746. Sample   2267 | CharErr:   1
+        File: image-000002292
+        GT:   đặc trưng những đôi mắt to và có hồn
+        Pred: đặc trưng những đói mắt to và có hồn
+
+   747. Sample   2269 | CharErr:   3
+        File: image-000002294
+        GT:   khoảng 662 xưởng phim hoạt hình trong đó có một số
+        Pred: khoảng E6,2 cưởng phim hoạt hình trong đó có một số
+
+   748. Sample   2270 | CharErr:   2
+        File: image-000002295
+        GT:   những cái tên nổi tiếng trong ngành như Kyoto
+        Pred: những cải tên nổi tiếng trong ngành như KyotO
+
+   749. Sample   2271 | CharErr:   5
+        File: image-000002296
+        GT:   Animation, Ghibi, Toei Animation hay A-1 Pictures
+        Pred: Animation, Chiaki, Toới Animation hay A-1 Pctures
+
+   750. Sample   2274 | CharErr:   1
+        File: image-000002299
+        GT:   thị phần khá lớn doanh thu băng đĩa tại quốc gia
+        Pred: thị phần khá lớn aoanh thu băng đĩa tại quốc gia
+
+   751. Sample   2276 | CharErr:   1
+        File: image-000002301
+        GT:   đến nhiều phim hoạt hình không phải của người Nhật
+        Pred: đến nhiều phim hoạt hình không phải của người, Nhật
+
+   752. Sample   2279 | CharErr:   3
+        File: image-000002304
+        GT:   từ anime hơn là anime đúng nghĩa
+        Pred: từ anime hơn là auima đồng nghĩa
+
+   753. Sample   2283 | CharErr:   2
+        File: image-000002308
+        GT:   trưng bao gồm các thể loại được xây dựng trong
+        Pred: Trưng bao gồm các thể loại được xây dựng tróng
+
+   754. Sample   2287 | CharErr:   2
+        File: image-000002312
+        GT:   một thuật ngữ cây dù để đề cập đến tất cả các dạng
+        Pred: một thuật ngờ cây dù để đề vập đến tất cả các dạng
+
+   755. Sample   2289 | CharErr:   2
+        File: image-000002314
+        GT:   Nhưng trong tiếng Anh, anime (/nme/) được dùng
+        Pred: Nhưng trong tiếng Anh, anime (nme) được dùng
+
+   756. Sample   2291 | CharErr:   1
+        File: image-000002316
+        GT:   hoặc giải trí truyền hình theo phong cách Nhật
+        Pred: hoặc giải Trí truyền hình theo phong cách Nhật
+
+   757. Sample   2294 | CharErr:   2
+        File: image-000002319
+        GT:   Từ nguyên học của từ "anime" đã gây ra nhiều tranh
+        Pred: từ nguyên học của từ "Anime" đã gây ra nhiều tranh
+
+   758. Sample   2296 | CharErr:   2
+        File: image-000002321
+        GT:   được viết bằng chữ katakana dưới dạng (animshon,
+        Pred: được viết bằng chữ Katakana dưới dạng (Animshon,
+
+   759. Sample   2297 | CharErr:   1
+        File: image-000002322
+        GT:   phát âm là [animeo]) và là (anime) trong cách viết
+        Pred: phát âm là (animeo]) và là (anime) trong cách viết
+
+   760. Sample   2302 | CharErr:   2
+        File: image-000002327
+        GT:   là không xác thực bắt nguồn từ sự phổ biến truyền
+        Pred: là không vác thực bất nguồn từ sự phổ biến truyền
+
+   761. Sample   2308 | CharErr:   4
+        File: image-000002333
+        GT:   (Ví dụ "Do you watch anime
+        Pred: (ví dụ "Do You Watch Anime
+
+   762. Sample   2309 | CharErr:   3
+        File: image-000002334
+        GT:   (Bạn đã xem anime chưa
+        Pred: (Bạn đã đếm ánime chưa
+
+   763. Sample   2313 | CharErr:   1
+        File: image-000002338
+        GT:   Japanimation là thuật ngữ được dùng phổ biến trong
+        Pred: Iapanimation là thuật ngữ được dùng phổ biến trong
+
+   764. Sample   2316 | CharErr:   2
+        File: image-000002341
+        GT:   Còn trong hiện tại, thuật ngữ này chỉ xuất hiện
+        Pred: Lản trong hiện tại, thuật ngữ này chỉ xuất hiện
+
+   765. Sample   2320 | CharErr:   1
+        File: image-000002345
+        GT:   vào năm 1987, khi Miyazaki Hayao, nhà đồng sáng
+        Pred: vào năm 1987, khi Miyazaki Hayao, nhà đông sáng
+
+   766. Sample   2324 | CharErr:   1
+        File: image-000002349
+        GT:   Ông đã đặt ngang hàng sự hoang tàn đó với các họa
+        Pred: Ông đã đặt ngang hàng sự hoang tán đó với các họa
+
+   767. Sample   2326 | CharErr:   3
+        File: image-000002351
+        GT:   quá chủ nghĩa biểu hiện được sản xuất hàng loạt,
+        Pred: quá chủ nghĩa biểu hiện được sản xuất hàng loal
+
+   768. Sample   2327 | CharErr:   1
+        File: image-000002352
+        GT:   dựa vào một biểu tượng học cố định của biểu cảm
+        Pred: dựa vào một biểu rượng học cố định của biểu cảm
+
+   769. Sample   2329 | CharErr:   1
+        File: image-000002354
+        GT:   dài và phóng đại quá mức nhưng lại thiếu đi chiều
+        Pred: dài và phòng đại quá mức nhưng lại thiếu đi chiều
+
+   770. Sample   2332 | CharErr:   1
+        File: image-000002357
+        GT:   Giáo sư Marc Yamada định nghĩa hoạt hình là "một
+        Pred: Giáo sự Marc Yamada định nghĩa hoạt hình là "một
+
+   771. Sample   2336 | CharErr:   1
+        File: image-000002361
+        GT:   nghệ trong suốt 100 năm qua
+        Pred: nghị trong suốt 100 năm qua
+
+   772. Sample   2337 | CharErr:   1
+        File: image-000002362
+        GT:   ngược lại, anime là một phong cách hoạt hình đặc
+        Pred: ngược lại, enime là một phong cách hoạt hình đặc
+
+   773. Sample   2338 | CharErr:   1
+        File: image-000002363
+        GT:   trưng, hoàn toàn bị ảnh hưởng bởi "tiếp thị và
+        Pred: trung, hoàn toàn bị ảnh hưởng bởi "tiếp thị và
+
+   774. Sample   2339 | CharErr:   1
+        File: image-000002364
+        GT:   buôn bán nước ngoài, một sự thay đổi dựa vào người
+        Pred: buôn bản nước ngoài, một sự thay đổi dựa vào người
+
+   775. Sample   2340 | CharErr:   2
+        File: image-000002365
+        GT:   hâm mộ và những thành tựu công nghệ tại Nhật Bản"
+        Pred: hám mộ và những thành tưu công nghệ tại Nhật Bản"
+
+   776. Sample   2346 | CharErr:   4
+        File: image-000002371
+        GT:   nối giữa những người hâm mộ với các nhà sáng tạo
+        Pred: nói giữa những người hôm mộ với các nhà sáng lạa
+
+   777. Sample   2347 | CharErr:   1
+        File: image-000002372
+        GT:   anime
+        Pred: onime
+
+   778. Sample   2352 | CharErr:   1
+        File: image-000002377
+        GT:   mại vào năm 1917
+        Pred: mại vào năm 1911
+
+   779. Sample   2354 | CharErr:   1
+        File: image-000002379
+        GT:   yêu cầu phối nhạc trước khi thêm phần âm thanh và
+        Pred: yêu cầu phối nhạc trước khi thêm phần ẩm thanh và
+
+   780. Sample   2356 | CharErr:   1
+        File: image-000002381
+        GT:   Vào ngày 14 tháng 7 năm 1958, Nippon TV đã phát
+        Pred: Vào ngày 19 tháng 7 năm 1958, Nippon TV đã phát
+
+   781. Sample   2357 | CharErr:   1
+        File: image-000002382
+        GT:   sóng Mogura no Abanchru với phiên bản vừa là phim
+        Pred: sóng Mogura no Abanchru với phiến bản vừa là phim
+
+   782. Sample   2363 | CharErr:   2
+        File: image-000002388
+        GT:   Các tác phẩm đã được phát hành trong một định dạng
+        Pred: Các tác phiẩm đã được phát hành trong một định dụng
+
+   783. Sample   2365 | CharErr:   1
+        File: image-000002390
+        GT:   animation" (OVA) hoặc "original video animation"
+        Pred: animation" (OVA) hoặc "original vides animation"
+
+   784. Sample   2367 | CharErr:   1
+        File: image-000002392
+        GT:   và thường không phát hành tại rạp chiếu phim hoặc
+        Pred: và" thường không phát hành tại rạp chiếu phim hoặc
+
+   785. Sample   2370 | CharErr:   2
+        File: image-000002395
+        GT:   Sự xuất hiện của internet đã khiến một số họa sĩ
+        Pred: Sự xuất hiện của internet đã khiến một số họa tỉ
+
+   786. Sample   2379 | CharErr:   3
+        File: image-000002404
+        GT:   Các định dạng VHS và đĩa lade đã bị định dạng DVD
+        Pred: Các định dạng (VFS và đĩa cade đã bị định dạng DVD
+
+   787. Sample   2380 | CharErr:   3
+        File: image-000002405
+        GT:   vượt qua nhờ cung cấp nhiều ưu điểm độc đáo, bao
+        Pred: vượt qua nhớ cung cấp nhiều ưụ điểm độc đảo, bao
+
+   788. Sample   2381 | CharErr:   1
+        File: image-000002406
+        GT:   gồm nhiều phụ đề tích hợp và nhiều kênh thoại lồng
+        Pred: gồm nhiều phụ để tích hợp và nhiều kênh thoại lồng
+
+   789. Sample   2383 | CharErr:   1
+        File: image-000002408
+        GT:   Định dạng DVD cũng có những hạn chế trong sử dụng
+        Pred: Định dụng DVD cũng có những hạn chế trong sử dụng
+
+   790. Sample   2385 | CharErr:   1
+        File: image-000002410
+        GT:   để giải quyết việc cấp phép, các vấn đề vi phạm
+        Pred: để giải quyết việc cấp phép, các vấn đề vì phạm
+
+   791. Sample   2388 | CharErr:   1
+        File: image-000002413
+        GT:   Định dạng Video CD (VCD) rất phổ biến tại Hồng
+        Pred: Định dạng Video CD (VD) rất phổ biến tại Hồng
+
+   792. Sample   2389 | CharErr:   2
+        File: image-000002414
+        GT:   Kông và Đài Loan, nhưng chỉ là một định dạng ít
+        Pred: Kông và Đài Loan, nhưng chỉ là một định dạng ử
+
+   793. Sample   2406 | CharErr:   3
+        File: image-000002431
+        GT:   Jun'ichi là bộ phim còn được lưu trữ lâu nhất, đó
+        Pred: Iunichi là bộ phim còn được lưu trữ lâu nhất, đã
+
+   794. Sample   2407 | CharErr:   1
+        File: image-000002432
+        GT:   là một clip dài 2 phút mô tả một samurai đang thử
+        Pred: là một clip dài 2 phút mô tả một samurai đang thể
+
+   795. Sample   2410 | CharErr:  13
+        File: image-000002435
+        GT:   Đại thảm họa động đất Kant 1923 dẫn đến sự tàn phá
+        Pred: SĐai thảm hoa động đất Hanies có cận đến sự tân phá
+
+   796. Sample   2413 | CharErr:   1
+        File: image-000002438
+        GT:   do đó làm hủy hoại hầu hết các tác phẩm đầu tiên
+        Pred: do đó làm hủy hoai hầu hết các tác phẩm đầu tiên
+
+   797. Sample   2415 | CharErr:   1
+        File: image-000002440
+        GT:   tại Nhật Bản như một hình thức thay thế cho ngành
+        Pred: tại Nhật Bản như một lhình thức thay thế cho ngành
+
+   798. Sample   2419 | CharErr:   8
+        File: image-000002444
+        GT:   fuji Nobur và Murata Yasuji vẫn tiếp tục làm hoạt
+        Pred: lusi Nobur và Murala, Yasup vẫn tiếp tực làm hoặt
+
+   799. Sample   2420 | CharErr:   3
+        File: image-000002445
+        GT:   hình cắt dán có giá thành rẻ hơn hoạt hình cel
+        Pred: hình cắt dân có giá thành rề hơn hoạt hình cơl
+
+   800. Sample   2421 | CharErr:   1
+        File: image-000002446
+        GT:   Các tác giả khác như Masaoka Kenz và Seo Mitsuyo
+        Pred: Các tác giả khác như Masaoka Kenz và Seo Mitsuzo
+
+   801. Sample   2422 | CharErr:   1
+        File: image-000002447
+        GT:   đã tạo ra không ít những bước tiến lớn trong kỹ
+        Pred: đã tạo ra không ít những bước tiến lớn trong kỷ
+
+   802. Sample   2423 | CharErr:   4
+        File: image-000002448
+        GT:   thuật hoạt hình, họ được hưởng lợi từ sự bảo trợ
+        Pred: thuật hoạt hình, hở đượn kưởng lời từ sự bảo trợ
+
+   803. Sample   2424 | CharErr:   1
+        File: image-000002449
+        GT:   của chính phủ khi chính các họa sĩ diễn hoạt được
+        Pred: của chính phủ khí chính các họa sĩ diễn hoạt được
+
+   804. Sample   2425 | CharErr:   1
+        File: image-000002450
+        GT:   thuê để sản xuất những bộ phim ngắn mang tính chất
+        Pred: thuê để sản xuất những bộ phẩm ngắn mang tính chất
+
+   805. Sample   2427 | CharErr:   2
+        File: image-000002452
+        GT:   Anime phim nói đầu tiên là Chikara to Onna no Yo
+        Pred: Anime phim nói đầu tiên là Chikara to Onne no Ýo
+
+   806. Sample   2433 | CharErr:   7
+        File: image-000002458
+        GT:   Umi no Shinpei, được Seo đạo diễn vào năm 1944
+        Pred: Uvi no Sthinav, được Scử đạo diễn vào năm 1944
+
+   807. Sample   2434 | CharErr:   4
+        File: image-000002459
+        GT:   cùng với sự tài trợ từ Hải quân Đế quốc Nhật Bản
+        Pred: cùng với sự tài trợ tự Hải quân Đế quốcNhật dần
+
+   808. Sample   2435 | CharErr:   3
+        File: image-000002460
+        GT:   Sự thành công từ phim dài Nàng Bạch Tuyết và bảy
+        Pred: Sự thành công từ phim dài Nâng Bạch (uyết và bày
+
+   809. Sample   2438 | CharErr:   4
+        File: image-000002463
+        GT:   Trong những năm 1960, họa sĩ manga kiêm họa sĩ
+        Pred: Trong những năm 1960, Họa sĩ Manga kiếm Họa sĩ
+
+   810. Sample   2439 | CharErr:   2
+        File: image-000002464
+        GT:   diễn hoạt Tezuka Osamu đã mô phỏng lại và giản
+        Pred: diễn hoạt (ozuka Osamu đã mô phỏng lại và giản
+
+   811. Sample   2441 | CharErr:   1
+        File: image-000002466
+        GT:   nhằm giảm bớt chi phí và giới hạn số khung hình
+        Pred: nhằm giảm bớt chí phí và giới hạn số khung hình
+
+   812. Sample   2444 | CharErr:   2
+        File: image-000002469
+        GT:   một lịch trình chặt chẽ cùng với đội ngũ hoạt họa
+        Pred: một lịch trình chặt chẽ cũng với đội ngữ hoạt họa
+
+   813. Sample   2449 | CharErr:  14
+        File: image-000002474
+        GT:   tiên là Otogi Manga Calendar, phát sóng từ năm
+        Pred: tuiên là Otruyi Munga Beulienđeáo, phát cóng từ năm
+
+   814. Sample   2450 | CharErr:   3
+        File: image-000002475
+        GT:   1961 đến năm 1964
+        Pred: 1907 đến năm 1944
+
+   815. Sample   2451 | CharErr:   1
+        File: image-000002476
+        GT:   Những năm 1970 cho thấy sự phát triển đột biến
+        Pred: Những năm 1970 cho thấy sự phát triển đột biển
+
+   816. Sample   2455 | CharErr:   1
+        File: image-000002480
+        GT:   Tác phẩm của Tezuka Osamu đã thu hút được sự chú ý
+        Pred: Tác phẩm của Tezaka Osamu đã thu hút được sự chú ý
+
+   817. Sample   2458 | CharErr:   1
+        File: image-000002483
+        GT:   Tác phẩm của Tezuka Osamu và những người tiên
+        Pred: Tác phẩm của Tezuka Osamu và những người tiền
+
+   818. Sample   2459 | CharErr:   2
+        File: image-000002484
+        GT:   phong khác trong lĩnh vực này đã truyền cảm hứng
+        Pred: phóng khác trong lĩnh vực này đã truyền cảm hùng
+
+   819. Sample   2464 | CharErr:   1
+        File: image-000002489
+        GT:   căn bản dựa trên hình dáng robot trong tác phẩm
+        Pred: cân bản dựa trên hình dáng robot trong tác phẩm
+
+   820. Sample   2465 | CharErr:   1
+        File: image-000002490
+        GT:   của Tezuka Osamu, rồi sau đó được Nagai Go cùng
+        Pred: của Tesuka Osamu, rồi sau đó được Nagai Go cùng
+
+   821. Sample   2467 | CharErr:   2
+        File: image-000002492
+        GT:   "Siêu Robot"
+        Pred: " Siêu Kobot"
+
+   822. Sample   2469 | CharErr:   1
+        File: image-000002494
+        GT:   cuối thập kỷ khi phát triển thành thể loại "Robot
+        Pred: cuối thập kỷ khí phát triển thành thể loại "Robot
+
+   823. Sample   2471 | CharErr:   2
+        File: image-000002496
+        GT:   Anime robot như loạt phim Gundam và Chjik ysai
+        Pred: Anime robot như loạt phim Gundam và Chiik yai
+
+   824. Sample   2473 | CharErr:   3
+        File: image-000002498
+        GT:   năm 1980, và thể loại anime robot tiếp tục là một
+        Pred: Năm 1980, và thể loại Anime Robot tiếp tục là một
+

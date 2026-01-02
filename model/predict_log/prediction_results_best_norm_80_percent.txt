@@ -1,0 +1,416 @@
+================================================================================
+PREDICTION RESULTS
+================================================================================
+Model: done_models/best_norm_80_percent.pth
+Test data: data_lmdb/test_set
+Total samples: 2475
+Correct predictions: 1651
+Accuracy: 66.71%
+Normalized Edit Distance: 0.9819
+Character Error Rate: 2.36%
+Word Error Rate: 33.29%
+Average inference time: 8.31 ms/image
+================================================================================
+
+SAMPLE PREDICTIONS (first 100):
+================================================================================
+   1. ✓ | File: image-000000001
+       GT:   " Bọn tôi dồn sức chuyển xác ra, giờ trong bãi chẳng còn ai. Phải hơn 10 người mới
+       Pred: " Bọn tôi dồn sức chuyển xác ra, giờ trong bãi chẳng còn ai. Phải hơn 10 người mới
+
+   2. ✗ | File: image-000000002
+       GT:   thì bị cáo không biết phải trả lời như thế nào ". Ngoài những khoản chi liên quan đến
+       Pred: thì bị cáo không biết phải tỉnhỗi như thế nào ". Ngoài những khoản chi liên quan đến
+
+   3. ✗ | File: image-000000003
+       GT:   để giảm 25% lượng xe tải vào TP. Ông thông tin : " Nhà nước chỉ cần hỗ trợ 30 tỉ đồng tiền
+       Pred: để giảm 25% lượng xe tải và TP. Ông thông tin : " Nhà nưới cảỉ cần hỗ tự 10 tỉ đồng tiền
+
+   4. ✗ | File: image-000000004
+       GT:   Phước Hương một năm làm ra gần 2.000 tấn nước mắm, cả chục hầm nuôi cá,
+       Pred: thước Hương một năm làm ra gần 2.000 đàn nước mắm, cả chục hầm nuôi cá
+
+   5. ✗ | File: image-000000005
+       GT:   đến TP.HCM sau cuộc hành trình ba ngày từ Malaysia qua Thái Lan, Campuchia
+       Pred: đến TPHCM sau cuộc hành tình va ngày từ Malaywia qua Thái Lan, Canjuchia
+
+   6. ✗ | File: image-000000006
+       GT:   nhận lại giấy CMND. Chị cầm tờ giấy đã bị thấm nước, hai mặt nilông bị bong,
+       Pred: nhận lại giây CMND Chị cầm tớ giấy đã bị thẩm nước, hai mặt nilông bị bong,
+
+   7. ✗ | File: image-000000007
+       GT:   phải có màu đỏ sậm thì lại ngả sang màu... đen cháy. Nhưng nhìn mâm cơm,
+       Pred: phải có màu đỏ sậm thì lại ngả sang màu... đen cháy. Nhưng nhìn mâm côm,
+
+   8. ✗ | File: image-000000008
+       GT:   quyết định trích từ ngân sách tỉnh hỗ trợ mỗi nạn nhân thiệt mạng 1 triệu đồng và 500.000
+       Pred: quyết định trích từ ngân sách tỉnh hỗ trợ mỗi nan nhân thiệt mạng 1 triệu đồng và 50.000
+
+   9. ✗ | File: image-000000009
+       GT:   Lúc này Khoán có mâu thuẫn, cãi vã với một số công nhân làm việc ở thủy
+       Pred: lúc này khoán có nâu thuần, cái vã với một số công nhân làm việc ở thủng
+
+  10. ✗ | File: image-000000010
+       GT:   Bình nói. Bí thư Thành ủy Nguyễn Minh Triết : " Anh là Phó Chủ tịch mà nói thế là
+       Pred: Bình nói. Bí thư thành ủy Nguyễn Minh Triết : " Anh là Phó Chủ tịch mà nói thể là
+
+  11. ✗ | File: image-000000011
+       GT:   Phải chăng đó là kết quả hoàn hảo trong công việc, sự chính xác đến từng chi tiết?
+       Pred: Phải chăng đó là kết quả hoàn hải trong công việc, sự chính xáo đến từng ci trên?
+
+  12. ✗ | File: image-000000012
+       GT:   không thực hiện thủ tục hành chính mà theo qui định đã đủ điều kiện để
+       Pred: không thực hiện thỏ tục hành chính mà theo qui định để đả điều hiện để
+
+  13. ✗ | File: image-000000013
+       GT:   giá sát sao của dư luận trong và ngoài nước. Điểm mới nổi bật thứ
+       Pred: giá sát sao của dư luân trung và ngùà nước. Điểm mới nổi bậi thứ
+
+  14. ✗ | File: image-000000014
+       GT:   Bán thuốc giá cao, Công ty Sanofi phải giải trình. Trao đổi với Tuổi
+       Pred: Bản thuốc giá cao, Công ty Sanofi phải giải trình. Trao đổi với Truổi
+
+  15. ✗ | File: image-000000016
+       GT:   thành công khi tặng mẹ " đoá hồng " của tình yêu. Một món quà ý nghĩa hơn cả
+       Pred: thành công khi tặng mẹ " đóá hồng " của tình yêu. Một món quà ý nghĩa hơn cả
+
+  16. ✗ | File: image-000000017
+       GT:   bố mẹ, dì tôi sẽ không lấy đó làm điều đau khổ đâu. Nếu sự thật xảy ra, mong các bạn
+       Pred: bở nc, dí tôi sẽ không kẳy đó làm điềm đau khổ đân. Nắu sự thật nảy ra, mong cácu bạo
+
+  17. ✗ | File: image-000000018
+       GT:   đi xe đạp, ngồi cố định một chỗ mới có nhiều cơ hội nhìn xuống
+       Pred: đã xe đạn, ngồi cố định một chỗ mới có nhiều cơ hội xuống
+
+  18. ✗ | File: image-000000019
+       GT:   ngày sau đó, chúng tôi theo những chiếc xe tải chở hàng vào Khu công nghiệp Biên
+       Pred: ngày sau đó, chúng tôi theo những chiếu xe tải chở hàng vào khu công nghiệp Biên
+
+  19. ✗ | File: image-000000020
+       GT:   " Nếu nhặt được, chúng tôi sẽ cất giữ ", ai cũng hồ hởi hứa như vậy. Tìm và trả.
+       Pred: " đếu nhặt được, chúng tôi sẽ cất giữ ", ai cũng hồ bởi hứa như vậy. Tàm và trả.
+
+  20. ✗ | File: image-000000021
+       GT:   cho UBND huyện Sông Cầu thực hiện. Sơ đồ qui hoạch được chính quyền sở tại
+       Pred: cho UBND huyện Sông Cầu thực hiện. Sơ đồ quí hoạch được, chính quyền số tại
+
+  21. ✗ | File: image-000000022
+       GT:   chịu. Và như thế đây sẽ là một câu chuyện đàng hoàng về những con người
+       Pred: chựu. Vó như thế g đây sẽ là minh câu chuyn đông hoàng và những con người
+
+  22. ✗ | File: image-000000023
+       GT:   Có khí hậu biển là vùng nhiệt đới tạo điều kiện cho sinh vật biển phát
+       Pred: có khí hậu biển là nhiệt đới tạo điều Liện cho sinh vật biển phải
+
+  23. ✗ | File: image-000000024
+       GT:   cải tiến toàn diện nhằm cập nhật liên tục các thông tin phục vụ bà con.
+       Pred: cả tiến toàn diện nhầm cập nhật liên tục các thông tin phục cụi bà con,
+
+  24. ✗ | File: image-000000025
+       GT:   tinh thần của Bộ Chính trị, Bộ Ngoại giao sẽ phải có tham mưu và kiến
+       Pred: tinh thần của bộ chính trị, Bộ ngoài giao Sẽ phải cô tham mưu và tiến
+
+  25. ✓ | File: image-000000026
+       GT:   Được biết, hiện UBND TP đang chỉ đạo các cơ quan liên quan tập trung nhiều biện
+       Pred: Được biết, hiện UBND TP đang chỉ đạo các cơ quan liên quan tập trung nhiều biện
+
+  26. ✗ | File: image-000000027
+       GT:   " Có thể những người này đã làm được giấy tờ khác, nhưng biết đâu một
+       Pred: " Có thể những người này đã làm được giống từ khác, nhưng biết đầu một
+
+  27. ✗ | File: image-000000028
+       GT:   Chúng tôi được sự chăm sóc của trung tâm tư vấn, nhưng còn bao nhiêu
+       Pred: Chúng tôi được sự chăm sóc của trung tâm tư vẫn, nhưng còn bao nhiêu
+
+  28. ✗ | File: image-000000029
+       GT:   nghiệp & phát triển nông thôn) dự báo khu vực Tây Nguyên và Nam bộ có khả
+       Pred: nghiện và phát t riển nông thòn) dự bái khu Vực tây nguyện và Nam sộ có khả
+
+  29. ✗ | File: image-000000030
+       GT:   may mắn hơn những bạn bè khác hiện đang còn kẹt lại ở xứ người ".
+       Pred: may mắn hơn những bạn bè khác hiện đang còn bẹt lại ở xứ người ".
+
+  30. ✗ | File: image-000000031
+       GT:   của những ngày cũ cứ ào tới... Nước mắt và sự thảng thốt vẫn còn hiện rõ trên
+       Pred: của những ngày cũ cứ ào tới... Nước mắt và sự thảng thốt vẫn còn hện rõ trên
+
+  31. ✗ | File: image-000000032
+       GT:   Tám mặc quần đùi, cởi trần cùng thanh niên trai tráng lội bì bõm dưới
+       Pred: Tám mặc quần đùi, cói trần cùng thanh niên trai tráng lội bì bốm dưới
+
+  32. ✗ | File: image-000000033
+       GT:   kinh doanh lòng vòng làm nâng giá thuốc; lập ngân hàng dữ liệu giá thuốc
+       Pred: hinh doanh lãng vòng làm nâng giải thuốc, lập ngân hàng dữ hậu giá hước
+
+  33. ✗ | File: image-000000034
+       GT:   ở các nước trong khu vực) để có cơ sở quản lý giá; quản lý khâu
+       Pred: ở các nước trong khu vực) để có cơ sở quản lý giá; quán lý khâu
+
+  34. ✗ | File: image-000000035
+       GT:   thể kiểm soát hết được. Hiện có các nguồn thịt rừng từ
+       Pred: thể kiểm sóát hết được. Niện có các nguồn thịt rừng từ
+
+  35. ✗ | File: image-000000036
+       GT:   Dự báo nếu tiếp tục không mưa và nước mặn xâm nhập sâu sẽ
+       Pred: Bự báo nếu tiếp tục không mưa và nước mặn xâm nhập Sâu sẽ
+
+  36. ✓ | File: image-000000037
+       GT:   Tôi giở bản danh sách mà ông Quyền trao ra xem, thì ra trong số 19 người, chỉ
+       Pred: Tôi giở bản danh sách mà ông Quyền trao ra xem, thì ra trong số 19 người, chỉ
+
+  37. ✗ | File: image-000000038
+       GT:   Tám Nhiều đang thui con heo rừng bằng lửa của bình gas. Tám Nhiều nói :
+       Pred: Tám Nhiều đang thui eon heo rừng bằng lửa của bình gau. Tám Nhiều nói :
+
+  38. ✗ | File: image-000000039
+       GT:   nghị lực và quyết tâm, đã chiến thắng hoàn cảnh để theo đuổi ước mơ từ ngày thơ bé.
+       Pred: nghị lực và quyết tân, đã dhiền thẳng hoàn cảnh để theo đuổi ước mơ từ ngày thơ bé.
+
+  39. ✗ | File: image-000000040
+       GT:   hộ khẩu thường trú tại Hà Nội chứ không ai biết chính xác hắn làm nghề gì. Hắn thường
+       Pred: hộ khẩu thường trí tự Hà Nội chứ không ai biết chính xác hắn làm nghồ gì, Hăi thường
+
+  40. ✗ | File: image-000000041
+       GT:   vậy cũng có một số lượng người thiếu các giấy tờ hợp pháp. Chủ trương
+       Pred: cậy cũng có một số lượng người thiếu các giấy từ hợp phép. Chủ trương
+
+  41. ✗ | File: image-000000042
+       GT:   chính sách tạo thuận lợi cho bà con trong việc về thăm thân nhân, sở hữu nhà đất,
+       Pred: Chính sách tạo thuận lợi cho bà con trong việc về thìm thân nhân, sở hữu nhà đãi,
+
+  42. ✗ | File: image-000000043
+       GT:   Bán thuốc giá cao, Công ty Sanofi phải giải trình. Trao đổi với Tuổi
+       Pred: Bán thuốc giá cao, Công ty Sanogi phải giải trình Trao đổi với Tuổi
+
+  43. ✗ | File: image-000000044
+       GT:   các nhân viên của Khai Minh nói như vậy. Phi cho biết khi làm dự án về dịch vụ báo mất
+       Pred: các nhân viên của khai Minh nói như vậy. Phi cho biết khi làm dự án về dịch vụ báo mất
+
+  44. ✗ | File: image-000000045
+       GT:   hầm bắc để thực hiện những mét khoan " hữu nghị " cuối cùng trước khi hoàn thành sứ
+       Pred: hần bắc để thực hược những mút khoan " lữu nghị " cuối cùng trước khi hoàn thành sứ
+
+  45. ✗ | File: image-000000046
+       GT:   Anh khẳng định : " Trong vụ kiện này, tiền bạc đối với tôi
+       Pred: Anh khẳng định : " Trong vụ hiện này, tiền bạc đối với tôi
+
+  46. ✓ | File: image-000000047
+       GT:   công trình đường liên cảng A5 mấy năm trước đây, nhưng nay mới biết
+       Pred: công trình đường liên cảng A5 mấy năm trước đây, nhưng nay mới biết
+
+  47. ✗ | File: image-000000048
+       GT:   kinh doanh lòng vòng làm nâng giá thuốc; lập ngân hàng dữ liệu giá thuốc (giá thuốc cùng
+       Pred: kinh doanh lòng vòng làm râng giớá thuốc; lập ngân hàng dữ hiệu giá thuốc (giá thuốc cùng
+
+  48. ✓ | File: image-000000049
+       GT:   thông báo trả lại tiền sử dụng 350 ha đất đã cấp sổ đỏ ở các khu dân cư mới
+       Pred: thông báo trả lại tiền sử dụng 350 ha đất đã cấp sổ đỏ ở các khu dân cư mới
+
+  49. ✗ | File: image-000000050
+       GT:   Nhiệm vụ của chúng tôi mà. Anh ấy bình phục là tôt rồi ".
+       Pred: Nhiệm vụ của chúng tôi mà Anh ấy bình phục là tốt rối ".
+
+  50. ✗ | File: image-000000051
+       GT:   chở sắt cây dài cộng thêm một chiếc xe cơ giới). Ra tới Tazon, Bình Thuận, anh mới than :
+       Pred: chợ sắt dài cộng thêm một chiếc xe có giới). Ra tới Tazon, Bình Thuận, anh mỗi than :
+
+  51. ✗ | File: image-000000052
+       GT:   hai ở nghị quyết này là lần đầu tiên đã xác định rõ trách nhiệm của
+       Pred: hai ở nghi quyết này là lần đầu tiên đã xóc định rẽ trách nhiệm của
+
+  52. ✗ | File: image-000000053
+       GT:   ít kiềm chế được bản thân, còn người nhà họ vì xót cho
+       Pred: v& kiêm chế được bản thận, còn người nhà họ vì xóch cho
+
+  53. ✗ | File: image-000000054
+       GT:   bị trúng thực. Cả êkip bị gã say văng tục chửi thề không
+       Pred: bị trúng thực. Cả ehịp bị gã say văng tục chứi thề không
+
+  54. ✓ | File: image-000000055
+       GT:   thành lập hội đồng giám định xây dựng công trình này. Mới đây, cơ quan
+       Pred: thành lập hội đồng giám định xây dựng công trình này. Mới đây, cơ quan
+
+  55. ✓ | File: image-000000056
+       GT:   Ông còn vận động để người bạn thân là Trần Văn Trọng đang sống ở quận Bình Thạnh
+       Pred: Ông còn vận động để người bạn thân là Trần Văn Trọng đang sống ở quận Bình Thạnh
+
+  56. ✗ | File: image-000000057
+       GT:   bán buôn nhằm hạn chế kinh doanh lòng vòng làm nâng giá thuốc; lập
+       Pred: bá buôn nhằm hạn chế kinh doanh long vàng làm màng giá thuốc; lập
+
+  57. ✗ | File: image-000000058
+       GT:   lên cầu thang và đi vào bên trong phòng xử rất nhanh để tránh ống kính
+       Pred: lên cầu thang và đi vào biên trọng phòng sử rất nhanh để trách ống kính
+
+  58. ✗ | File: image-000000059
+       GT:   không có giấy tờ tùy thân. Chu Văn Thiệp (Lâm Xuân, Nghĩa Hoàn, Tân Kỳ,
+       Pred: hông có giấy tờ tuy thân. chu Văn Thiệp (Lâm Xuân, Nghĩa Hoàn Tần Ký,
+
+  59. ✗ | File: image-000000060
+       GT:   người phụ trách phẫu thuật giám định - cũng không cầm được xúc động : " Dù có
+       Pred: người phụ trách phẵi thuật gióm định - Cũng không cầm được xua tộng : " Dù có
+
+  60. ✗ | File: image-000000061
+       GT:   thân xác, cũng có thể tất cả đã hòa tan vào núi non sông nước của mảnh đất này.
+       Pred: thôa xác, cũng có thể tết củ đã hàn tưạn vào núữi nón ròng nướu của mỉnh đất nay.
+
+  61. ✓ | File: image-000000062
+       GT:   việc vận dụng hợp lý, không nhất thiết việc gì cũng phải báo cáo lên
+       Pred: việc vận dụng hợp lý, không nhất thiết việc gì cũng phải báo cáo lên
+
+  62. ✗ | File: image-000000063
+       GT:   đạo của cấp ủy Đảng theo phương châm hướng mạnh về cơ sở.
+       Pred: đạo của cấp Ủy Đảng theo phương châm hưởng mạnh về cơ sở
+
+  63. ✗ | File: image-000000064
+       GT:   đều mang đậm tính chuyên nghiệp. Có sới đá liền cả tuần như sới
+       Pred: đều mang đậm tính chuyên nghiệp. Có sới đá liền cả tuần như cới
+
+  64. ✗ | File: image-000000065
+       GT:   Trần Văn Nhật, giám đốc Trung tâm Y học dự phòng, kể thêm Trung tâm
+       Pred: Trồn Văi Nhật, gián đốc Trung tâm Y học dự phòng, hể thân Trung tâm
+
+  65. ✗ | File: image-000000066
+       GT:   quận, huyện (thay vì qui định như hiện nay, " ông bố " muốn làm điều này phải thông
+       Pred: quận, huyện (thay vì qui định như hiện nay, " ông bó " muốn làm điều này phải thông
+
+  66. ✓ | File: image-000000067
+       GT:   Vậy thì bạn hãy dành chút thời gian để lặng mình suy ngẫm.
+       Pred: Vậy thì bạn hãy dành chút thời gian để lặng mình suy ngẫm.
+
+  67. ✗ | File: image-000000068
+       GT:   cả bộ máy từ khâu này đến khâu kia lên đến TP đều chậm ". Ông Bình cho biết sắp tới
+       Pred: cả bộ máy vừ khân này đến Khâm kia lên đến TP đều chậm. " Ông Bình cho biết tếp tới
+
+  68. ✗ | File: image-000000069
+       GT:   m3 / ngày và dự kiến cấp nước trước ngày 30 - 4 - 2004. Bên cạnh đó TP cũng đang
+       Pred: v / ngày và dự kiến cấp nước trước ngày 30 - 4 - 2004. Bên cạnh đó TP cũng đang
+
+  69. ✗ | File: image-000000070
+       GT:   Thưa ông, một vấn đề được nhiều NVƠNN băn khoăn là tư cách pháp nhân
+       Pred: thưa ông, một vấn đề được nhiền NVƠNN băn khoăn là tư cách pháp, thân
+
+  70. ✗ | File: image-000000071
+       GT:   dâm tại khách sạn Ngọc Vân 2, tiếp tục điều tra làm rõ để xử lý hành vi phạm tội
+       Pred: dâm tại khách sau Ngọc Váu 2, tiếp tọc điều tra làm sổ để xử lý hành vi phạm tộ,
+
+  71. ✗ | File: image-000000072
+       GT:   nhận 6 văn bản dưới thời bộ trưởng Tạn PV) ", luật gia Trần Đình Triển
+       Pred: nhận b văn bản dưới thời bộ trưởng Tạn PV? ", luật gia Trần Đình Triển
+
+  72. ✓ | File: image-000000073
+       GT:   cho tổng công ty để đẩy nhanh hơn tốc độ cổ phần hóa.
+       Pred: cho tổng công ty để đẩy nhanh hơn tốc độ cổ phần hóa.
+
+  73. ✗ | File: image-000000074
+       GT:   lái xe, một bác sĩ (BS), hai điều dưỡng viên (ĐDV) tức tốc lên xe.
+       Pred: lái xe, một bác sẽ (BS), hai điều lường viên (ĐDV) tức tốc lên xe.
+
+  74. ✗ | File: image-000000075
+       GT:   dâm, cùng gần 3.200 đối tượng chủ chứa, gần 1.100 môi giới mại dâm và 7.000 tiếp
+       Pred: dâm, công gần 2200 đối tượng chủ chưa, gản 1.00 môi giới mại dâm và 7.00 tiếp
+
+  75. ✗ | File: image-000000076
+       GT:   BS Hà vừa chẩn đoán bệnh vừa an ủi và động viên tinh thần. ĐDV Kim
+       Pred: Bo Hà vừa chắn đoán bệnh cừa an ủi và động vân tinh thần, ĐDV Kim
+
+  76. ✗ | File: image-000000077
+       GT:   " Hương rừng " trong thành phố! Đêm 2 - 11, chúng tôi tìm đến Vương Tửu quán
+       Pred: " Hương rừng " trong thành phố : Đêm 2 - 11, chúng tôi tìm đến Vương Tửu quán
+
+  77. ✗ | File: image-000000078
+       GT:   tử biệt sinh ly đầy những đoạn trường này nhưng vẫn buồn bã, vẫn đầy não nề thương cảm
+       Pred: tử biệt sinh ly đầy những đoan trường này nhưng vẫn buồn bã, vấn đầy não nề thương cảm
+
+  78. ✓ | File: image-000000079
+       GT:   năm năm trong nghề săn chim cũng cho rằng mỗi dịp chim về
+       Pred: năm năm trong nghề săn chim cũng cho rằng mỗi dịp chim về
+
+  79. ✗ | File: image-000000080
+       GT:   cộng đồng và nhất là bảo vệ quyền lợi của cộng đồng người Việt tại nước sở
+       Pred: cộng đồng và nhất là bảo về quyền lợi của công đồng người viực tại nước tự
+
+  80. ✗ | File: image-000000081
+       GT:   có chiến dịch nên không dám ghi trong thực đơn... ".
+       Pred: có chiến dịch nên không dám ghi trong thực đơn... "
+
+  81. ✗ | File: image-000000082
+       GT:   87 trang nhật ký trên giấy A4 là tâm sự của 17 con người sau 206 ngày gian nan nơi xứ lạ : không
+       Pred: 87 trạng nhật ký trên giấy A4 là tâm sự của 17 con người sau 200 ngày gian nơi nơi sứ lạ : không
+
+  82. ✗ | File: image-000000083
+       GT:   diện tích trên 1 triệu km2 (gấp 3 diện tích đất liền : 1 triệu km2 / 330.000
+       Pred: diện tích trên 1 triệu km2 (gấp 3 diện tích đất liền : 1 thiệu km2 / 330.000
+
+  83. ✗ | File: image-000000084
+       GT:   lại dùng để trả nợ cho NH NN & PTNT trung ương.
+       Pred: lại dùng để trả nợ cho NH NN & PTNT tuny ương.
+
+  84. ✗ | File: image-000000085
+       GT:   Hội An, đồng thời tổ chức chợ đêm, các quán bar, cà phê, các khu vui chơi giải
+       Pred: Hội An, đồng thời tỉ chức chợ đêm, các quán bar, cà phê, các khu vui chơi giải
+
+  85. ✓ | File: image-000000086
+       GT:   hoàn cảnh để theo đuổi ước mơ từ ngày thơ bé.
+       Pred: hoàn cảnh để theo đuổi ước mơ từ ngày thơ bé.
+
+  86. ✗ | File: image-000000087
+       GT:   Thành công là khi bố và con trai có dũng khí bước vào bếp, nấu những món ăn mẹ thích nhân
+       Pred: Thành công là khi bố và con trai có dũng khí bứớc vào bếp nấu những món ăn mẹ thích nhân
+
+  87. ✗ | File: image-000000088
+       GT:   hiện việc kê khai nhà đất và cơ sở sản xuất kinh doanh của cán bộ - công
+       Pred: hiện việc kê khai nhà đất và cơ sở sản xuất kinh doanh của cán bơ - công
+
+  88. ✗ | File: image-000000089
+       GT:   định đi kiện báo Pháp Luật TP.HCM để đòi lại danh dự cho mình.
+       Pred: định đi kiện báo Pháp Luật TP.HCM đề đời lại danh dự cho mình.
+
+  89. ✗ | File: image-000000090
+       GT:   Ba Phước tâm sự : - Chú biết đó, đất xứ này thấp, mùa nước nổi dâng lên
+       Pred: 3a Phước tâm sự : - Chú bát đó, đất xúi này thấp, mùa nước nỗi dâng lưn
+
+  90. ✗ | File: image-000000091
+       GT:   vụ Thành ủy đã triệu tập hội nghị cán bộ nghiên cứu quán triệt nghị
+       Pred: vụ Thành ũy đã niệu tập hối nghị cán bộ nghiên cứu quán một nghị
+
+  91. ✗ | File: image-000000092
+       GT:   trình đối với một số khoản chi mà Lã Thị Kim Oanh cho rằng
+       Pred: trình đối với một số khỏản chi mà Lã Thị Kim Oanh cho rằng 
+
+  92. ✓ | File: image-000000093
+       GT:   nghĩa vụ của mình trong việc bảo hộ công dân. Mỗi nơi sẽ phải xây dựng chương
+       Pred: nghĩa vụ của mình trong việc bảo hộ công dân. Mỗi nơi sẽ phải xây dựng chương
+
+  93. ✗ | File: image-000000094
+       GT:   không phải tự nguyện xin về để công ty phủi bỏ mọi trách nhiệm sau đó.
+       Pred: không phải tự nguyện xin về để công ty phải bỏ trách nhiệm san đó.
+
+  94. ✗ | File: image-000000095
+       GT:   một số người bị chấn thương, nhưng tất cả họ đều bị chết ngạt. Họ đều còn
+       Pred: một số ngư ời bị chân thương, nhưng tất cải họ đều bị chết ngọt. Họ đều còn
+
+  95. ✓ | File: image-000000096
+       GT:   Tách ra điều tra là đúng, để không làm ảnh hưởng đến việc điều
+       Pred: Tách ra điều tra là đúng, để không làm ảnh hưởng đến việc điều
+
+  96. ✗ | File: image-000000097
+       GT:   cáo với Tỉnh ủy về trường hợp phó viện trưởng Nguyễn thành Phương.
+       Pred: cáo với Tỉnh úý về trường hợp phó viện trưởng Nguyễn thành Phương.
+
+  97. ✗ | File: image-000000098
+       GT:   Ông Tuấn Anh nói : " Lỗi không của riêng ai, đây là rủi ro trong làm ăn công ty
+       Pred: Ông Nguyễn Tuấn Anh nói : " Sỗi không của rêng ai, đây là rủi ro trong công ty
+
+  98. ✗ | File: image-000000099
+       GT:   chiều 15 - 3 - 2004. Theo thông tin ban đầu, phía nạn nhân khai nhận với một số PV
+       Pred: chiều 15 - 3 - 2004. Theo thông tin ban đầu, phía nạn nhận khai nhận với một số u
+
+  99. ✗ | File: image-000000100
+       GT:   và thảo luận thông qua 20 hội nghị truyền hình có sự tham gia của
+       Pred: và thảo luận thông qua a10 hội nghị truyền hình có sự tham gia của
+
+ 100. ✗ | File: image-000000101
+       GT:   Chúng tôi đặt vấn đề muốn mua ít thịt rừng về thành phố, nhờ chủ quán giúp
+       Pred: Chúng tôi đặt vấn đề muốn mua 17 thợt rừy và thành phố, nhờ chủ quán giúp
+
