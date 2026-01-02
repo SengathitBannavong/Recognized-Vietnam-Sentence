@@ -1,0 +1,1 @@
+python3 create_lmdb_dataset.py --inputPath ./photo/ --gtFile ./labels.txt --outputPath data_lmdb/
